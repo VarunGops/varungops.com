@@ -1,7 +1,10 @@
 ---
 import { render } from 'astro:content';
 import { section } from '../../lib/content.js';
+import Cta from '../Cta.astro';
 const { entry } = await section('now');
 const { Content } = await render(entry);
+const cta = entry.data.cta;
 ---
 <div class="prose"><Content /></div>
+{cta && <Cta text={cta.text} topic={cta.topic} />}

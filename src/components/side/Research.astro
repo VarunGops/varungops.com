@@ -1,16 +1,24 @@
 ---
 import { render } from 'astro:content';
-import { ordered } from '../../lib/content.js';
+import { ordered, section } from '../../lib/content.js';
+import CtaCard from '../CtaCard.astro';
+const { entry } = await section('research');
+const { Content: Intro } = await render(entry);
 const items = await Promise.all((await ordered('research')).map(async e => ({ e, Content: (await render(e)).Content })));
 const cap = s => s[0].toUpperCase() + s.slice(1);
+const { card, cta } = entry.data;
 ---
+<div class="prose"><Intro /></div>
+<h2 class="part">Projects and publications</h2>
 <ul class="items">
   {items.map(({ e, Content }) => (
-    <li>
-      <span class="when">{cap(e.data.status)} · {e.data.when}</span><strong><a class="entry" href={`/research/${e.id}/`}>{e.data.title}</a></strong>
-      {(e.data.venue || e.data.doi) && <span class="where">{e.data.venue}{e.data.doi && <> <a href={`https://doi.org/${e.data.doi}`}>doi:{e.data.doi}</a></>}</span>}
-      <Content />
+    <li class:list={{ lead: e.data.lead }}>
+      <span class="when">{cap(e.data.status)} · {e.data.when}</span>
+      <strong><a class="entry" href={e.data.doi ? `https://doi.org/${e.data.doi}` : `/research/${e.id}/`}>{e.data.title}</a></strong>
+      {(e.data.venue || e.data.doi) && <span class="where">{e.data.venue}{e.data.doi && <> DOI: <a href={`https://doi.org/${e.data.doi}`}>{e.data.doi}</a></>}</span>}
+      <div class="prose"><Content /></div>
     </li>
   ))}
 </ul>
 <p class="small">ORCID <a href="https://orcid.org/0009-0001-4362-1531">0009-0001-4362-1531</a></p>
+{card && cta && <CtaCard card={card} cta={cta} />}

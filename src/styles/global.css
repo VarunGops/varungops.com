@@ -58,6 +58,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
   box-shadow:0 0 10px #fff,0 0 26px var(--red),0 0 50px var(--red)}
 .marker b{position:absolute;left:20px;top:-9px;font:500 11px/18px var(--mono);letter-spacing:.24em;
   text-transform:uppercase;color:var(--dim);white-space:nowrap}
+.marker[data-side="right"] b{left:auto;right:20px}   /* a section on the right: its name goes on the left */
 .stops{position:relative;max-width:1100px;margin-inline:auto;padding-block:10vh 26vh}
 .stop{position:relative;display:grid;grid-template-columns:1fr 1fr;column-gap:110px;align-items:start;padding-block:11vh}
 /* each introduction sits on the side its page slides in from */
@@ -215,3 +216,90 @@ html[data-art-page="hands"]::before,html[data-art-page="eyes"]::before{opacity:.
 }
 /* the credits rise out of the dark instead of cutting the scribbles off with a hard edge */
 .credits{background:linear-gradient(to bottom,transparent,var(--bg) 220px)}
+
+/* ---------- longer pages: subheadings and lists in the words, a lead entry, the way to Collaborate, a card ---------- */
+.prose h2,.side-body h2.part{font-family:var(--display);font-weight:300;font-size:clamp(1.25rem,2.2vw,1.6rem);line-height:1.25;color:var(--fg);margin:2.4em 0 .7em}
+.prose h3{font:500 11px/1.4 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin:2em 0 .8em}
+.prose h2+p,.prose h3+ul{margin-top:0}
+.prose ul{margin:.6em 0 1em;padding:0;list-style:none;max-width:38em}
+.prose li{position:relative;padding-left:1.3em;color:var(--dim);margin:.32em 0}
+.prose li::before{content:"";position:absolute;left:.1em;top:.72em;width:.55em;height:1px;background:var(--red)}
+.prose ul+p,.prose p+ul{margin-top:1em}
+.items .prose p{margin-top:6px}
+.items .prose p+p{margin-top:.7em}
+.items li.lead{padding-block:22px}
+.items li.lead strong{font-size:1.3rem}
+.cta{margin-top:2.4em}
+.cta-btn{display:inline-flex;align-items:center;gap:.5em;padding:.85em 1.6em;border-radius:999px;background:var(--fg);color:#0b0b0b;
+  font:500 .98rem/1.2 var(--display);text-decoration:none;transition:background .2s,color .2s}
+.cta-btn:hover{background:var(--red);color:#fff}
+.cta.wide{max-width:none}
+.cta.wide .cta-btn{display:flex;justify-content:center;width:100%;box-sizing:border-box}
+.card{margin-top:9vh;padding:clamp(22px,4vw,38px);border:1px solid rgba(255,255,255,.12);border-radius:16px;background:rgba(255,255,255,.035);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.card h2{font-family:var(--display);font-weight:400;font-size:clamp(1.5rem,3vw,2.2rem);margin:0 0 .5em;color:var(--fg)}
+.card h3{font:500 11px/1.4 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin:2em 0 1em}
+.pill{display:inline-block;margin:0 0 18px;padding:.45em .9em;border-radius:999px;border:1px solid rgba(62,207,110,.35);background:rgba(62,207,110,.08);
+  color:#5fe08a;font:500 11px/1.2 var(--mono);letter-spacing:.12em}
+.areas{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.areas li{display:flex;gap:14px;align-items:flex-start;color:var(--fg)}
+.areas svg{flex:none;width:22px;height:22px;margin-top:2px;fill:none;stroke:var(--dim);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.areas strong{font-family:var(--display);font-weight:400;font-size:1.02rem}
+.areas.described li{display:block;padding-top:12px;border-top:1px solid rgba(255,255,255,.08)}
+.area-text{display:block;color:var(--dim);font-size:.93rem;margin-top:3px}
+.card-closing{margin-top:2em;padding-top:1.4em;border-top:1px solid rgba(255,255,255,.1)}
+.card-closing h2{font-size:clamp(1.2rem,2.2vw,1.5rem);margin-top:0}
+.after{margin-top:4vh}
+
+/* ---------- Collaborate: the theatre list board, the enquiry and the links ---------- */
+.board{margin:7vh 0 0;padding:clamp(18px,3vw,30px);border-radius:12px;background:linear-gradient(#17171a,#111113);
+  border:1px solid rgba(255,255,255,.08);box-shadow:0 30px 80px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.05);font-family:var(--mono)}
+.board-top{display:flex;align-items:center;gap:12px;color:var(--fg);font:600 12px/1 var(--mono);letter-spacing:.22em;text-transform:uppercase}
+.lamp{width:12px;height:12px;border-radius:50%;background:var(--red);box-shadow:0 0 12px var(--red),0 0 30px rgba(255,35,56,.5);animation:lamp .96s ease-out infinite}
+@keyframes lamp{0%{opacity:1}60%{opacity:.55}100%{opacity:1}}
+.board-title{margin-right:auto}
+.replay{font:500 10px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--dim);background:none;border:1px solid rgba(255,255,255,.14);border-radius:4px;padding:7px 10px;cursor:pointer}
+.replay:hover{color:var(--fg);border-color:var(--red)}
+.clock{font:600 18px/1 var(--display);letter-spacing:.06em;color:var(--fg)}
+.board-who{margin:16px 0 18px;max-width:none;color:var(--fg);font:500 clamp(10px,1.3vw,13px)/1.5 var(--mono);letter-spacing:.18em;text-transform:uppercase}
+.flaps{display:flex;flex-wrap:wrap;gap:clamp(3px,.6vw,7px)}
+.flap{position:relative;display:grid;place-items:center;border-radius:4px;background:linear-gradient(#2b2c31 50%,#24252a 50%);perspective:300px;
+  box-shadow:inset 0 -1px 0 rgba(0,0,0,.6),0 2px 4px rgba(0,0,0,.4)}
+.flap::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.65)}
+.flap b{display:block;color:#f4efe6;font-weight:600;font-family:var(--display);text-transform:uppercase;transform-origin:50% 50%}
+.flap.turn b{animation:flap 70ms ease-out}
+@keyframes flap{from{transform:rotateX(-80deg);opacity:.4}}
+.flap.gap{background:none;box-shadow:none}.flap.gap::after{display:none}
+.flaps.big{flex-wrap:nowrap}
+.flaps.big .flap{width:clamp(22px,7.4vw,56px);height:clamp(32px,10.4vw,80px)}
+.flaps.big .flap.gap{width:clamp(8px,2.4vw,22px)}
+.flaps.big .flap b{font-size:clamp(18px,6.2vw,50px)}
+.flaps.small .flap{width:clamp(12px,1.9vw,19px);height:clamp(18px,2.7vw,26px)}
+.flaps.small .flap b{font-size:clamp(10px,1.5vw,15px)}
+.board-label{display:block;margin:26px 0 8px;color:var(--dim);font:500 10px/1 var(--mono);letter-spacing:.24em;text-transform:uppercase}
+.cases{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.08)}
+.cases li{display:flex;align-items:baseline;gap:18px;border-bottom:1px solid rgba(255,255,255,.08)}
+.case-no{flex:none;width:5.5em;color:var(--red);font:500 10.5px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase}
+.cases button{flex:1;text-align:left;background:none;border:0;padding:12px 0;color:var(--fg);font:300 clamp(1rem,2vw,1.2rem)/1.3 var(--display);cursor:pointer}
+.cases button:hover{color:var(--red)}
+.board-foot{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 24px;margin-top:8px}
+.board-foot>.board-label{width:100%;margin-bottom:0}
+.status{margin-left:auto}.status .board-label{margin:0 0 6px}
+.status strong{color:#5fe08a;font:600 14px/1 var(--display);letter-spacing:.14em;text-transform:uppercase}
+.reach{display:grid;gap:clamp(28px,4vw,44px);margin-top:7vh}
+@media (min-width:860px){.reach{grid-template-columns:1.1fr .9fr}}
+.reach h2{font-family:var(--display);font-weight:300;font-size:1.5rem;margin:0 0 18px}
+.enquiry{scroll-margin-top:24px;padding:clamp(20px,3vw,28px);border-radius:12px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.1)}
+.enquiry label{display:block;margin-bottom:16px;color:var(--dim);font:500 10.5px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase}
+.enquiry input,.enquiry textarea{display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:12px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.16);
+  background:#0c0c0e;color:var(--fg);font:400 1rem/1.4 var(--body);letter-spacing:0;text-transform:none}
+.enquiry input:focus,.enquiry textarea:focus{outline:none;border-color:var(--red)}
+.enquiry .trap{position:absolute;left:-9999px;width:1px;height:1px}
+.send{width:100%;justify-content:center;border:0;cursor:pointer;margin-top:6px}
+.form-note{margin-top:12px;font-size:.93rem;min-height:1.2em}
+.online ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.online a{display:grid;gap:2px;padding:14px 16px;border-radius:10px;border:1px solid rgba(255,255,255,.1);text-decoration:none;background:rgba(255,255,255,.02);transition:border-color .2s,background .2s}
+.online a:hover{border-color:var(--red);background:rgba(255,35,56,.06)}
+.online-name{font:500 10.5px/1 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+.online-handle{font:400 1.08rem/1.3 var(--display);color:var(--fg);overflow-wrap:anywhere}
+.online-note{color:var(--dim);font-size:.88rem}

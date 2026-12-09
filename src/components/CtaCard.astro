@@ -1,0 +1,30 @@
+---
+// A card at the foot of Research or Teaching: an invitation to work together, what help is on offer, and one button.
+import Cta from './Cta.astro';
+import { md } from '../lib/minimd.js';
+interface Area { icon?: string; title: string; text?: string }
+interface Props { card: { pill?: string; heading: string; lead?: string; text?: string; areasHeading?: string; areas?: Area[]; closing?: string }; cta: { text: string; topic: string } }
+const { card, cta } = Astro.props;
+// line icons, drawn in the text colour
+const ICON: Record<string, string> = {
+  book: '<path d="M3 5.5c3-1.2 6-1.2 9 .6 3-1.8 6-1.8 9-.6v13c-3-1.2-6-1.2-9 .6-3-1.8-6-1.8-9-.6z"/><path d="M12 6.1v13"/>',
+  chart: '<path d="M4 20V14M8.5 20v-8M13 20v-5M17.5 20V9"/><path d="M3 9l5-4 4 3 7-5"/>',
+  page: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 9h6M9 13h6M9 17h3"/>',
+  stethoscope: '<path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/>',
+  brain: '<path d="M12 5a3 3 0 0 0-5.8 1A3 3 0 0 0 4 11a3 3 0 0 0 1.5 5A3 3 0 0 0 10 19a2 2 0 0 0 2-2zM12 5a3 3 0 0 1 5.8 1A3 3 0 0 1 20 11a3 3 0 0 1-1.5 5A3 3 0 0 1 14 19a2 2 0 0 1-2-2z"/>',
+};
+---
+<section class="card" aria-labelledby={`card-${cta.topic}`}>
+  {card.pill && <p class="pill">{card.pill}</p>}
+  <h2 id={`card-${cta.topic}`}>{card.heading}</h2>
+  {card.lead && <p class="card-lead">{card.lead}</p>}
+  {card.text && <div class="prose" set:html={md(card.text)} />}
+  {card.areas && <>
+    {card.areasHeading && <h3>{card.areasHeading}</h3>}
+    <ul class:list={['areas', { described: card.areas.some(a => a.text) }]}>
+      {card.areas.map(a => <li>{a.icon && ICON[a.icon] && <svg viewBox="0 0 24 24" aria-hidden="true" set:html={ICON[a.icon]} />}<span><strong>{a.title}</strong>{a.text && <span class="area-text">{a.text}</span>}</span></li>)}
+    </ul>
+  </>}
+  {card.closing && <div class="prose card-closing" set:html={md(card.closing)} />}
+  <Cta text={cta.text} topic={cta.topic} wide />
+</section>

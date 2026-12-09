@@ -1,13 +1,27 @@
 ---
 import { render } from 'astro:content';
-import { ordered } from '../../lib/content.js';
+import { ordered, section } from '../../lib/content.js';
+import { md } from '../../lib/minimd.js';
+import CtaCard from '../CtaCard.astro';
+const { entry } = await section('teaching');
+const { Content: Intro } = await render(entry);
 const items = await Promise.all((await ordered('teaching')).map(async e => ({ e, Content: (await render(e)).Content })));
+// entries are grouped under the heading their first member names
+const groups = items.reduce((gs, it) => { if (it.e.data.group || !gs.length) gs.push({ heading: it.e.data.group, items: [] }); gs[gs.length - 1].items.push(it); return gs; }, []);
+const { after, card, cta } = entry.data;
 ---
-<ul class="items">
-  {items.map(({ e, Content }) => (
-    <li>
-      {e.data.when && <span class="when">{e.data.when}</span>}<strong>{e.data.title}</strong>{e.data.place && <span class="where">{e.data.place}</span>}
-      <Content />
-    </li>
-  ))}
-</ul>
+<div class="prose"><Intro /></div>
+{groups.map(g => <>
+  {g.heading && <h2 class="part">{g.heading}</h2>}
+  <ul class="items">
+    {g.items.map(({ e, Content }) => (
+      <li>
+        {e.data.when && <span class="when">{e.data.when}</span>}<strong>{e.data.title}</strong>{e.data.place && <span class="where">{e.data.place}</span>}
+        <div class="prose"><Content /></div>
+      </li>
+    ))}
+  </ul>
+</>)}
+{after && <div class="prose after" set:html={md(after)} />}
+<slot />
+{card && cta && <CtaCard card={card} cta={cta} />}

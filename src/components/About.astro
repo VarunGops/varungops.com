@@ -5,7 +5,7 @@ const { d } = Astro.props;
 <section class="about gutter" id="about" data-label="About" data-side="right">
   <div class="about-l">
     <p class="label">About</p>
-    <h2>{d.open ? <a class="stretch" href="/about/">{d.heading}</a> : d.heading}</h2>
+    <h2>{d.open ? <a class="stretch" href="/about/">{d.home}</a> : d.home}</h2>
     {d.intro && <p class="facts">{d.intro}</p>}
   </div>
   <div class="heart-wrap">

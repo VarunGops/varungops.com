@@ -250,9 +250,7 @@ test.describe('Writing: flowing line ribbons', () => {
   });
 });
 
-// Collaborate is a draft: its background is checked on a drafts build
 test.describe('Collaborate: complementary colours from two sides', () => {
-  test.skip(!process.env.SHOW_DRAFTS, 'Collaborate shows only in a drafts build while it is a draft');
   const third = (page, side) => page.evaluate(s => ({ x: s ? innerWidth * 2 / 3 : 0, y: 0, w: innerWidth / 3, h: innerHeight * 0.6 }), side);
   test('pours colour in from both sides', async ({ page }) => {
     await page.goto('/collaborate/?hage=2.2&hyaw=0'); await live(page);

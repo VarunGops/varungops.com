@@ -1,7 +1,111 @@
 ---
-import { render } from 'astro:content';
+import { render, getEntry } from 'astro:content';
 import { section } from '../../lib/content.js';
 const { entry } = await section('collaborate');
 const { Content } = await render(entry);
+const mail = ((await getEntry('sections', 'contact'))?.body || '').trim();
+// the form sends through Web3Forms when its access key is set on Vercel; until then it writes the visitor an email
+const key = import.meta.env.PUBLIC_WEB3FORMS_KEY || '';
+const CASES = [
+  ['building something new?', 'Building something new'],
+  ['looking to collaborate?', 'Collaboration'],
+  ['have a research question?', 'Research collaboration'],
+  ['looking for a tutor?', 'Teaching or tutoring'],
+  ['looking to connect?', 'Saying hello'],
+];
+const LINKS = [
+  ['LinkedIn', 'Varun G Rajan', 'https://www.linkedin.com/in/varun-g-rajan-a4a80a213', 'Professional network and career updates'],
+  ['ORCID', '0009-0001-4362-1531', 'https://orcid.org/0009-0001-4362-1531', 'Publications and research record'],
+  ['GitHub', 'VarunGops', 'https://github.com/VarunGops', 'Code and things I am building'],
+  ['Instagram', '@varun.gopal', 'https://www.instagram.com/varun.gopal/', 'Life outside medicine'],
+  ['Email', mail, `mailto:${mail}`, 'The most direct way to reach me'],
+];
+const WORD = 'SAY HELLO.', NOTICE = 'OPEN TO NEW PROJECTS';
 ---
 <div class="prose"><Content /></div>
+
+<section class="board" aria-label="Say hello. Open to new projects.">
+  <header class="board-top">
+    <span class="lamp" aria-hidden="true"></span><span class="board-title">Theatre 1 · In session</span>
+    <button class="replay" type="button">Replay</button><span class="clock" aria-hidden="true">--:--</span>
+  </header>
+  <p class="board-who">Dr Varun Gopal Rajan · MRes Clinical Sciences · University of Liverpool</p>
+  <div class="flaps big" data-word={WORD} aria-hidden="true">{[...WORD].map(c => <span class:list={['flap', { gap: c === ' ' }]}><b>{c}</b></span>)}</div>
+  <p class="board-label">Today’s list · Are you</p>
+  <ol class="cases">
+    {CASES.map(([q, topic], i) => <li><span class="case-no">Case {i + 1}</span><button type="button" data-topic={topic}>{q}</button></li>)}
+  </ol>
+  <footer class="board-foot">
+    <span class="board-label">Notice</span>
+    <div class="flaps small" data-word={NOTICE} aria-hidden="true">{[...NOTICE].map(c => <span class:list={['flap', { gap: c === ' ' }]}><b>{c}</b></span>)}</div>
+    <span class="status"><span class="board-label">Status</span><strong>On time</strong></span>
+  </footer>
+</section>
+
+<div class="reach">
+  <form class="enquiry" id="enquiry" data-key={key} data-mail={mail} novalidate>
+    <h2>Enquiry</h2>
+    <label>Name<input name="name" autocomplete="name" required placeholder="Your full name" /></label>
+    <label>Email<input name="email" type="email" autocomplete="email" required placeholder="you@example.com" /></label>
+    <label>Topic<input name="topic" placeholder="What is it about? (optional)" /></label>
+    <label>Message<textarea name="message" rows="6" required placeholder="Write your message here"></textarea></label>
+    <input class="trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <button class="cta-btn send" type="submit">Send message</button>
+    <p class="form-note" role="status" aria-live="polite"></p>
+  </form>
+  <div class="online">
+    <h2>Find me online</h2>
+    <ul>
+      {LINKS.map(([name, handle, href, note]) => <li><a href={href} rel={name === 'Email' ? undefined : 'me noopener'} target={name === 'Email' ? undefined : '_blank'}><span class="online-name">{name}</span><span class="online-handle">{handle}</span><span class="online-note">{note}</span></a></li>)}
+    </ul>
+  </div>
+</div>
+
+<script>
+  import { topicFrom, mailtoFor, flapFrames } from '../../lib/enquiry.js';
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const form = document.querySelector<HTMLFormElement>('#enquiry')!;
+  const topic = form.elements.namedItem('topic') as HTMLInputElement;
+  const fromPage = topicFrom(location.search); if (fromPage) topic.value = fromPage;
+
+  // the board: each tile flips through letters and settles, the word left to right
+  const timers: number[] = [];
+  const run = () => {
+    timers.forEach(clearTimeout); timers.length = 0;
+    document.querySelectorAll<HTMLElement>('.flaps').forEach((row, r) => {
+      const word = row.dataset.word!, frames = flapFrames(word, row.classList.contains('big') ? 6 : 3, 5 + r);
+      row.querySelectorAll('b').forEach((b, i) => {
+        if (reduce) { b.textContent = word[i]; return; }
+        frames[i].forEach((ch, k) => timers.push(window.setTimeout(() => { b.textContent = ch; const f = b.parentElement!; f.classList.remove('turn'); void f.offsetWidth; f.classList.add('turn'); }, (r * 500) + k * 70)));
+      });
+    });
+  };
+  run();
+  document.querySelector('.replay')!.addEventListener('click', run);
+  const clock = document.querySelector('.clock')!, tick = () => { const d = new Date(); clock.textContent = `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`; };
+  tick(); setInterval(tick, 15000);
+
+  // a case on the list fills the topic and takes the visitor to the form
+  document.querySelectorAll<HTMLButtonElement>('.cases button').forEach(b => b.addEventListener('click', () => {
+    topic.value = b.dataset.topic!; form.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); const nm = form.elements.namedItem('name') as HTMLInputElement; (nm.value ? form.elements.namedItem('message') as HTMLElement : nm).focus({ preventScroll: true });
+  }));
+
+  // sending: through Web3Forms with a key, otherwise an email the visitor sends from their own app
+  const note = form.querySelector('.form-note')!;
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const f = Object.fromEntries(new FormData(form)) as Record<string, string>;
+    if (f.botcheck) return;
+    if (!f.name || !f.email || !f.message || !(form.elements.namedItem('email') as HTMLInputElement).checkValidity()) { note.textContent = 'Please add your name, a valid email and a message.'; return; }
+    const key = form.dataset.key, mail = form.dataset.mail!;
+    if (!key) { location.href = mailtoFor(mail, f); note.textContent = 'Your email app should open with the message ready to send.'; return; }
+    note.textContent = 'Sending…';
+    try {
+      const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ access_key: key, subject: `Website enquiry: ${f.topic || 'Hello'}`, from_name: 'varungops.com', name: f.name, email: f.email, topic: f.topic, message: f.message }) });
+      const j = await r.json();
+      if (!j.success) throw new Error(j.message);
+      form.reset(); note.textContent = 'Thank you. Your message is on its way, and I will reply by email.';
+    } catch { note.innerHTML = ''; note.append('That did not send. Please email me directly at ', Object.assign(document.createElement('a'), { href: `mailto:${mail}`, textContent: mail }), '.'); }
+  });
+</script>

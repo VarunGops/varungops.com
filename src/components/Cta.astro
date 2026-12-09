@@ -1,0 +1,6 @@
+---
+// The way to Collaborate from another page: one button, with the enquiry's topic filled in when it gets there.
+interface Props { text: string; topic: string; wide?: boolean }
+const { text, topic, wide = false } = Astro.props;
+---
+<p class:list={['cta', { wide }]}><a class="cta-btn" href={`/collaborate/?topic=${encodeURIComponent(topic)}#enquiry`}>{text}</a></p>

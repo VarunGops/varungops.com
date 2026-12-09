@@ -1,6 +1,6 @@
 ---
 heading: Work with me
-draft: true
+draft: false
 ---
 I can bring bibliometric and literature analysis in R, systematic-review methods, clinical writing and teaching design, along with training in Good Clinical Practice.
 
