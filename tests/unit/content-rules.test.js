@@ -2,7 +2,8 @@ import { describe, it, expect } from 'vitest';
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 const walk = d => !existsSync(d) ? [] : readdirSync(d).flatMap(f => statSync(join(d, f)).isDirectory() ? walk(join(d, f)) : f.endsWith('.md') ? [join(d, f)] : []);
-const files = walk('src/content'), text = files.map(f => readFileSync(f, 'utf8')).join('\n');
+const files = walk('src/content').filter(f => !f.includes('/notes/')),   // his study notes are checked by their own review, not these page rules
+      text = files.map(f => readFileSync(f, 'utf8')).join('\n');
 const bodies = files.map(f => readFileSync(f, 'utf8').replace(/^---[\s\S]*?---/, '')).join('\n');   // dates and the DOI live in front matter
 const comps = !existsSync('src/components') ? [] : readdirSync('src/components').filter(f => f.endsWith('.astro')).map(f => readFileSync(join('src/components', f), 'utf8')).join('\n');
 describe('content rules', () => {

@@ -1,7 +1,18 @@
 ---
 import { getCollection } from 'astro:content';
+import { publishedNotes } from '../../lib/content.js';
 const posts = (await getCollection('writing', e => !e.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
+const notes = await publishedNotes();
+const bySpecialty = Object.entries(notes.reduce((m, n) => ((m[n.data.specialty] ??= []).push(n), m), {} as Record<string, typeof notes>)).sort(([a], [b]) => a.localeCompare(b));
 ---
-<ul class="items">
+{posts.length > 0 && <ul class="items">
   {posts.map(p => <li><span class="when">{p.data.date.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' })}</span><strong><a class="entry" href={`/writing/${p.id}/`}>{p.data.title}</a></strong><p>{p.data.summary}</p></li>)}
-</ul>
+</ul>}
+{notes.length > 0 && <>
+  <h2 class="part">Notes from my study vault</h2>
+  <p>Neuroscience notes I keep while learning, each checked against current guidance before it is published here.</p>
+  {bySpecialty.map(([spec, list]) => <>
+    <h3 class="notes-spec">{spec}</h3>
+    <ul class="items">{list.map(n => <li><strong><a class="entry" href={`/notes/${n.id}/`}>{n.data.title}</a></strong><p>{n.data.summary}</p></li>)}</ul>
+  </>)}
+</>}

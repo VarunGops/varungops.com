@@ -33,4 +33,9 @@ const sections = defineCollection({
   }),
 });
 
-export const collections = { experience, research, teaching, writing, sections };
+const notes = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/notes' }),
+  schema: z.object({ title: z.string(), specialty: z.string(), summary: z.string(), checked: z.string(), sources: z.array(z.string()), draft: z.boolean() }),
+});
+
+export const collections = { experience, research, teaching, writing, sections, notes };

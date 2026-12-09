@@ -1,0 +1,21 @@
+---
+import { render } from 'astro:content';
+import Detail from '../../layouts/Detail.astro';
+import { publishedNotes } from '../../lib/content.js';
+import { monthYear } from '../../lib/dates.js';
+export async function getStaticPaths() {
+  return (await publishedNotes()).map(e => ({ params: { slug: e.id }, props: { e } }));
+}
+const { e } = Astro.props;
+const { Content } = await render(e);
+---
+<Detail title={e.data.title} description={e.data.summary}>
+  <p class="label">Notes · {e.data.specialty} · Checked {monthYear(e.data.checked)}</p>
+  <h1>{e.data.title}</h1>
+  <p class="note-summary">{e.data.summary}</p>
+  <p class="note-disclaimer">My study notes, checked against current guidance in {monthYear(e.data.checked)}. They are for learning, not for clinical decisions: always follow local and national guidance.</p>
+  <div class="prose note"><Content /></div>
+  {!/^##\s+Sources/m.test(e.body ?? '') && <><h2 class="part">Built from</h2>
+  <ul class="note-sources">{e.data.sources.map(s => <li>{s}</li>)}</ul></>}
+  <p class="back"><a href="/writing/">Back to writing and notes</a></p>
+</Detail>

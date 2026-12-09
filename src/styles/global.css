@@ -314,3 +314,29 @@ html[data-art-page="hands"]::before,html[data-art-page="eyes"]::before{opacity:.
 .photos.single img{max-height:none;aspect-ratio:4/3}
 .photos figcaption{margin-top:8px;color:var(--dim);font:500 10.5px/1.5 var(--mono);letter-spacing:.16em;text-transform:uppercase}
 @media (max-width:620px){.photos{grid-template-columns:1fr}}
+
+/* ---------- his study notes ---------- */
+.note-summary{font-size:1.05rem;color:var(--fg);margin-bottom:12px}
+.note-disclaimer{font-size:.88rem;padding:10px 14px;border-left:2px solid var(--red);background:rgba(255,35,56,.05);margin-bottom:5vh}
+.notes-spec{font:500 11px/1.4 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin:2.2em 0 .4em}
+.note table{width:100%;border-collapse:collapse;margin:1.2em 0;font-size:.9rem}
+.note th,.note td{border-bottom:1px solid rgba(255,255,255,.1);padding:8px 10px;text-align:left;vertical-align:top;color:var(--dim)}
+.note th{color:var(--fg);font-weight:600}
+.note strong{color:var(--fg)}
+.note ol{padding-left:1.3em;color:var(--dim)}
+.note ol li{padding-left:0}.note ol li::before{display:none}
+.callout{margin:1.4em 0;padding:14px 18px;border-radius:10px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03)}
+.callout>*:last-child{margin-bottom:0}
+.callout-title,.callout summary{font:500 11px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--fg);margin:0 0 .6em}
+.callout summary{cursor:pointer;margin:0}
+.callout[open] summary{margin-bottom:.8em}
+.callout-danger,.callout-warning{border-color:rgba(255,35,56,.4);background:rgba(255,35,56,.05)}
+.callout-danger .callout-title,.callout-warning .callout-title{color:var(--red)}
+.callout-tip{border-color:rgba(62,207,110,.3)}.callout-tip .callout-title{color:#5fe08a}
+.callout-question{border-style:dashed}
+.footnotes{margin-top:6vh;font-size:.82rem}
+.footnotes h2{font:500 11px/1.4 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
+.note-sources{list-style:none;padding:0;color:var(--dim);font-size:.9rem}
+.note-sources li{padding:4px 0}
+.note hr{border:0;height:1px;background:rgba(255,255,255,.1);margin:3em 0}
+.footnotes [data-footnote-backref]{display:none}   /* one source backs many claims: its numbers in the text are enough */
