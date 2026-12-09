@@ -21,10 +21,10 @@ test('each section on the home page opens its own page, alternating sides', asyn
 
 test('the home page keeps only the introductions', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('#about')).toContainText('A doctor working towards a life in surgery and the brain.');
+  await expect(page.locator('#about')).toContainText('A physician working towards a life in surgery and the brain.');
   await expect(page.locator('#about')).toContainText('Full GMC registration');
-  await expect(page.getByText('glued to the brain model', { exact: false })).toHaveCount(0);
-  await expect(page.getByText('adaptation of the WHO Surgical Safety Checklist', { exact: false })).toHaveCount(0);
+  await expect(page.getByText('drawn to the brain model', { exact: false })).toHaveCount(0);
+  await expect(page.getByText('adaptation and implementation of the WHO Surgical Safety Checklist', { exact: false })).toHaveCount(0);
 });
 
 test('every side page has its heading, its content and a way back', async ({ page }) => {
@@ -40,22 +40,23 @@ test('every side page has its heading, its content and a way back', async ({ pag
 
 test('About holds his paragraphs under the heart', async ({ page }) => {
   await page.goto('/about/');
-  await expect(page.getByText('glued to the brain model', { exact: false })).toBeVisible();
-  await expect(page.getByText('one whose work reaches further than his own operating list', { exact: false })).toBeVisible();
+  await expect(page.getByText('drawn to the brain model', { exact: false })).toBeVisible();
+  await expect(page.getByText('helps move the field forward', { exact: false })).toBeVisible();
   await expect(page.locator('#heart')).toHaveAttribute('aria-hidden', 'true');
   await expect(page.locator('img.still-heart')).toHaveAttribute('alt', /heart/);
 });
 
 test('Clinical Experience holds the posts and the CV', async ({ page, request }) => {
   await page.goto('/clinical-experience/');
-  await expect(page.getByText('adaptation of the WHO Surgical Safety Checklist', { exact: false })).toBeVisible();
+  await expect(page.getByText('adaptation and implementation of the WHO Surgical Safety Checklist', { exact: false })).toBeVisible();
   await expect(page.getByRole('link', { name: /Download my CV/ })).toHaveAttribute('href', '/Dr_Varun_Gopal_Rajan_CV.pdf');
   expect((await request.get('/Dr_Varun_Gopal_Rajan_CV.pdf')).status()).toBe(200);
 });
 
 test('a research entry opens from the Research page and leads back to it', async ({ page }) => {
   await page.goto('/research/');
-  await page.getByRole('link', { name: /Mapping Half a Century of Global Brain Abscess Research/ }).click();
+  await expect(page.getByRole('link', { name: /Mapping Half a Century of Global Brain Abscess Research/ })).toHaveAttribute('href', 'https://doi.org/10.7759/cureus.114519');   // the published paper opens at the journal
+  await page.getByRole('link', { name: /Intraoperative CT-Guided Stereotactic Aspiration/ }).click();
   await expect(page).toHaveURL(/\/research\/[a-z0-9-]+\/$/);
   await expect(page.getByRole('link', { name: 'Back to research' })).toHaveAttribute('href', '/research/');
 });
@@ -113,9 +114,9 @@ test.describe('with JavaScript off', () => {
   test('every section still opens and reads', async ({ page }) => {
     await page.goto('/');
     await page.locator('[data-label="Clinical Experience"] h2 a').click();
-    await expect(page.getByText('adaptation of the WHO Surgical Safety Checklist', { exact: false })).toBeVisible();
+    await expect(page.getByText('adaptation and implementation of the WHO Surgical Safety Checklist', { exact: false })).toBeVisible();
     await page.goto('/research/');
-    await expect(page.getByRole('link', { name: /doi:10\.7759\/cureus\.114519/ })).toBeVisible();
+    await expect(page.getByRole('link', { name: /10\.7759\/cureus\.114519/ }).first()).toBeVisible();
   });
 });
 

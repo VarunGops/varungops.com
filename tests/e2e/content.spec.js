@@ -45,9 +45,7 @@ test.describe('with JavaScript off', () => {
 });
 
 test('each research entry has its own page', async ({ page }) => {
-  await page.goto('/research/');
-  await page.getByRole('link', { name: /Mapping Half a Century of Global Brain Abscess Research/ }).click();
-  await expect(page).toHaveURL(/\/research\/[a-z0-9-]+\/$/);
+  await page.goto('/research/brain-abscess-bibliometric/');
   await expect(page.getByRole('link', { name: /doi:10\.7759\/cureus\.114519/ })).toHaveAttribute('href', 'https://doi.org/10.7759/cureus.114519');
   await expect(page.getByRole('link', { name: 'Varun Gopal Rajan' })).toHaveAttribute('href', '/');
 });
