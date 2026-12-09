@@ -1,7 +1,9 @@
 ---
 import { section } from '../../lib/content.js';
+import Photos from '../Photos.astro';
 const { entry } = await section('about');
 const paras = (entry.body || '').trim().split(/\n\s*\n/).map(p => p.trim()).filter(Boolean);
 ---
 {entry.data.facts && <p class="facts">{entry.data.facts}</p>}
+<Photos single photos={[{ name: 'portrait', alt: 'Dr Varun Gopal Rajan in navy scrubs with a stethoscope, arms folded, smiling outside the entrance of Adichunchanagiri Hospital', caption: 'Adichunchanagiri Hospital, Karnataka' }]} />
 <div class="prose">{paras.map(p => <p>{p}</p>)}</div>

@@ -1,7 +1,12 @@
 ---
 import { render } from 'astro:content';
 import { section } from '../../lib/content.js';
+import Photos from '../Photos.astro';
 const { entry } = await section('life');
 const { Content } = await render(entry);
 ---
 <div class="prose"><Content /></div>
+<Photos photos={[
+  { name: 'trek-summit', alt: 'Varun on a snowy summit with his arms spread wide, a range of snow-capped mountains behind him under a deep blue sky' },
+  { name: 'trek-forest', alt: 'Varun with a rucksack and trekking pole, climbing through deep snow among snow-covered fir trees' },
+]} />

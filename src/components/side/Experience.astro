@@ -1,6 +1,7 @@
 ---
 import { render } from 'astro:content';
 import { ordered, span } from '../../lib/content.js';
+import Photos from '../Photos.astro';
 const posts = await Promise.all((await ordered('experience')).map(async e => ({ e, Content: (await render(e)).Content })));
 ---
 <ul class="items">
@@ -11,6 +12,12 @@ const posts = await Promise.all((await ordered('experience')).map(async e => ({ 
     </li>
   ))}
 </ul>
-<slot />
+<Photos photos={[
+  { name: 'theatre-light', alt: 'Varun in a surgical gown, mask and cap, operating under a single theatre light in a darkened room', wide: true },
+  { name: 'theatre-orange', alt: 'Varun in an orange theatre cap and mask, looking down at the operative field, the theatre lights behind him' },
+  { name: 'theatre-aspiration', alt: 'Varun and a senior surgeon in theatre under the operating light, the senior surgeon holding a syringe over the draped patient' },
+  { name: 'with-consultant', alt: 'Varun and a consultant in white shirts, smiling, in a hospital corridor' },
+  { name: 'cath-lab', alt: 'Varun with Dr Paritosh Pandey outside the cath lab console room', caption: 'With Dr Paritosh Pandey at the cath lab, Adichunchanagiri' },
+]} />
 <p class="small">MBBS, Adichunchanagiri Institute of Medical Sciences. Full GMC registration with a licence to practise, No. 7993092. ATLS, CCrISP, Good Clinical Practice and Neuroradiology Certification.</p>
 <p class="small"><a class="cv" href="/Dr_Varun_Gopal_Rajan_CV.pdf" download>Download my CV (PDF, 3 pages)</a></p>
