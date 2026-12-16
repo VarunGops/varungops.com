@@ -5,7 +5,7 @@ import { decodeBrain, decodeTracts, stemFit } from './data.js';
 import { buildTracts, STRIDE } from './tracts.js';
 import { cordShape, buildCord, ZJ, ZREF, TUBE } from './cord.js';
 import { signedDistance } from './outline.js';
-import { T, SPEED, heads as headsAt, amps as ampsAt } from './clock.js';
+import { T, SPEED, GLOW_CUT, heads as headsAt, amps as ampsAt } from './clock.js';
 import { clamp } from './util.js';
 
 export const SDF_W = 224, SDF_H = 192;   // the outline field: one texel per millimetre
@@ -62,11 +62,12 @@ out vec3 vCol; out float vS; out float vSide; out float vZ; flat out vec2 vN;
 void main(){
   vec3 a = proj(aA), b = proj(aB);
   vec2 d = b.xy - a.xy; float L = length(d); vec2 t = L > 1e-4 ? d/L : vec2(0., 1.); vec2 n = vec2(-t.y, t.x);
-  float core = abs(aW)*uWide, hw = core*(1. + uHalo);
-  vec2 p = mix(a.xy, b.xy, aCorner.x) + t*(aCorner.x*2. - 1.)*core*.6 + n*aCorner.y*hw;
+  float core = abs(aW)*uWide, side = sign(aCorner.y)*(abs(aCorner.y) > 1.5 ? 1. + uHalo : 1.);   // ±1 core edge, ±(1+halo) halo edge
+  vec2 p = mix(a.xy, b.xy, aCorner.x) + t*(aCorner.x*2. - 1.)*core*.6 + n*side*core;
   float z = mix(a.z, b.z, aCorner.x);
   gl_Position = clip(vec3(p, z));
-  vCol = aCol; vS = mix(aS.x, aS.y, aCorner.x); vSide = aCorner.y*(1. + uHalo); vZ = z; vN = n;
+  gl_Position.z += clamp((abs(side) - 1.)/uHalo, 0., 1.)*.024;   // the halo sits a little behind, so it only hides fibres well behind this one
+  vCol = aCol; vS = mix(aS.x, aS.y, aCorner.x); vSide = side; vZ = z; vN = n;
 }`;
 const FIBRE_FS = `#version 300 es
 precision highp float;
@@ -85,16 +86,21 @@ void main(){
   float pulse = volley(vS);
   vec3 c = (vCol*(.2 + .62*diff) + .1*spec)*fog*(.85 + .3*uBeat);
   c += (vCol*.7 + .5)*pulse*1.2*mix(.4, 1., fog);
-  gl_FragDepth = gl_FragCoord.z + clamp((av - 1.)/uHalo, 0., 1.)*.012;   // the halo only hides fibres well behind this one
   o = vec4(c*core, 1.);
 }`;
 /* Additive lines: the glow of an impulse shining through the brain, and the single thread that runs to the heart. */
 const LINE_VS = `#version 300 es
 ${LINE_IN}
 ${PROJ}
-uniform float uDepthFade, uWide;
+uniform float uDepthFade, uWide, uCull;
+uniform vec4 uHead; uniform float uPulseW, uTail;
 out vec3 vCol; out float vS; out float vSide; out float vKind;
+bool reached(float s0, float s1){   // does any live impulse's visible glow touch this stretch of pathway?
+  for (int i = 0; i < 4; i++){ float h = uHead[i]; if (h >= 0. && s1 > h - uTail*${GLOW_CUT.tail.toFixed(2)} && s0 < h + uPulseW*${GLOW_CUT.front.toFixed(2)}) return true; }
+  return false;
+}
 void main(){
+  if (uCull > .5 && !reached(min(aS.x, aS.y), max(aS.x, aS.y))) { gl_Position = vec4(2., 2., 2., 1.); return; }   // nothing to see here: no fragments
   vec3 a = proj(aA), b = proj(aB);
   vec2 d = b.xy - a.xy; float L = length(d); vec2 t = L > 1e-4 ? d/L : vec2(0., 1.); vec2 n = vec2(-t.y, t.x);
   float hw = aW < 0. ? -aW : aW*uWide;
@@ -117,6 +123,24 @@ void main(){
   o = vec4(c, max(c.r, max(c.g, c.b)));
 }`;
 
+/* The glow is soft and several pixels wide, so it is drawn at half resolution into its own buffer covering just the
+   brain, then added back in through the stencil: a quarter of the pixels for a picture that looks the same. */
+const COMP_VS = `#version 300 es
+layout(location=0) in vec2 aCorner; uniform vec4 uRect; out vec2 vUV;
+void main(){ vUV = aCorner; gl_Position = vec4(mix(uRect.xy, uRect.zw, aCorner), 0., 1.); }`;
+const COMP_FS = `#version 300 es
+precision highp float;
+in vec2 vUV; uniform sampler2D uTex; out vec4 o;
+void main(){ o = texture(uTex, vUV); }`;
+
+// The page rectangle (x, y, bw, bh) the glow buffer covers, and its size in texels (w, h): the brain's outline field
+// with a margin, kept on the stage, at half the stage canvas's resolution.
+export function glowBox(G, margin = 16) {
+  const x = Math.max(0, Math.floor(G.box[0] - margin)), y = Math.max(0, Math.floor(G.box[1] - margin));
+  const bw = Math.min(G.W, Math.ceil(G.box[0] + G.box[2] + margin)) - x, bh = Math.min(G.fieldH, Math.ceil(G.box[1] + G.box[3] + margin)) - y;
+  return { x, y, bw, bh, w: Math.ceil(bw * G.sc / 2), h: Math.ceil(bh * G.sc / 2) };
+}
+
 const REGION_COL = [[.8, .8, .8], [.24, .6, 1], [1, .8, .22], [.22, 1, .52], [1, .3, .42], [.18, .95, .9], [.92, .92, .96], [.72, .45, 1], [1, .58, .22]];
 // unlabelled, frontal, parietal, temporal, occipital, limbic, insula, cerebellum, brainstem
 
@@ -125,16 +149,38 @@ export function prepareBrain(data) {
   const m = decodeBrain(data.brain.json, data.brain.buf), col = new Uint8Array(m.nv * 3);
   for (let i = 0; i < m.nv; i++) for (let a = 0; a < 3; a++) col[i * 3 + a] = Math.round(REGION_COL[m.region[i]][a] * 255);
   const fit = { stemTop: stemFit(m.pos, m.region, ZREF, 1.6), stemJ: stemFit(m.pos, m.region, ZJ, 1.3), stemJ2: stemFit(m.pos, m.region, ZJ + 4, 1.3) };
-  const tr = buildTracts(decodeTracts(data.tracts.json, data.tracts.buf));
-  return { m, col, fit, tracts: tr.data, starts: tr.starts, seg: data.tracts.json.points - 1, nStream: data.tracts.json.streamlines, lite: !!data.tracts.json.lite_of };
+  return { m, col, fit, ...prepareTracts(data.tracts) };
+}
+
+// The fibre buffer from one tracts part (the full set or the lighter one phones use).
+export function prepareTracts(part) {
+  const tr = buildTracts(decodeTracts(part.json, part.buf));
+  return { tracts: tr.data, starts: tr.starts, seg: part.json.points - 1, nStream: part.json.streamlines, lite: !!part.json.lite_of };
 }
 
 export function createBrain(canvas, prep, { preserve = false } = {}) {
-  const gl = canvas.getContext('webgl2', { alpha: true, premultipliedAlpha: true, antialias: true, stencil: true, preserveDrawingBuffer: preserve });
+  // no multisampling: each pixel belongs to one fibre whole, which keeps the strands crisp now depth is per vertex
+  const gl = canvas.getContext('webgl2', { alpha: true, premultipliedAlpha: true, antialias: false, stencil: true, preserveDrawingBuffer: preserve });
   if (!gl) return null;
   const { m, col, fit } = prep;
-  const meshPr = program(gl, MESH_VS, MESH_FS), silPr = program(gl, MESH_VS, SIL_FS), fibPr = program(gl, FIBRE_VS, FIBRE_FS), linePr = program(gl, LINE_VS, LINE_FS);
-  if (!meshPr || !silPr || !fibPr || !linePr) return null;
+  const meshPr = program(gl, MESH_VS, MESH_FS), silPr = program(gl, MESH_VS, SIL_FS), fibPr = program(gl, FIBRE_VS, FIBRE_FS), linePr = program(gl, LINE_VS, LINE_FS), compPr = program(gl, COMP_VS, COMP_FS);
+  if (!meshPr || !silPr || !fibPr || !linePr || !compPr) return null;
+  const quad = gl.createVertexArray(); gl.bindVertexArray(quad);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([0, 0, 1, 0, 0, 1, 1, 1]), gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0); gl.bindVertexArray(null);
+  let glow = null;   // the half-resolution glow buffer, made to fit at each layout
+  const glowBuffer = () => {
+    const b = glowBox(G);
+    if (!glow || glow.w !== b.w || glow.h !== b.h) {
+      if (glow) { gl.deleteFramebuffer(glow.fbo); gl.deleteTexture(glow.tex); }
+      const tex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, tex); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, b.w, b.h, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      const fbo = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, fbo); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, tex, 0);
+      glow = { fbo, tex, w: b.w, h: b.h };
+    }
+    return Object.assign(glow, b);
+  };
   const mesh = gl.createVertexArray(); gl.bindVertexArray(mesh);
   const attr = (loc, d, size, type, norm) => { gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, d, gl.STATIC_DRAW); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, size, type, norm, 0, 0); };
   attr(0, m.pos, 3, gl.FLOAT, false); attr(1, m.nrm, 3, gl.BYTE, true); attr(2, m.depth, 1, gl.UNSIGNED_BYTE, false); attr(3, m.relief, 1, gl.BYTE, false); attr(4, col, 3, gl.UNSIGNED_BYTE, true);
@@ -147,6 +193,8 @@ export function createBrain(canvas, prep, { preserve = false } = {}) {
 
   const B = {
     gl, fit,
+    // swap in another fibre set (from prepareTracts); the caller lays the stage out again so the cord follows
+    useTracts(t) { Object.assign(prep, t); tracts.set(prep.tracts); },
     layout(geom) {
       G = geom;
       canvas.width = Math.round(G.W * G.sc); canvas.height = Math.round(G.fieldH * G.sc);
@@ -200,12 +248,22 @@ export function createBrain(canvas, prep, { preserve = false } = {}) {
       // 2. fibres, lit and depth-sorted
       gl.disable(gl.BLEND); gl.enable(gl.DEPTH_TEST); gl.depthFunc(gl.LESS);
       common(fibPr); gl.uniform1f(fibPr.u.uHalo, 1.25); gl.uniform1f(fibPr.u.uWide, wide); gl.uniform1f(fibPr.u.uBeat, e);
-      if (!noTracts) { volley(fibPr, amps, 0.06, 0.2); gl.bindVertexArray(tracts.vao); gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, nTr); }
-      volley(fibPr, [1, 1, 1, 1], 0.2, 0.5); gl.bindVertexArray(cordFib.vao); gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, cordFib.count);
+      if (!noTracts) { volley(fibPr, amps, 0.06, 0.2); gl.bindVertexArray(tracts.fvao); gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 8, nTr); }
+      volley(fibPr, [1, 1, 1, 1], 0.2, 0.5); gl.bindVertexArray(cordFib.fvao); gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 8, cordFib.count);
       // 3. the impulse's own light, shining through from the depth of the brain
       gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE); gl.disable(gl.DEPTH_TEST); gl.depthMask(false);
       common(linePr); gl.uniform1f(linePr.u.uWide, wide * 2.2); gl.uniform1f(linePr.u.uDepthFade, 1); gl.uniform1f(linePr.u.uGain, 0); gl.uniform1f(linePr.u.uPulseGain, 0.034);
-      if (!noTracts && heads.some(h => h >= 0 && h < 1.6)) { volley(linePr, amps, 0.05, 0.13); gl.bindVertexArray(tracts.vao); gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, nTr); }
+      if (!noTracts && heads.some(h => h >= 0 && h < 1.6)) {
+        const gb = glowBuffer();
+        gl.bindFramebuffer(gl.FRAMEBUFFER, gb.fbo); gl.viewport(0, 0, gb.w, gb.h); gl.disable(gl.STENCIL_TEST);
+        gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+        gl.uniform2f(linePr.u.uAnchor, G.cx - gb.x, G.yAnchor - gb.y); gl.uniform2f(linePr.u.uRes, gb.bw, gb.bh);   // page px of the buffer's own rectangle
+        volley(linePr, amps, 0.05, 0.13); gl.uniform1f(linePr.u.uCull, 1); gl.bindVertexArray(tracts.vao); gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, nTr);
+        gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.viewport(0, 0, canvas.width, canvas.height); gl.enable(gl.STENCIL_TEST);
+        gl.useProgram(compPr.p); gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, gb.tex); gl.uniform1i(compPr.u.uTex, 0);
+        gl.uniform4f(compPr.u.uRect, gb.x / G.W * 2 - 1, 1 - (gb.y + gb.bh) / G.fieldH * 2, (gb.x + gb.bw) / G.W * 2 - 1, 1 - gb.y / G.fieldH * 2);
+        gl.bindVertexArray(quad); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      }
       gl.disable(gl.STENCIL_TEST);
       // 4. the surface: cortex, cerebellum, brainstem and, in one piece with it, the cord
       gl.depthMask(true); gl.clear(gl.DEPTH_BUFFER_BIT);
@@ -214,7 +272,7 @@ export function createBrain(canvas, prep, { preserve = false } = {}) {
       if (!noMesh) surface();
       // 5. the thread to the heart
       gl.disable(gl.DEPTH_TEST);
-      common(linePr); gl.uniform1f(linePr.u.uGain, 1); gl.uniform1f(linePr.u.uPulseGain, 1.7); gl.uniform1f(linePr.u.uDepthFade, 0); volley(linePr, [1, 1, 1, 1], 0.42, 0.42);
+      common(linePr); gl.uniform1f(linePr.u.uCull, 0); gl.uniform1f(linePr.u.uGain, 1); gl.uniform1f(linePr.u.uPulseGain, 1.7); gl.uniform1f(linePr.u.uDepthFade, 0); volley(linePr, [1, 1, 1, 1], 0.42, 0.42);
       gl.bindVertexArray(thread.vao); gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, thread.count);
       gl.bindVertexArray(null); gl.depthMask(true);
     },

@@ -1,6 +1,7 @@
 /* The home stage: lays the brain, the smoke and the heart onto the page and runs the one heartbeat clock they share. */
-import { loadAll } from './data.js';
-import { prepareBrain, createBrain, SDF_W, SDF_H } from './brain.js';
+import { loadAll, loadPart } from './data.js';
+import { prepareBrain, prepareTracts, createBrain, SDF_W, SDF_H } from './brain.js';
+import { createPacer } from './pacer.js';
 import { createSmoke } from './smoke.js';
 import { createHeart } from './heart.js';
 import { T, SPEED, BURST_DELAY, beat, glow } from './clock.js';
@@ -28,7 +29,7 @@ const home = $('#home'), nameEl = $('.name'), mainEl = $('main'), stageC = $('#s
 const heartEl = $('#heart'), track = $('.track'), spine = $('.spine');
 
 let brain = null, smoke = null, heart = null, geom = null, arrive = 5 / SPEED, stageDrawn = false, heartDrawn = false;
-let prep = null, data = null;
+let prep = null, data = null, pacer = null, lastFrame = 0;
 const lost = new Set();                 // canvases whose WebGL context the browser has taken away
 
 function layout() {
@@ -67,15 +68,23 @@ function frame(now) {
   const sy = scrollY, vh = innerHeight, { n } = beat(t);
   if (sy < geom.fieldH + 80 && !(STILL_STAGE && stageDrawn)) {
     stageDrawn = true;
+    if (pacer && !reduce && !preserve) { if (lastFrame && pacer.tick(now - lastFrame)) lighten(); lastFrame = now; }
     brain.draw(t, reduce ? -1 : n, reduce ? 0.3 : glow(t), yawAt(t), { noMesh: NO_MESH, noTracts: NO_TRACTS });
     if (smoke && !reduce && !NO_SMOKE && sy <= smoke.height) smoke.draw(t, geom, at => Object.assign(brain.outline(yawAt(at)), { w: SDF_W, h: SDF_H }));
     drawn();
-  }
+  } else lastFrame = 0;                       // the stage is off screen: the gap until it is back is not a slow frame
   if (heart && sy + vh > geom.fieldH - 500 && sy < geom.fieldH + 600 && !(STILL_HEART && heartDrawn)) {   // the heart fires as each impulse arrives
     heartDrawn = true;
     heart.draw(t, arrive, { age: HEART_AGE != null ? HEART_AGE : reduce ? 0.9 : null, yaw: HEART_YAW != null ? HEART_YAW : reduce ? 0.1 : null });
     drawn();
   }
+}
+
+// A device that cannot keep the full fibre set smooth moves, once, to the lighter set phones use. The brain looks the
+// same at a glance; it simply has fewer streamlines in each bundle.
+async function lighten() {
+  try { brain.useTracts(prepareTracts(await loadPart('tracts-lite'))); relayout(); }
+  catch (err) { console.warn('the lighter fibre set did not load:', err.message); }
 }
 
 let lw = 0, lh = 0, rt;
@@ -95,6 +104,7 @@ async function start() {
     smoke = createSmoke(smokeC, { preserve });
     heart = createHeart(heartEl, data.heart, { preserve });
   } catch (err) { console.warn('the stage could not be built:', err.message); setStage('failed'); return; }
+  pacer = createPacer({ lite: prep.lite });
   if (!heart) html.dataset.heart = 'still';             // no heart context: its still image stays, the rest stays live
   watchContext(stageC, () => (brain = createBrain(stageC, prep, { preserve })));
   watchContext(smokeC, () => (smoke = createSmoke(smokeC, { preserve })) || true);

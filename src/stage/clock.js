@@ -10,6 +10,10 @@ export const beat = t => { const n = Math.floor(t / T); return { n, a: t - n * T
 export const amp = n => (n % BURST_EVERY === 0 ? 1 : SOFT);
 export const flash = a => { const d = a - TA; return d < 0 ? Math.exp(-d * d / 0.004) : Math.exp(-d / 0.32); };
 
+// How far from an impulse's front its glow still shows, in pulse widths ahead (exp(-d²/w²)) and tails behind
+// (exp(d/tail)): beyond these it is under a quarter of a percent of its peak, and the glow pass skips the segment.
+export const GLOW_CUT = { front: 2.5, tail: 6.2 };
+
 // Where the last four impulses have reached along a pathway (0 centre, 1 end); -1 when there is no such beat.
 export const heads = (t, n) => [0, 1, 2, 3].map(i => (n < 0 || n - i < 0 ? -1 : (t - (n - i) * T) * SPEED));
 export const amps = n => [0, 1, 2, 3].map(i => amp(n - i));
