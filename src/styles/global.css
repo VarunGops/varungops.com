@@ -37,6 +37,15 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .name::before{content:"";position:absolute;inset:-90% -14%;z-index:-1;
   background:radial-gradient(closest-side,rgba(0,0,0,.72),rgba(0,0,0,.4) 55%,transparent)}
 .descent{height:78svh}
+.menu{position:absolute;z-index:3;top:max(20px,env(safe-area-inset-top,0px));left:max(28px,env(safe-area-inset-left,0px));max-width:calc(100% - 56px)}
+.menu::before{content:"";position:absolute;inset:-60px -90px -70px -80px;z-index:-1;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(0,0,0,.78),rgba(0,0,0,.45) 60%,transparent)}
+.menu ul{display:flex;flex-wrap:wrap;gap:2px 30px;list-style:none;margin:0;padding:0}
+.menu a{display:inline-block;padding:10px 0;font:400 12px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:rgba(241,236,236,.86);text-decoration:none;
+  text-shadow:0 0 8px #000,0 0 16px #000,0 0 28px rgba(0,0,0,.9);transition:color .2s}
+.menu a:hover,.menu a:focus-visible{color:#fff}
+.menu a:hover{text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:7px;text-decoration-thickness:1px}
+@media (max-width:600px){.menu{left:max(16px,env(safe-area-inset-left,0px));top:max(12px,env(safe-area-inset-top,0px));max-width:calc(100% - 32px)}.menu ul{gap:0 18px}.menu a{padding:11px 0;font-size:11px;letter-spacing:.16em}}
 
 /* ---------- about + heart ---------- */
 .about{display:grid;grid-template-columns:1fr minmax(220px,400px) 1fr;gap:48px;align-items:center;max-width:1180px;margin-inline:auto}

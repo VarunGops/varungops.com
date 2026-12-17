@@ -9,12 +9,13 @@ import Credits from '../components/Credits.astro';
 import { STOPS } from '../lib/stops.js';
 import { stopData } from '../lib/content.js';
 const data = await stopData();
+const menu = STOPS.filter(s => data[s.id].open).map(s => ({ label: s.label, path: s.path }));   // every page that is open, in page order
 ---
 <Base person title="Varun Gopal Rajan" description="Dr Varun Gopal Rajan, doctor and MRes Clinical Sciences student at the University of Liverpool: clinical experience, research, teaching and how to get in touch.">
   <canvas id="scribbles" class="scribbles" aria-hidden="true" slot="before"></canvas>
   <canvas id="stage" class="layer" aria-hidden="true" slot="before"></canvas>
   <canvas id="smoke" class="layer" aria-hidden="true" slot="before"></canvas>
-  <Home />
+  <Home menu={menu} />
   <About d={data.about} />
   <div class="stops gutter">
     {STOPS.slice(1).map(s => { const d = data[s.id]; return <Stop id={s.id} label={s.label} side={s.side} heading={d.heading} kicker={d.kicker} intro={d.intro} href={d.open ? s.path : null} />; })}

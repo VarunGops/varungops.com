@@ -1,4 +1,9 @@
+---
+interface Props { menu: { label: string; path: string }[] }
+const { menu } = Astro.props;
+---
 <section class="home" id="home">
+  <nav class="menu" aria-label="Sections"><ul>{menu.map(m => <li><a href={m.path}>{m.label}</a></li>)}</ul></nav>
   <img class="still still-brain" src="/still/brain.webp" alt="A human brain seen from the right side, its lobes in colour, with the white-matter pathways visible inside it" width="1280" height="800" decoding="async" />
   <h1 class="name">Varun Gopal Rajan</h1>
 </section>

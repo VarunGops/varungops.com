@@ -251,3 +251,18 @@ test.describe('beyond the box', () => {
     expect(await sum()).toBe(before);
   });
 });
+
+test('a menu at the top left of the home page opens every section page, in page order', async ({ page }) => {
+  await page.goto('/');
+  const menu = page.getByRole('navigation', { name: 'Sections' });
+  await expect(menu).toBeVisible();
+  const box = await menu.boundingBox();
+  expect(box.x).toBeLessThan(60); expect(box.y).toBeLessThan(60);
+  const want = await page.locator('.stop h2 a, #about h2 a').evaluateAll(as => as.map(a => [a.closest('[data-label]').dataset.label, a.getAttribute('href')]));
+  const got = await menu.getByRole('link').evaluateAll(as => as.map(a => [a.textContent.trim(), a.getAttribute('href')]));
+  expect(got).toEqual(want);
+  for (const [label] of OPEN) expect(got.map(g => g[0])).toContain(label);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(page.viewportSize().width);
+  await menu.getByRole('link', { name: 'Research' }).click();
+  await expect(page).toHaveURL(/\/research\/$/);
+});
