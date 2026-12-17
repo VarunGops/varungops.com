@@ -153,6 +153,7 @@ a.stretch:focus-visible::after{outline:2px solid var(--red);outline-offset:2px}
 .stop .facts{margin-top:14px}
 .stop.left .facts{margin-left:auto}
 .go{display:inline-block;margin-top:20px;font:500 11px/1 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--red);text-decoration:none;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.stop .go{pointer-events:none}   /* only a label: the nudge on hover lifts it above the stretched link, so clicks must pass through to the link */
 .stop.right.open>div:hover .go,.about:has(.about-l:hover) .go,.about .go:hover{transform:translateX(8px)}
 .stop.left.open>div:hover .go{transform:translateX(-8px)}
 .stop.open>div:hover h2,.about-l:hover h2{color:#fff}

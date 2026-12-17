@@ -266,3 +266,17 @@ test('a menu at the top left of the home page opens every section page, in page 
   await menu.getByRole('link', { name: 'Research' }).click();
   await expect(page).toHaveURL(/\/research\/$/);
 });
+
+// "Read more" moves a little on hover; the move must not lift it above the heading's stretched link.
+test('hovering "Read more" keeps the link under the pointer, and clicking it opens the page', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'no hover on a phone');
+  for (const [label, path] of [['Research', '/research/'], ['Clinical Experience', '/clinical-experience/']]) {
+    await page.goto('/');
+    const go = page.locator(`[data-label="${label}"] .go`);
+    await go.scrollIntoViewIfNeeded(); const b = await go.boundingBox(); await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2); await page.waitForTimeout(600);
+    const hit = await go.evaluate(el => { const r = el.getBoundingClientRect(), t = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); return { link: !!t.closest('a'), cursor: getComputedStyle(t).cursor }; });
+    expect(hit).toEqual({ link: true, cursor: 'pointer' });
+    await page.mouse.down(); await page.mouse.up();
+    await expect(page).toHaveURL(new RegExp(path.replace(/\//g, '\\/') + '$'));
+  }
+});
