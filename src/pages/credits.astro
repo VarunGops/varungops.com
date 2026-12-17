@@ -1,0 +1,21 @@
+---
+// Every credit on the site, by page. Each page's footer links to its entry here.
+import Detail from '../layouts/Detail.astro';
+import { STOPS } from '../lib/stops.js';
+import { stopData } from '../lib/content.js';
+import { HOME, ART, shareAlike } from '../lib/credits.js';
+const data = await stopData();
+const entries = [
+  { id: 'home', title: 'Home page', lines: HOME, note: shareAlike(null) },
+  ...STOPS.filter(s => s.art && data[s.id].open).map(s => ({ id: s.id, title: s.label, lines: ART[s.art], note: shareAlike(s.art) })),
+];
+---
+<Detail title="Credits" description="The sources of the anatomy and the moving backgrounds on this site, page by page, with their licences.">
+  <h1>Credits</h1>
+  <p class="credits-intro">The anatomy on this site is built from real scientific data, and the moving backgrounds follow open-licence artwork. All of it is used under their licences, credited here page by page.</p>
+  {entries.map(e => <section class="credit-entry" id={e.id}>
+    <h2>{e.title}</h2>
+    <ul>{e.lines.map(l => <li>{l}</li>)}</ul>
+    {e.note && <p>{e.note}</p>}
+  </section>)}
+</Detail>

@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { credited } from './credited.js';
 
 // The home page keeps a short introduction for each section; the whole section opens on its own page,
 // sliding in from the side it sits on. Reduced motion keeps software WebGL from starving these tests.
@@ -199,7 +200,7 @@ for (const [name, path, still, credit, lit, draftOnly] of [
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(375);
       expect(asked).toContain(`/data/${name}-lite.bin`);
       expect(await page.locator('img.still-art').evaluate(i => i.currentSrc)).toContain(`/still/${name}-phone.webp`);   // framed as the phone draws it
-      await expect(page.getByRole('contentinfo')).toContainText(credit);
+      await credited(page, credit);
     });
   });
 }

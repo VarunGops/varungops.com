@@ -16,5 +16,5 @@ const back = stop.side === 'right' ? '← Varun Gopal Rajan' : 'Varun Gopal Raja
     <slot />
     <p class="back"><a href={`/#${stop.id}`} data-back>{stop.side === 'right' ? '← Back' : 'Back →'}</a></p>
   </article>
-  {stop.art && <Credits slot="after" art={stop.art} />}
+  {stop.art && <Credits slot="after" at={stop.id} />}
 </Base>

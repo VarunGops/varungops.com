@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { credited } from './credited.js';
 
 // These tests are about the written content. Reduced motion draws the stage once instead of animating it,
 // which keeps software WebGL in the test browser from starving them.
@@ -64,9 +65,28 @@ test('the page describes itself for search and sharing', async ({ page }) => {
   const ld = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent());
   expect(ld['@type']).toBe('Person'); expect(ld.name).toBe('Varun Gopal Rajan'); expect(ld.sameAs).toContain('https://www.linkedin.com/in/varun-g-rajan-a4a80a213'); expect(ld.sameAs).toContain('https://orcid.org/0009-0001-4362-1531');
 });
-test('the footer credits all three anatomy sources', async ({ page }) => {
-  await page.goto('/'); const f = page.getByRole('contentinfo');
-  for (const s of ['MNI ICBM 152 2009c', 'HCP-1065 tractography atlas', 'Human Connectome Project', 'BodyParts3D', 'CC BY-SA 4.0']) await expect(f).toContainText(s);
+test('the home page credits all three anatomy sources', async ({ page }) => {
+  await page.goto('/'); await credited(page, 'MNI ICBM 152 2009c');
+  for (const t of ['HCP-1065 tractography atlas', 'Human Connectome Project', 'BodyParts3D', 'CC BY-SA 4.0']) await expect(page.locator('#home')).toContainText(t);
+});
+
+test('one credits page: every open page ends with a single Credits link to its own entry, and nothing else', async ({ page }) => {
+  await page.goto('/');
+  const pages = ['/', ...await page.getByRole('navigation', { name: 'Sections' }).getByRole('link').evaluateAll(as => as.map(a => a.getAttribute('href')))];
+  for (const path of pages) {
+    await page.goto(path);
+    const footer = page.getByRole('contentinfo');
+    await expect(footer).toHaveCount(1);
+    await expect(footer.getByRole('link')).toHaveCount(1);
+    await expect(footer).not.toContainText('CC BY');
+    const href = await footer.getByRole('link', { name: 'Credits' }).getAttribute('href');
+    const id = path === '/' ? 'home' : path.slice(1, -1);
+    expect(href).toBe(`/credits/#${id}`);
+  }
+  await page.goto('/credits/');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Credits');
+  for (const path of pages) await expect(page.locator(`#${path === '/' ? 'home' : path.slice(1, -1)}`)).toBeVisible();
+  await expect(page.locator('main')).toContainText('used under their licences');
 });
 
 test('the CV can be downloaded as a PDF', async ({ page, request }) => {

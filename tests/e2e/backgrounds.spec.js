@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { credited } from './credited.js';
 
 // The backgrounds behind the section pages' anatomy (#bg): their own canvas, started once the anatomy is live,
 // dimmed under the words, and never able to take the anatomy down with them.
@@ -86,7 +87,7 @@ test.describe('About: pulse rings', () => {
   });
   test('the credit names the source', async ({ page }) => {
     await page.goto('/about/');
-    await expect(page.getByRole('contentinfo')).toContainText('Pulse rings adapted from Jaume Sánchez’s DOF Tunnel (Codevember 2016), CC BY 4.0.');
+    await credited(page, 'Pulse rings adapted from Jaume Sánchez’s DOF Tunnel (Codevember 2016), CC BY 4.0.');
   });
 });
 
@@ -107,7 +108,7 @@ test.describe('Clinical Experience: graphite flow lines', () => {
   });
   test('the credit names the source', async ({ page }) => {
     await page.goto('/clinical-experience/');
-    await expect(page.getByRole('contentinfo')).toContainText('Flow lines adapted from Jaume Sánchez’s Lines on a sphere (Codevember 2016), CC BY 4.0.');
+    await credited(page, 'Flow lines adapted from Jaume Sánchez’s Lines on a sphere (Codevember 2016), CC BY 4.0.');
   });
 });
 
@@ -146,7 +147,7 @@ test.describe('Life: glowing lines', () => {
   });
   test('the credit names the source', async ({ page }) => {
     await page.goto('/life/');
-    await expect(page.getByRole('contentinfo')).toContainText('The glowing lines are adapted from Jaume Sánchez’s Lines (Codevember 2016), CC BY 4.0.');
+    await credited(page, 'The glowing lines are adapted from Jaume Sánchez’s Lines (Codevember 2016), CC BY 4.0.');
   });
 });
 
@@ -202,7 +203,7 @@ test.describe('Research: the deep field of real cells', () => {
   });
   test('the credit names the source', async ({ page }) => {
     await page.goto('/research/');
-    await expect(page.getByRole('contentinfo')).toContainText('The deep field follows Jaume Sánchez’s Starfield (Codevember 2016), CC BY 4.0.');
+    await credited(page, 'The deep field follows Jaume Sánchez’s Starfield (Codevember 2016), CC BY 4.0.');
   });
 });
 
@@ -222,7 +223,7 @@ test.describe('Teaching: the particle stream', () => {
   });
   test('the credit names the source', async ({ page }) => {
     await page.goto('/teaching/');
-    await expect(page.getByRole('contentinfo')).toContainText('The particle stream follows Jaume Sánchez’s Plasma waves (Codevember 2017), CC BY 4.0.');
+    await credited(page, 'The particle stream follows Jaume Sánchez’s Plasma waves (Codevember 2017), CC BY 4.0.');
   });
 });
 
@@ -246,7 +247,7 @@ test.describe('Writing: flowing line ribbons', () => {
   });
   test('the credit names the source', async ({ page }) => {
     await page.goto('/writing/');
-    await expect(page.getByRole('contentinfo')).toContainText('The flowing line ribbons follow Jaume Sánchez’s Strange Attractors (Codevember 2016), CC BY 4.0.');
+    await credited(page, 'The flowing line ribbons follow Jaume Sánchez’s Strange Attractors (Codevember 2016), CC BY 4.0.');
   });
 });
 
@@ -269,6 +270,6 @@ test.describe('Collaborate: complementary colours from two sides', () => {
   });
   test('the credit names the source', async ({ page }) => {
     await page.goto('/collaborate/');
-    await expect(page.getByRole('contentinfo')).toContainText('The fluid follows Pavel Dobryakov’s WebGL Fluid Simulation (MIT).');
+    await credited(page, 'The fluid follows Pavel Dobryakov’s WebGL Fluid Simulation (MIT).');
   });
 });
