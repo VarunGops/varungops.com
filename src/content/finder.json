@@ -130,6 +130,66 @@
   ]
  },
  {
+  "symptom": "Gradual loss of memory",
+  "to": [
+   {
+    "note": "dementia",
+    "label": "Dementia",
+    "section": "Clinical Features"
+   }
+  ]
+ },
+ {
+  "symptom": "Confusion that comes and goes, with visual hallucinations",
+  "to": [
+   {
+    "note": "dementia",
+    "label": "Lewy body dementia",
+    "section": "Lewy body dementia"
+   }
+  ]
+ },
+ {
+  "symptom": "Confusion with unsteady walking and abnormal eye movements",
+  "to": [
+   {
+    "note": "dementia",
+    "label": "Wernicke–Korsakoff disease",
+    "section": "Wernicke–Korsakoff disease"
+   }
+  ]
+ },
+ {
+  "symptom": "Change in personality or behavior",
+  "to": [
+   {
+    "note": "dementia",
+    "label": "Frontotemporal dementia",
+    "section": "Fronto-temporal dementia"
+   }
+  ]
+ },
+ {
+  "symptom": "Numb, clumsy hands with a stiff or unsteady walk",
+  "to": [
+   {
+    "note": "cervical-disc-disease-and-cervical-spondylotic-myelopathy",
+    "label": "Cervical myelopathy",
+    "section": "Clinical features"
+   }
+  ]
+ },
+ {
+  "symptom": "Pain from the neck down one arm",
+  "to": [
+   {
+    "note": "cervical-disc-disease-and-cervical-spondylotic-myelopathy",
+    "label": "Cervical radiculopathy",
+    "section": "Cervical radiculopathy — root syndromes"
+   }
+  ]
+ },
+ {
   "symptom": "Back pain with fever or leg weakness",
   "to": [
    {
