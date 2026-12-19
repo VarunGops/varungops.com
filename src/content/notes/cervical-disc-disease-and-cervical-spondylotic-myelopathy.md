@@ -3,6 +3,7 @@ title: Cervical Disc Disease and Cervical Spondylotic Myelopathy
 specialty: Neurosurgery
 summary: "Degenerative cervical spine disease from a neurosurgical viewpoint: cervical radiculopathy by root level and its examination signs, and cervical spondylotic (degenerative cervical) myelopathy, its grading with the Nurick and mJOA scales, and how surgery is chosen. Updated to the AO Spine degenerative cervical myelopathy guideline."
 checked: 2026-12
+aliases: ["Cervical Radiculopathy", "Herniated Cervical Disc", "Cervical Disc Herniation", "Cervical Spondylotic Myelopathy", "CSM", "Degenerative Cervical Myelopathy", "DCM", "Cervical Myelopathy", "ACDF", "Anterior Cervical Discectomy and Fusion", "Spurling's Sign", "Nurick Grade", "mJOA"]
 sources:
   - Greenberg MS. Handbook of Neurosurgery. Thieme.
   - "Textbook of Focused Neurosurgery, 1st ed. 2017"
@@ -21,6 +22,7 @@ The **neurosurgical** approach to degenerative cervical spine disease: **cervica
 
 </aside>
 
+
 ## Snapshot
 **Cervical disc herniation (HCD)** typically begins without any identifiable trauma or strain, often noticed on waking (in a population study only about 15% of cervical radiculopathy cases followed exertion or trauma).[^1] [^2] [^3] Because there are **8 cervical nerve roots and only 7 cervical vertebrae**, in the cervical region the **nerve root exits *above* the pedicle of its like-numbered vertebra** (the opposite of the lumbar spine), so a HCD usually impinges on the nerve **exiting at the level of the herniation** — e.g. a **C6–7 disc causes C7 radiculopathy**.[^1] [^2]
 
@@ -30,6 +32,7 @@ The **neurosurgical** approach to degenerative cervical spine disease: **cervica
 In the **lumbar** spine a typical posterolateral herniated disc spares the root exiting at that interspace and hits the root **one level below** (L5–S1 → S1). In the **cervical** spine the root exits *above* its like-numbered pedicle, so the disc compresses the root **exiting at the same level** (C6–7 → C7).[^1] Contrast the lumbar rule in [Lumbar Disc Herniation and Sciatica](/notes/lumbar-disc-herniation-and-sciatica/) and Prolapsed Intervertebral Disc.
 
 </aside>
+
 
 ## Anatomy and clinical facts
 1. In the cervical region, the **nerve root exits above the pedicle** of its like-numbered vertebra.[^1] [^2]
@@ -50,6 +53,7 @@ The **C7 root is the one most often affected (C6–7 disc), followed by C6 (C5�
 | **C5–6** | **C6** | Biceps and brachioradialis | Elbow flexion, wrist extension | Radial forearm, thumb (± index finger) |
 | **C6–7** | **C7** | Triceps | Elbow extension (triceps); wrist flexion and finger extension may also be weak | Middle finger |
 | **C7–T1** | **C8** | Finger jerk (no reliable standard reflex) | Finger flexors, hand intrinsics | Fingers 4 and 5, medial forearm |
+
 [^2] (Table 19.8) [^4] [^5]
 
 ### Provocative and relief signs
@@ -84,6 +88,7 @@ The combination of clumsy hands (loss of fine motor control, hand-intrinsic wast
 
 </aside>
 
+
 ### The 5 clinical syndromes of CSM (Crandall and Batzdorf)
 1. **Transverse lesion syndrome** — corticospinal + spinothalamic tracts and posterior columns, with segmental anterior-horn involvement; **most frequent**, possibly the "end-stage".[^9] [^2]
 2. **Motor system syndrome** — corticospinal tract + anterior horn with minimal/no sensory deficit → LMN findings in the arms and UMN findings in the legs; **can mimic ALS**.[^9] [^2]
@@ -109,6 +114,7 @@ The combination of clumsy hands (loss of fine motor control, hand-intrinsic wast
 | **3** | Difficulty in walking that prevents full-time employment or doing all housework, but **does not need someone else's help to walk** |
 | **4** | Able to walk **only with someone else's help or a walking frame** |
 | **5** | Chair-bound or bedridden |
+
 [^9] (Table 18-35) [^2] [^12]
 
 ### Modified Japanese Orthopaedic Association (mJOA) score
@@ -120,6 +126,7 @@ The **original JOA score** is a 17-point scale covering upper- and lower-limb mo
 **Moderate (mJOA 12–14) and severe (mJOA ≤ 11) DCM: surgery is recommended.** **Mild DCM (mJOA 15–17): offer either surgery or a supervised trial of structured rehabilitation**, with surgery if the patient deteriorates or fails to improve on non-operative care.[^10] [^14]
 
 </aside>
+
 
 ## Investigations
 - **MRI — the study of choice** for initial evaluation of both radiculopathy and myelopathy.[^1] [^2] A **"banana"-shaped cord** on axial images is associated with CSM; "**snake-eyes**" (two symmetric foci of T2 high signal in the anterior horns) may reflect cystic cord necrosis and is associated with a poorer outcome.[^9] See Magnetic Resonance Imaging (MRI): Principles.
@@ -158,13 +165,16 @@ Acute cord compression presenting with myelopathy or SCI — including **complet
 
 </aside>
 
+
 ## Clinical Pearls
+
 <aside class="callout callout-tip">
 <p class="callout-title">C7 is the commonest cervical radiculopathy</p>
 
 The **C7 root (C6–7 disc)** is the most commonly involved, causing **C7 radiculopathy** (triceps weakness, diminished triceps reflex, middle-finger sensory loss). The C6 root (C5–6) is next.[^3] [^2]
 
 </aside>
+
 
 <aside class="callout callout-tip">
 <p class="callout-title">Hand-intrinsic + triceps weakness is an early motor sign of CSM</p>
@@ -173,28 +183,6 @@ Unlike radiculopathy (segmental), CSM's early motor findings are typically weakn
 
 </aside>
 
-## Test Yourself
-#flashcards/neurosurgery
-
-- A C6–7 herniated cervical disc compresses which root, and what is the motor/reflex pattern? :: **C7 root** — weakness of **elbow extension (triceps)** (± wrist flexion and finger extension), diminished **triceps** reflex, sensory loss over the **middle finger**.[^2] [^4]
-- Why does a cervical disc hit the same-level root while a lumbar disc hits the level below? :: There are **8 cervical roots but only 7 cervical vertebrae**, so the cervical root exits **above** its like-numbered pedicle; the disc therefore compresses the root **exiting at the level of the herniation** (C6–7 → C7).[^1]
-- What is the most common cause of myelopathy in patients over 55, and how often does asymptomatic cord compression progress? :: **Cervical spondylotic (degenerative cervical) myelopathy**; about **8% at 1 year and about 23% over a median of 44 months** develop myelopathy.[^9] [^18]
-- What is Spurling's sign and what is it analogous to? :: **Radicular pain reproduced by downward pressure on the vertex while tilting the head toward the symptomatic side** — analogous to the **straight-leg-raise** for lumbar disc herniation; highly specific, poorly sensitive.[^1]
-- Define the Nurick grades. :: **0** = root signs without cord disease; **1** = cord signs, no walking difficulty; **2** = slight difficulty walking, still in full-time work; **3** = walking difficulty preventing full-time work but no help needed to walk; **4** = walks only with another person's help or a frame; **5** = chair-bound or bedridden.[^9] [^19]
-- An mJOA score is out of how many points, and what are the severity bands? :: **0–18 (18 = normal)**; **mild 15–17, moderate 12–14, severe 0–11**.[^20]
-- Which reflex sign points to cord compression at about C5–6? :: The **inverted radial reflex** (finger flexion when the brachioradialis reflex is elicited).[^9]
-
-<details class="callout callout-question"><summary>Why is ACDF, rather than a posterior approach, used for a centrally herniated cervical disc — and what is its commonest complication?</summary>
-
-ACDF allows **safe removal of osteophytes** and is the **only practical way to deal directly with a centrally herniated disc**; the trade-off is increased stress on adjacent levels and (in multilevel cases) devascularization of intervening vertebral bodies. Its **most common complication is dysphagia**.[^1]
-
-</details>
-
-<details class="callout callout-question"><summary>A patient with DCM has an mJOA of 13. Does the evidence favor surgery?</summary>
-
-Yes — mJOA 12–14 is **moderate DCM**, for which the AO Spine guideline **recommends surgical decompression**. Surgery is also recommended for severe DCM (mJOA ≤ 11); for mild DCM (15–17) either surgery or a supervised trial of structured rehabilitation is reasonable.[^16] [^20]
-
-</details>
 
 ## Sources
 - Greenberg MS. Handbook of Neurosurgery. Thieme. (§18.3 Intervertebral disc herniation — cervical disc herniation; §18.4 Degenerative disc/spine disease — cervical spinal stenosis & cervical spondylotic myelopathy; Tables 18-29, 18-30, 18-35.)
@@ -205,20 +193,71 @@ Yes — mJOA 12–14 is **moderate DCM**, for which the AO Spine guideline **rec
 - Sakaura H et al. C5 palsy after decompression surgery for cervical myelopathy: review of the literature. *Spine* 2003;28:2447-51.
 - Wilson JR et al. Frequency, timing, and predictors of neurological dysfunction in the nonmyelopathic patient with cervical spinal cord compression. *Spine* 2013;38(22 Suppl 1):S37-54.
 
+## Test yourself
+
+<details class="callout callout-question"><summary>A C6–7 herniated cervical disc compresses which root, and what is the motor/reflex pattern?</summary>
+
+**C7 root** — weakness of **elbow extension (triceps)** (± wrist flexion and finger extension), diminished **triceps** reflex, sensory loss over the **middle finger**.[^2] [^4]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Why does a cervical disc hit the same-level root while a lumbar disc hits the level below?</summary>
+
+There are **8 cervical roots but only 7 cervical vertebrae**, so the cervical root exits **above** its like-numbered pedicle; the disc therefore compresses the root **exiting at the level of the herniation** (C6–7 → C7).[^1]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What is the most common cause of myelopathy in patients over 55, and how often does asymptomatic cord compression progress?</summary>
+
+**Cervical spondylotic (degenerative cervical) myelopathy**; about **8% at 1 year and about 23% over a median of 44 months** develop myelopathy.[^9] [^18]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What is Spurling&#x27;s sign and what is it analogous to?</summary>
+
+**Radicular pain reproduced by downward pressure on the vertex while tilting the head toward the symptomatic side** — analogous to the **straight-leg-raise** for lumbar disc herniation; highly specific, poorly sensitive.[^1]
+
+</details>
+
+
+<details class="callout callout-question"><summary>An mJOA score is out of how many points, and what are the severity bands?</summary>
+
+**0–18 (18 = normal)**; **mild 15–17, moderate 12–14, severe 0–11**.[^19]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Which reflex sign points to cord compression at about C5–6?</summary>
+
+The **inverted radial reflex** (finger flexion when the brachioradialis reflex is elicited).[^9]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Why is ACDF, rather than a posterior approach, used for a centrally herniated cervical disc — and what is its commonest complication?</summary>
+
+ACDF allows **safe removal of osteophytes** and is the **only practical way to deal directly with a centrally herniated disc**; the trade-off is increased stress on adjacent levels and (in multilevel cases) devascularization of intervening vertebral bodies. Its **most common complication is dysphagia**.[^1]
+
+</details>
+
+
+<details class="callout callout-question"><summary>A patient with DCM has an mJOA of 13. Does the evidence favor surgery?</summary>
+
+Yes — mJOA 12–14 is **moderate DCM**, for which the AO Spine guideline **recommends surgical decompression**. Surgery is also recommended for severe DCM (mJOA ≤ 11); for mild DCM (15–17) either surgery or a supervised trial of structured rehabilitation is reasonable.[^16] [^19]
+
+</details>
+
+
+### Facts to remember
+
+- Define the Nurick grades. :: **0** = root signs without cord disease; **1** = cord signs, no walking difficulty; **2** = slight difficulty walking, still in full-time work; **3** = walking difficulty preventing full-time work but no help needed to walk; **4** = walks only with another person's help or a frame; **5** = chair-bound or bedridden.[^9] [^20]
+
 ## See also
-- **Differential:** 
-  - Motor Neurone Disease — atrophic hand weakness without sensory change, distinguishes from CSM.
-  - Multiple Sclerosis — demyelinating myelopathy in younger, relapsing-remitting patients.
-- **Complications & sequelae:** Spinal Cord Injury — central-cord syndrome on a stenotic canal, even without fracture.
-- **Investigations:** Magnetic Resonance Imaging (MRI): Principles — the study of choice for cord compression here.
-- **Underlying anatomy / physiology / pathology:** Anatomy of the Back and Vertebral Column — cervical root, disc and cord anatomy.
 - **Related & same-system:**
   - [Lumbar Disc Herniation and Sciatica](/notes/lumbar-disc-herniation-and-sciatica/) — the lumbar counterpart (opposite root rule; cauda equina).
-  - Lumbar Spinal Stenosis and Spondylolisthesis — degenerative lumbar canal narrowing and listhesis.
-  - Spinal Cord Disorders — medical-neurology view of cord compression (Neurology).
-  - Cervical and Lumbar Spondylosis — orthopedic degenerative overview (Orthopedics).
-  - Prolapsed Intervertebral Disc — disc-prolapse mechanics and the exit-root rule (Orthopedics).
-  - Neurosurgical Examination and Clinical Localization — provocative signs and root/cord localization.
 
 [^1]: Greenberg Handbook of Neurosurgery, §18.3
 [^2]: Focused Neurosurgery, Ch. 19
@@ -238,5 +277,5 @@ Yes — mJOA 12–14 is **moderate DCM**, for which the AO Spine guideline **rec
 [^16]: Fehlings MG et al. Global Spine J 2017
 [^17]: Sakaura H et al. Spine 2003;28:2447-51
 [^18]: Wilson JR et al. Spine 2013
-[^19]: Nurick S. Brain 1972
-[^20]: Tetreault L et al. Eur Spine J 2017
+[^19]: Tetreault L et al. Eur Spine J 2017
+[^20]: Nurick S. Brain 1972

@@ -3,6 +3,7 @@ title: Headache and Migraine
 specialty: Neurology
 summary: "A study note on headache: red flags, tension-type headache, migraine, cluster headache and the other trigeminal autonomic cephalalgias, trigeminal neuralgia, the brief paroxysmal headaches, and low-CSF-pressure headache, with ICHD-3 criteria and current UK treatment."
 checked: 2026-12
+aliases: ["Headache", "Migraine", "Tension-type headache", "Cluster headache", "Migrainous neuralgia", "Trigeminal neuralgia", "Tic douloureux", "Headache syndromes"]
 sources:
   - "Davidson's Principles and Practice of Medicine, 21e"
   - "Harrison's Principles of Internal Medicine, 20e"
@@ -28,6 +29,7 @@ Headache is a very common complaint but, without other symptoms or neurological 
 - **New headache over the age of 50, especially with pain over one or both temples** → consider **giant cell arteritis** (tender, thickened or pulseless temporal arteries; jaw claudication).[^3]
 
 </aside>
+
 
 **Primary headache syndromes:** tension-type headache; migraine; cluster headache and other trigeminal autonomic cephalalgias; trigeminal neuralgia (classified by ICHD-3 with the painful cranial neuropathies); persistent idiopathic facial pain; and other primary headaches such as cough, exertional and stabbing headaches.[^4]
 **Secondary causes:** intracranial bleeding (subdural, subarachnoid, intracerebral); raised intracranial pressure (tumor, idiopathic intracranial hypertension); infection (meningitis, encephalitis, abscess); inflammatory disease (giant cell arteritis, vasculitis, arthritis); post-herpetic neuralgia; referred pain (orbit, temporomandibular joint, neck).[^1]
@@ -69,6 +71,7 @@ Classic triad: **paroxysmal headache, nausea and/or vomiting, and an aura of foc
 
 </aside>
 
+
 ---
 
 ## Cluster headache (migrainous neuralgia)
@@ -101,11 +104,13 @@ Lancinating pain, most often in the **second and third divisions** of the trigem
 | Cluster (migrainous neuralgia) | Severe unilateral with ptosis, tearing, conjunctival injection, nasal congestion | 15–180 min, every other day to 8×/day | Orbital/temporal | Men about 3:1; bouts over weeks/months |
 | Paroxysmal hemicrania | Severe unilateral with autonomic features | 2–30 min, more than 5×/day | Orbital/temporal | No male predominance; **absolute response to indomethacin** |
 | SUNCT/SUNA* | Severe, stabbing; may be triggered by touch | 1–600 s, at least daily | Orbital/temporal/trigeminal | Preventive options include lamotrigine |
+
 [^21] *SUNCT = Short-lasting Unilateral Neuralgiform headache attacks with Conjunctival injection and Tearing; SUNA = with cranial Autonomic symptoms.
 
 **Headache associated with sexual activity and exercise:** more common in men (ratios 1.2:1 to 3:1) and can occur at any sexually active age; a sudden severe headache at or near orgasm (or a dull ache that builds with excitement), without vomiting or neck stiffness. A first episode must be distinguished from SAH (CT ± CSF) and reversible cerebral vasoconstriction syndrome. Prevention with propranolol or indomethacin taken before activity is sometimes used.[^22]
 
 ## Clinical Pearls
+
 <aside class="callout callout-tip">
 <p class="callout-title">Analgesic (medication-overuse) headache</p>
 
@@ -113,12 +118,14 @@ Frequent use of acute headache drugs — particularly **codeine and other opioid
 
 </aside>
 
+
 <aside class="callout callout-tip">
 <p class="callout-title">Indomethacin-responsive</p>
 
 **Paroxysmal hemicrania and hemicrania continua** respond absolutely to indomethacin; this response is part of their diagnostic criteria and points to specific treatment.[^24]
 
 </aside>
+
 
 ## ICHD-3 criteria, red flags and the wider trigeminal autonomic cephalalgias
 
@@ -145,6 +152,7 @@ For migraine, the US population-based AMPP study found a 1-year prevalence of 17
 
 </aside>
 
+
 ### Tension-type headache: frequency bands
 ICHD-3 classifies tension-type headache by frequency. **Infrequent episodic:** at least 10 episodes occurring on less than 1 day a month on average (fewer than 12 days a year). **Frequent episodic:** at least 10 episodes on 1–14 days a month on average for more than 3 months. **Chronic:** 15 or more days a month on average for more than 3 months (180 or more days a year); it may be unremitting. Episodes last 30 minutes to 7 days. At least two of four features are required — bilateral, pressing or tightening (non-pulsating), mild or moderate, and **not aggravated by routine physical activity**. There must be no nausea or vomiting and no more than one of photophobia or phonophobia; in the chronic form, no more than one of photophobia, phonophobia or mild nausea is allowed. Pericranial tenderness on palpation supports the diagnosis.[^31]
 
@@ -164,67 +172,21 @@ The criteria require recurrent unilateral paroxysmal pain in one or more trigemi
 
 For an acute severe exacerbation, the EAN guideline lists **intravenous fosphenytoin or lidocaine** (under monitoring and specialist direction). Surgery is offered when medical treatment fails or is not tolerated: **microvascular decompression** through a retrosigmoid (suboccipital) craniotomy, which moves the offending vessel away from the root, gives the most durable relief (70% pain-free without medication at 10 years in a large series), at the cost of small risks of ipsilateral hearing loss (about 1%), CSF leak, stroke or hematoma.[^38]
 
-## Test Yourself
-<details class="callout callout-question"><summary>What are the three components of the migraine symptom triad, and what distinguishes &#x27;classical&#x27; from &#x27;common&#x27; migraine?</summary>
-
-Paroxysmal headache, nausea/vomiting, and an aura of focal neurological symptoms. Migraine with aura was formerly called 'classical'; migraine without aura (headache with associated features, no aura) was formerly 'common'.[^8]
-
-</details>
-
-<details class="callout callout-question"><summary>How does the speed of a migrainous sensory aura differ from a partial sensory seizure?</summary>
-
-A migrainous sensory aura spreads slowly over 20–30 minutes; the sensory disturbance of a focal seizure spreads ('marches') over seconds.[^1]
-
-</details>
-
-#flashcards/neurology
-What drug treats trigeminal neuralgia, and at what maximum dose?::Carbamazepine (or oxcarbazepine) first-line; carbamazepine is started low and increased gradually, usually to 200 mg three or four times daily, with a licensed maximum of 1,200 mg daily for this indication.[^20]
-
-How are acute cluster headache attacks aborted?::A subcutaneous or nasal triptan, or 100% oxygen at 12 L/min or more via a non-rebreathing mask (oral migraine treatments act too slowly for such short attacks).[^39]
-
-Name the drugs NICE suggests for migraine prophylaxis, with a typical dose.::Propranolol 80–160 mg daily in divided doses; topiramate 25 mg at night increasing to 50–100 mg daily (contraindicated in pregnancy and in women of childbearing potential unless the Pregnancy Prevention Programme is in place); or amitriptyline starting at 10 mg at night and titrated.[^40]
-
-What are the morning features of headache caused by raised intracranial pressure?::Worse in the morning, with morning vomiting, worse on bending forward, coughing or straining; usually a dull ache.[^1]
-
-A patient with 45-minute nightly retro-orbital attacks paces the room; a patient with a 12-hour hemicranial headache lies still in the dark. Why does the behavior split?::Cluster headache causes restlessness or agitation (part of its ICHD-3 criteria), whereas migraine is aggravated by routine physical activity, light and sound, so the person seeks stillness.[^41]
-
-How does the question "does moving around make it worse?" help separate migraine from tension-type headache?::Aggravation by routine physical activity is one of the four pain characteristics for migraine (2 needed), while non-aggravation is one of the four characteristics for tension-type headache (2 needed), so the answer pushes the two diagnoses in opposite directions — but neither criterion is decisive on its own.[^42]
-
-<details class="callout callout-question"><summary>If vasodilatation is not the cause of migraine pain, what is, and why does it matter?</summary>
-
-Activation of the trigeminovascular system: trigeminal neurons release CGRP and other neuropeptides, and meningeal and central pain pathways become sensitized, with cortical spreading depression underlying the aura. Vessel caliber changes follow rather than cause the pain, which is why CGRP-directed drugs work and why a triptan is not simply a vasoconstrictor.[^27]
-
-</details>
-
-Attack duration sorts the trigeminal autonomic cephalalgias. Give the ladder.::1–600 seconds, at least daily: SUNCT/SUNA; 2–30 minutes, more than 5 a day: paroxysmal hemicrania (responds absolutely to indomethacin); 15–180 minutes, every other day to 8 a day, in bouts: cluster headache.[^43]
-
-<details class="callout callout-question"><summary>A 68-year-old woman has one-second electric shocks in the right cheek when she brushes her teeth. The diagnosis is clinically secure. Why is an MRI still recommended?</summary>
-
-To classify the condition rather than to make the diagnosis: neurovascular compression with root changes (classical), an underlying cause such as multiple sclerosis or a cerebellopontine angle tumor (secondary), or a normal scan (idiopathic). No clinical feature reliably excludes secondary TN, so the EAN guideline recommends MRI for everyone.[^37]
-
-</details>
-
-Why does prescribing daily analgesics for chronic tension-type headache defeat itself?::Taking simple analgesics on 15 or more days a month for over 3 months can cause medication-overuse headache, so the treatment sustains the symptom. Prophylaxis (acupuncture or amitriptyline) is preferred for the chronic form.[^44]
-
-Name the SNNOOP10 red flags for secondary headache.::Systemic symptoms/fever; Neoplasm history; Neurological deficit; Onset sudden; Older age (after 65); and the P's — Pattern change or recent onset, Positional, Precipitated by sneeze/cough/exercise, Papilledema, Progressive/atypical, Pregnancy/puerperium, Painful eye with autonomic features, Post-traumatic, Pathology of the immune system (e.g. HIV), Painkiller overuse or new drug.[^25]
-
-Steroids are given in a cluster bout without being the long-term drug. What is the logic?::Verapamil is first-line prevention but takes time to reach an effective dose, so a short course of oral steroid is used as a bridge that can end the bout while verapamil is titrated.[^45]
-
 ## Harrison's (20e) perspective
 
 ### Classification — ICHD-3 (International Classification of Headache Disorders)
-Primary headaches are grouped as: **1. Migraine** (without aura / with aura / chronic / complications); **2. Tension-type headache (TTH)**; **3. Trigeminal autonomic cephalalgias (TACs)** — cluster, paroxysmal hemicrania, SUNCT/SUNA, hemicrania continua; **4. Other primary headache disorders** (primary cough, exercise, sexual-activity, thunderclap, cold-stimulus, stabbing, nummular and hypnic headache, and new daily persistent headache).[^46] A useful rule of thumb: **migraine is headache *with* associated features, while tension-type headache is headache *without* them**. Most patients who present with disabling headache have migraine.[^47]
+Primary headaches are grouped as: **1. Migraine** (without aura / with aura / chronic / complications); **2. Tension-type headache (TTH)**; **3. Trigeminal autonomic cephalalgias (TACs)** — cluster, paroxysmal hemicrania, SUNCT/SUNA, hemicrania continua; **4. Other primary headache disorders** (primary cough, exercise, sexual-activity, thunderclap, cold-stimulus, stabbing, nummular and hypnic headache, and new daily persistent headache).[^39] A useful rule of thumb: **migraine is headache *with* associated features, while tension-type headache is headache *without* them**. Most patients who present with disabling headache have migraine.[^40]
 
 ### Migraine pathophysiology (trigeminovascular system)
-- Migraine is a leading cause of disability worldwide (third-highest cause of disability in people under 50 in GBD 2015). An attack can have four phases: **premonitory (prodrome)** — yawning, fatigue, mood change, neck discomfort, polyuria, food cravings (hours to days); **aura** (in a minority of patients); **headache**; and **postdrome**.[^48]
-- Mechanism: dysfunction of brainstem and hypothalamic systems that modulate sensory input leads to activation of the **trigeminocervical complex** and release of **CGRP** at trigeminal terminals; second-order neurons project to the thalamus, with modulation by the **dorsal raphe, locus coeruleus and periaqueductal gray**. **Serotonin (5-HT)** and **dopamine** are both implicated (migraineurs are hypersensitive to dopamine agonists, which can provoke yawning, nausea and vomiting).[^47]
-- **Familial hemiplegic migraine (FHM)** is a channelopathy: **FHM1 = CACNA1A** (P/Q-type calcium channel), **FHM2 = ATP1A2** (Na⁺/K⁺-ATPase), **FHM3 = SCN1A** (sodium channel); PRRT2 has been proposed as a further gene.[^49]
+- Migraine is a leading cause of disability worldwide (third-highest cause of disability in people under 50 in GBD 2015). An attack can have four phases: **premonitory (prodrome)** — yawning, fatigue, mood change, neck discomfort, polyuria, food cravings (hours to days); **aura** (in a minority of patients); **headache**; and **postdrome**.[^41]
+- Mechanism: dysfunction of brainstem and hypothalamic systems that modulate sensory input leads to activation of the **trigeminocervical complex** and release of **CGRP** at trigeminal terminals; second-order neurons project to the thalamus, with modulation by the **dorsal raphe, locus coeruleus and periaqueductal gray**. **Serotonin (5-HT)** and **dopamine** are both implicated (migraineurs are hypersensitive to dopamine agonists, which can provoke yawning, nausea and vomiting).[^40]
+- **Familial hemiplegic migraine (FHM)** is a channelopathy: **FHM1 = CACNA1A** (P/Q-type calcium channel), **FHM2 = ATP1A2** (Na⁺/K⁺-ATPase), **FHM3 = SCN1A** (sodium channel); PRRT2 has been proposed as a further gene.[^42]
 
 ### Migraine diagnosis & disability
-Simplified criteria: attacks lasting **4–72 h** with a normal examination, at least 2 of (unilateral, throbbing, aggravated by movement, moderate–severe) and at least 1 of (nausea/vomiting, photophobia with phonophobia).[^50] **Chronic migraine** is headache on 15 or more days a month for more than 3 months, with migraine features on at least 8 of those days. Disability is measured with the **MIDAS** (Migraine Disability Assessment) score. "Basilar(-type) migraine" is now called **migraine with brainstem aura**. Migraine is a common, often unrecognized, cause of episodic vertigo (vestibular migraine, in the ICHD-3 appendix), sometimes with aura but no headache.[^51]
+Simplified criteria: attacks lasting **4–72 h** with a normal examination, at least 2 of (unilateral, throbbing, aggravated by movement, moderate–severe) and at least 1 of (nausea/vomiting, photophobia with phonophobia).[^43] **Chronic migraine** is headache on 15 or more days a month for more than 3 months, with migraine features on at least 8 of those days. Disability is measured with the **MIDAS** (Migraine Disability Assessment) score. "Basilar(-type) migraine" is now called **migraine with brainstem aura**. Migraine is a common, often unrecognized, cause of episodic vertigo (vestibular migraine, in the ICHD-3 appendix), sometimes with aura but no headache.[^44]
 
 ### Acute migraine pharmacotherapy (US doses)
-Three main classes: **NSAIDs**, **5-HT1B/1D agonists (triptans and ergots)** and **dopamine-receptor antagonists**. Newer classes: **gepants** (CGRP-receptor antagonists — e.g. rimegepant, ubrogepant) and **ditans** (5-HT1F agonist — lasmiditan, which acts on neurons rather than blood vessels).[^50]
+Three main classes: **NSAIDs**, **5-HT1B/1D agonists (triptans and ergots)** and **dopamine-receptor antagonists**. Newer classes: **gepants** (CGRP-receptor antagonists — e.g. rimegepant, ubrogepant) and **ditans** (5-HT1F agonist — lasmiditan, which acts on neurons rather than blood vessels).[^43]
 
 | Class | Examples & dose |
 |---|---|
@@ -232,20 +194,21 @@ Three main classes: **NSAIDs**, **5-HT1B/1D agonists (triptans and ergots)** and
 | Triptans (oral) | **Sumatriptan 50–100 mg** (US maximum 200 mg/day); **rizatriptan 10 mg** and **eletriptan 40 mg** (among the most effective); zolmitriptan 2.5 mg; naratriptan/frovatriptan (slower, well tolerated) |
 | Triptan/ergot non-oral | Sumatriptan **6 mg SC**; dihydroergotamine 1 mg IV/IM/SC; nasal sumatriptan, zolmitriptan or dihydroergotamine |
 | Dopamine antagonists | Metoclopramide 10 mg, prochlorperazine 10 mg (parenteral); IV **prochlorperazine was clearly superior to IV hydromorphone** in an emergency-department RCT |
-[^52]
 
-- **Triptans are contraindicated in coronary and cerebrovascular disease**; they work best taken at the onset of headache rather than during the aura. Combining **naproxen 500 mg with sumatriptan** improves the response and reduces recurrence.[^47]
-- **Opioids** are a poor choice: they do not target the mechanism, were much less effective than prochlorperazine in a randomized trial, and carry risks of medication-overuse headache and dependence. NICE advises against them.[^53]
-- **Neuromodulation:** single-pulse transcranial magnetic stimulation (sTMS) and non-invasive vagus nerve stimulation (nVNS) devices have FDA clearance for acute migraine.[^47]
+Source:[^45]
+
+- **Triptans are contraindicated in coronary and cerebrovascular disease**; they work best taken at the onset of headache rather than during the aura. Combining **naproxen 500 mg with sumatriptan** improves the response and reduces recurrence.[^40]
+- **Opioids** are a poor choice: they do not target the mechanism, were much less effective than prochlorperazine in a randomized trial, and carry risks of medication-overuse headache and dependence. NICE advises against them.[^46]
+- **Neuromodulation:** single-pulse transcranial magnetic stimulation (sTMS) and non-invasive vagus nerve stimulation (nVNS) devices have FDA clearance for acute migraine.[^40]
 
 ### Medication-overuse headache
-Acute medications — especially **opioid- or barbiturate-containing compound analgesics** — can drive a refractory daily or near-daily headache. Warn patients who have headache on 2 or more days a week about frequent analgesic use. The ICHD-3 thresholds are given in the Clinical Pearls above. (Davidson's calls this "analgesic headache", emphasizing codeine.)[^54]
+Acute medications — especially **opioid- or barbiturate-containing compound analgesics** — can drive a refractory daily or near-daily headache. Warn patients who have headache on 2 or more days a week about frequent analgesic use. The ICHD-3 thresholds are given in the Clinical Pearls above. (Davidson's calls this "analgesic headache", emphasizing codeine.)[^47]
 
 ### Migraine prevention
-Harrison's suggests considering prevention when attacks occur on about 4 or more days a month; benefit may take 2–12 weeks to appear, and treatment is usually continued for about 6 months before tapering. Older established options include **propranolol, timolol, sodium valproate and topiramate**; amitriptyline/nortriptyline, candesartan, flunarizine, venlafaxine and pizotifen are also used. **OnabotulinumtoxinA** is effective in *chronic* (not episodic) migraine. **Anti-CGRP monoclonal antibodies** — erenumab (receptor), and eptinezumab, fremanezumab and galcanezumab (ligand) — and oral gepants for prevention are now available, usually after several conventional preventives have failed. In the UK, valproate and topiramate are subject to MHRA pregnancy prevention requirements.[^55]
+Harrison's suggests considering prevention when attacks occur on about 4 or more days a month; benefit may take 2–12 weeks to appear, and treatment is usually continued for about 6 months before tapering. Older established options include **propranolol, timolol, sodium valproate and topiramate**; amitriptyline/nortriptyline, candesartan, flunarizine, venlafaxine and pizotifen are also used. **OnabotulinumtoxinA** is effective in *chronic* (not episodic) migraine. **Anti-CGRP monoclonal antibodies** — erenumab (receptor), and eptinezumab, fremanezumab and galcanezumab (ligand) — and oral gepants for prevention are now available, usually after several conventional preventives have failed. In the UK, valproate and topiramate are subject to MHRA pregnancy prevention requirements.[^48]
 
 ### Trigeminal autonomic cephalalgias (TACs) — differentiating table
-TACs are short-lasting unilateral head pains with **cranial autonomic features** (lacrimation, conjunctival injection, nasal congestion, ptosis); they are often misdiagnosed as "sinus headache". Harrison's advises **pituitary imaging and pituitary function tests in all patients with a TAC**, as pituitary tumors can present this way, and MRI with contrast is the recommended initial imaging.[^56]
+TACs are short-lasting unilateral head pains with **cranial autonomic features** (lacrimation, conjunctival injection, nasal congestion, ptosis); they are often misdiagnosed as "sinus headache". Harrison's advises **pituitary imaging and pituitary function tests in all patients with a TAC**, as pituitary tumors can present this way, and MRI with contrast is the recommended initial imaging.[^49]
 
 | Feature | Cluster | Paroxysmal hemicrania | SUNCT/SUNA |
 |---|---|---|---|
@@ -257,14 +220,15 @@ TACs are short-lasting unilateral head pains with **cranial autonomic features**
 | Indomethacin | — | **Absolute response** (diagnostic) | — |
 | Acute Rx | Sumatriptan SC/nasal, **100% O₂**, nVNS | (no effective abortive) | IV lidocaine |
 | Preventive | **Verapamil** (up to 960 mg/day, with ECG monitoring), lithium, topiramate | **Indomethacin** (at least 150 mg/day initially, up to 225 mg/day) | Lamotrigine, topiramate, gabapentin |
-[^57]
 
-- **Cluster:** lifetime prevalence about 1 in 1,000; deep, excruciating retro-orbital pain; **periodicity** is central (attacks at the same time of day, bouts usually lasting 2 weeks to 3 months); attacks are often nocturnal; patients are **restless and pace** (unlike migraine, in which patients lie still). Acute treatment: **100% oxygen at 12 L/min or more for 15–20 minutes**, or sumatriptan 6 mg SC. Short-term prevention: a course of oral prednisone/prednisolone (Harrison's gives 60 mg daily for 7 days, then taper) or a greater occipital nerve block. Long-term: **verapamil**, which needs a baseline ECG and ECG checks with each dose increase — in one audit, **19% developed arrhythmias** (mostly first-degree heart block) and 36% bradycardia. Refractory cases: sphenopalatine ganglion stimulation or deep brain stimulation in specialist centers.[^58]
-- **Paroxysmal hemicrania:** a **complete response to indomethacin** is the hallmark; needing unusually high doses should raise suspicion of a secondary cause (e.g. a sellar lesion) and prompt MRI.[^59]
-- **SUNCT** (with both conjunctival injection and tearing) / **SUNA** (with no more than one of these): stabbing periorbital pain lasting 1–600 s, often triggered by touch. The most common mimic of SUNCT is a posterior fossa lesion.[^60]
+Source:[^50]
+
+- **Cluster:** lifetime prevalence about 1 in 1,000; deep, excruciating retro-orbital pain; **periodicity** is central (attacks at the same time of day, bouts usually lasting 2 weeks to 3 months); attacks are often nocturnal; patients are **restless and pace** (unlike migraine, in which patients lie still). Acute treatment: **100% oxygen at 12 L/min or more for 15–20 minutes**, or sumatriptan 6 mg SC. Short-term prevention: a course of oral prednisone/prednisolone (Harrison's gives 60 mg daily for 7 days, then taper) or a greater occipital nerve block. Long-term: **verapamil**, which needs a baseline ECG and ECG checks with each dose increase — in one audit, **19% developed arrhythmias** (mostly first-degree heart block) and 36% bradycardia. Refractory cases: sphenopalatine ganglion stimulation or deep brain stimulation in specialist centers.[^51]
+- **Paroxysmal hemicrania:** a **complete response to indomethacin** is the hallmark; needing unusually high doses should raise suspicion of a secondary cause (e.g. a sellar lesion) and prompt MRI.[^52]
+- **SUNCT** (with both conjunctival injection and tearing) / **SUNA** (with no more than one of these): stabbing periorbital pain lasting 1–600 s, often triggered by touch. The most common mimic of SUNCT is a posterior fossa lesion.[^53]
 
 ### Tension-type headache (Harrison's)
-TTH is bilateral, tight, band-like pain **without** nausea, photophobia with phonophobia, throbbing or aggravation by movement — this lack of features separates it from migraine. It is probably a disorder of central pain modulation; there is *no clear evidence that muscle "tension" or contraction causes it*. Acute treatment: simple analgesics or NSAIDs (triptans do not help pure TTH). For chronic TTH, **amitriptyline** is the drug with the best evidence; trials of onabotulinumtoxinA were negative.[^47]
+TTH is bilateral, tight, band-like pain **without** nausea, photophobia with phonophobia, throbbing or aggravation by movement — this lack of features separates it from migraine. It is probably a disorder of central pain modulation; there is *no clear evidence that muscle "tension" or contraction causes it*. Acute treatment: simple analgesics or NSAIDs (triptans do not help pure TTH). For chronic TTH, **amitriptyline** is the drug with the best evidence; trials of onabotulinumtoxinA were negative.[^40]
 
 <aside class="callout callout-note">
 <p class="callout-title">Trigeminal neuralgia</p>
@@ -273,69 +237,194 @@ Harrison's covers trigeminal neuralgia in **Ch. 433** (with Bell's palsy and oth
 
 </aside>
 
+
 ## Adams & Victor's perspective — low-CSF-pressure (orthostatic) headache and spontaneous intracranial hypotension
 
-Adams & Victor's Ch. 29 describes a distinctive headache caused by **low CSF pressure or volume** — most familiar after lumbar puncture (CSF leaking through the dural hole), but also occurring **spontaneously**, sometimes after straining or minor trauma, often with no obvious cause.[^61]
+Adams & Victor's Ch. 29 describes a distinctive headache caused by **low CSF pressure or volume** — most familiar after lumbar puncture (CSF leaking through the dural hole), but also occurring **spontaneously**, sometimes after straining or minor trauma, often with no obvious cause.[^54]
 
 ### The orthostatic headache syndrome
+
 <aside class="callout callout-danger">
 <p class="callout-title">Cardinal feature — postural dependence</p>
 
-The **key feature is that the headache comes on or worsens on sitting or standing and eases on lying flat** (after post-LP headache, typically within minutes; in spontaneous intracranial hypotension the timing varies and the postural quality can fade over time). The syndrome is **more than a headache**: neck and upper back pain, nausea and vomiting, muffled hearing, tinnitus and dizziness are common, and neck stiffness may be enough to raise the question of meningitis after an LP (absence of fever usually settles this).[^62]
+The **key feature is that the headache comes on or worsens on sitting or standing and eases on lying flat** (after post-LP headache, typically within minutes; in spontaneous intracranial hypotension the timing varies and the postural quality can fade over time). The syndrome is **more than a headache**: neck and upper back pain, nausea and vomiting, muffled hearing, tinnitus and dizziness are common, and neck stiffness may be enough to raise the question of meningitis after an LP (absence of fever usually settles this).[^55]
 
 </aside>
 
-- The CSF opening pressure is **low (below 60 mm CSF)** in some patients, but only about a third of patients with imaging-confirmed spontaneous intracranial hypotension have a pressure this low, so a normal pressure does not exclude it and LP should not be done solely to measure pressure.[^63]
-- Other features: an occasional **sixth-nerve palsy (one or both sides)**, diplopia, and hearing disturbance.[^64]
-- **Brain sagging:** a rare presentation with apathy, disinhibition and daytime sleepiness resembling **behavioral-variant frontotemporal dementia**; the most severe cases present with **reduced consciousness or stupor** from downward displacement of the diencephalon and brain stem.[^64]
+
+- The CSF opening pressure is **low (below 60 mm CSF)** in some patients, but only about a third of patients with imaging-confirmed spontaneous intracranial hypotension have a pressure this low, so a normal pressure does not exclude it and LP should not be done solely to measure pressure.[^56]
+- Other features: an occasional **sixth-nerve palsy (one or both sides)**, diplopia, and hearing disturbance.[^57]
+- **Brain sagging:** a rare presentation with apathy, disinhibition and daytime sleepiness resembling **behavioral-variant frontotemporal dementia**; the most severe cases present with **reduced consciousness or stupor** from downward displacement of the diencephalon and brain stem.[^57]
 
 ### Imaging — brain sag and dural enhancement
+
 <aside class="callout callout-tip">
 <p class="callout-title">Diffuse pachymeningeal gadolinium enhancement</p>
 
-MRI features of intracranial hypotension include **diffuse dural (pachymeningeal) enhancement with gadolinium**, **subdural fluid collections** (hygromas, or hematomas — a particular risk in anticoagulated patients), **engorgement of venous sinuses**, **pituitary enlargement (hyperemia)** and **sagging of the brain** (mnemonic SEEPS). Up to about 20% of patients with spontaneous intracranial hypotension have a normal brain MRI.[^65] See Subdural Hematoma.
+MRI features of intracranial hypotension include **diffuse dural (pachymeningeal) enhancement with gadolinium**, **subdural fluid collections** (hygromas, or hematomas — a particular risk in anticoagulated patients), **engorgement of venous sinuses**, **pituitary enlargement (hyperemia)** and **sagging of the brain** (mnemonic SEEPS). Up to about 20% of patients with spontaneous intracranial hypotension have a normal brain MRI.[^58] See Subdural Hematoma.
 
 </aside>
 
+
 ### Spontaneous intracranial hypotension — finding the leak
-Spontaneous intracranial hypotension is caused by a spinal CSF leak of one of three types: a **dural tear** (often ventral, caused by a calcified disc "microspur"), a **leaking meningeal diverticulum**, or a **CSF–venous fistula** (a direct connection between the spinal subarachnoid space and a paraspinal vein, most often in the lower thoracic spine). Patients with **heritable connective tissue disorders** (e.g. Marfan and Ehlers–Danlos syndromes) are at greater risk. First-line imaging is **contrast-enhanced MRI brain plus whole-spine MRI**; a spinal longitudinal extradural CSF collection points to a dural tear. If a blood patch fails, the leak is localized with **dynamic CT myelography or digital subtraction myelography** (lateral decubitus for CSF–venous fistulas) in a specialist center.[^62]
+Spontaneous intracranial hypotension is caused by a spinal CSF leak of one of three types: a **dural tear** (often ventral, caused by a calcified disc "microspur"), a **leaking meningeal diverticulum**, or a **CSF–venous fistula** (a direct connection between the spinal subarachnoid space and a paraspinal vein, most often in the lower thoracic spine). Patients with **heritable connective tissue disorders** (e.g. Marfan and Ehlers–Danlos syndromes) are at greater risk. First-line imaging is **contrast-enhanced MRI brain plus whole-spine MRI**; a spinal longitudinal extradural CSF collection points to a dural tear. If a blood patch fails, the leak is localized with **dynamic CT myelography or digital subtraction myelography** (lateral decubitus for CSF–venous fistulas) in a specialist center.[^55]
 
 ### Treatment — the epidural blood patch
+
 <aside class="callout callout-tip">
 <p class="callout-title">Blood patch is the first-line treatment</p>
 
-For **spontaneous intracranial hypotension**, UK consensus recommends a **non-targeted epidural blood patch** of at least 20 mL (20–40 mL as tolerated) of the patient's own blood as first-line treatment, within 2 weeks of onset; about **64% respond to the first patch**, and it can be repeated after 2–4 weeks. Blood injected in the lumbar region spreads widely in the epidural space, so it can work even when the leak is higher up. Non-responders need myelography and targeted treatment (targeted patching or fibrin glue, surgical repair, or transvenous embolization of a CSF–venous fistula). Bed rest, hydration and caffeine are used for symptom relief but should not delay definitive treatment. In **post-dural-puncture headache**, which usually resolves within 2 weeks, an epidural blood patch is used for persistent or disabling symptoms.[^66] **Atraumatic (pencil-point) needles** reduce the risk of post-dural-puncture headache (11.0% vs 4.2% in a meta-analysis of 110 trials); enforced bed rest after LP probably does not prevent it.[^67]
+For **spontaneous intracranial hypotension**, UK consensus recommends a **non-targeted epidural blood patch** of at least 20 mL (20–40 mL as tolerated) of the patient's own blood as first-line treatment, within 2 weeks of onset; about **64% respond to the first patch**, and it can be repeated after 2–4 weeks. Blood injected in the lumbar region spreads widely in the epidural space, so it can work even when the leak is higher up. Non-responders need myelography and targeted treatment (targeted patching or fibrin glue, surgical repair, or transvenous embolization of a CSF–venous fistula). Bed rest, hydration and caffeine are used for symptom relief but should not delay definitive treatment. In **post-dural-puncture headache**, which usually resolves within 2 weeks, an epidural blood patch is used for persistent or disabling symptoms.[^59] **Atraumatic (pencil-point) needles** reduce the risk of post-dural-puncture headache (11.0% vs 4.2% in a meta-analysis of 110 trials); enforced bed rest after LP probably does not prevent it.[^60]
 
 </aside>
+
 
 <aside class="callout callout-info">
 <p class="callout-title">Contrast with raised-pressure headache</p>
 
-Low-CSF-pressure headache is **postural (worse upright, relieved lying down)** — the mirror image of **raised-ICP headache** (worse in the morning, worse on bending, coughing or straining). Both can cause a **false-localizing 6th-nerve palsy**. See [Idiopathic Intracranial Hypertension](/notes/idiopathic-intracranial-hypertension/) and Raised Intracranial Pressure and Coma.[^68]
+Low-CSF-pressure headache is **postural (worse upright, relieved lying down)** — the mirror image of **raised-ICP headache** (worse in the morning, worse on bending, coughing or straining). Both can cause a **false-localizing 6th-nerve palsy**. See [Idiopathic Intracranial Hypertension](/notes/idiopathic-intracranial-hypertension/) and Raised Intracranial Pressure and Coma.[^61]
 
 </aside>
 
-#flashcards/neurology
-What is the defining clinical feature of a low-CSF-pressure (intracranial hypotension) headache?::It is orthostatic — it develops or worsens on sitting or standing and eases on lying flat.[^61]
 
-What CSF opening pressure and MRI findings characterize spontaneous intracranial hypotension?::An opening pressure below 60 mm CSF in some (only about a third of confirmed cases), and on MRI diffuse pachymeningeal enhancement, subdural collections, venous engorgement, pituitary enlargement and brain sagging (SEEPS); the MRI is normal in up to ~20%.[^69]
 
-What is the first-line treatment for spontaneous intracranial hypotension, and how often does it work?::A non-targeted epidural blood patch of at least 20 mL (20–40 mL) of autologous blood; about 64% respond to the first patch, and it can be repeated after 2–4 weeks before moving to myelography and targeted treatment.[^70]
+
+
+
+
+
+
+
+
+## Test yourself
+
+<details class="callout callout-question"><summary>What are the three components of the migraine symptom triad, and what distinguishes &#x27;classical&#x27; from &#x27;common&#x27; migraine?</summary>
+
+Paroxysmal headache, nausea/vomiting, and an aura of focal neurological symptoms. Migraine with aura was formerly called 'classical'; migraine without aura (headache with associated features, no aura) was formerly 'common'.[^8]
+
+</details>
+
+
+<details class="callout callout-question"><summary>How does the speed of a migrainous sensory aura differ from a partial sensory seizure?</summary>
+
+A migrainous sensory aura spreads slowly over 20–30 minutes; the sensory disturbance of a focal seizure spreads ('marches') over seconds.[^1]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What drug treats trigeminal neuralgia, and at what maximum dose?</summary>
+
+Carbamazepine (or oxcarbazepine) first-line; carbamazepine is started low and increased gradually, usually to 200 mg three or four times daily, with a licensed maximum of 1,200 mg daily for this indication.[^20]
+
+</details>
+
+
+<details class="callout callout-question"><summary>How are acute cluster headache attacks aborted?</summary>
+
+A subcutaneous or nasal triptan, or 100% oxygen at 12 L/min or more via a non-rebreathing mask (oral migraine treatments act too slowly for such short attacks).[^62]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What are the morning features of headache caused by raised intracranial pressure?</summary>
+
+Worse in the morning, with morning vomiting, worse on bending forward, coughing or straining; usually a dull ache.[^1]
+
+</details>
+
+
+<details class="callout callout-question"><summary>A patient with 45-minute nightly retro-orbital attacks paces the room; a patient with a 12-hour hemicranial headache lies still in the dark. Why does the behavior split?</summary>
+
+Cluster headache causes restlessness or agitation (part of its ICHD-3 criteria), whereas migraine is aggravated by routine physical activity, light and sound, so the person seeks stillness.[^63]
+
+</details>
+
+
+<details class="callout callout-question"><summary>How does the question &quot;does moving around make it worse?&quot; help separate migraine from tension-type headache?</summary>
+
+Aggravation by routine physical activity is one of the four pain characteristics for migraine (2 needed), while non-aggravation is one of the four characteristics for tension-type headache (2 needed), so the answer pushes the two diagnoses in opposite directions — but neither criterion is decisive on its own.[^64]
+
+</details>
+
+
+<details class="callout callout-question"><summary>If vasodilatation is not the cause of migraine pain, what is, and why does it matter?</summary>
+
+Activation of the trigeminovascular system: trigeminal neurons release CGRP and other neuropeptides, and meningeal and central pain pathways become sensitized, with cortical spreading depression underlying the aura. Vessel caliber changes follow rather than cause the pain, which is why CGRP-directed drugs work and why a triptan is not simply a vasoconstrictor.[^27]
+
+</details>
+
+
+<details class="callout callout-question"><summary>A 68-year-old woman has one-second electric shocks in the right cheek when she brushes her teeth. The diagnosis is clinically secure. Why is an MRI still recommended?</summary>
+
+To classify the condition rather than to make the diagnosis: neurovascular compression with root changes (classical), an underlying cause such as multiple sclerosis or a cerebellopontine angle tumor (secondary), or a normal scan (idiopathic). No clinical feature reliably excludes secondary TN, so the EAN guideline recommends MRI for everyone.[^37]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Why does prescribing daily analgesics for chronic tension-type headache defeat itself?</summary>
+
+Taking simple analgesics on 15 or more days a month for over 3 months can cause medication-overuse headache, so the treatment sustains the symptom. Prophylaxis (acupuncture or amitriptyline) is preferred for the chronic form.[^65]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Steroids are given in a cluster bout without being the long-term drug. What is the logic?</summary>
+
+Verapamil is first-line prevention but takes time to reach an effective dose, so a short course of oral steroid is used as a bridge that can end the bout while verapamil is titrated.[^66]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What is the defining clinical feature of a low-CSF-pressure (intracranial hypotension) headache?</summary>
+
+It is orthostatic — it develops or worsens on sitting or standing and eases on lying flat.[^54]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What CSF opening pressure and MRI findings characterize spontaneous intracranial hypotension?</summary>
+
+An opening pressure below 60 mm CSF in some (only about a third of confirmed cases), and on MRI diffuse pachymeningeal enhancement, subdural collections, venous engorgement, pituitary enlargement and brain sagging (SEEPS); the MRI is normal in up to ~20%.[^67]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What is the first-line treatment for spontaneous intracranial hypotension, and how often does it work?</summary>
+
+A non-targeted epidural blood patch of at least 20 mL (20–40 mL) of autologous blood; about 64% respond to the first patch, and it can be repeated after 2–4 weeks before moving to myelography and targeted treatment.[^68]
+
+</details>
+
+
+### Facts to remember
+
+Name the drugs NICE suggests for migraine prophylaxis, with a typical dose.::Propranolol 80–160 mg daily in divided doses; topiramate 25 mg at night increasing to 50–100 mg daily (contraindicated in pregnancy and in women of childbearing potential unless the Pregnancy Prevention Programme is in place); or amitriptyline starting at 10 mg at night and titrated.[^69]
+
+
+
+
+
+
+
+
+
+
+
+Attack duration sorts the trigeminal autonomic cephalalgias. Give the ladder.::1–600 seconds, at least daily: SUNCT/SUNA; 2–30 minutes, more than 5 a day: paroxysmal hemicrania (responds absolutely to indomethacin); 15–180 minutes, every other day to 8 a day, in bouts: cluster headache.[^70]
+
+
+
+
+
+Name the SNNOOP10 red flags for secondary headache.::Systemic symptoms/fever; Neoplasm history; Neurological deficit; Onset sudden; Older age (after 65); and the P's — Pattern change or recent onset, Positional, Precipitated by sneeze/cough/exercise, Papilledema, Progressive/atypical, Pregnancy/puerperium, Painful eye with autonomic features, Post-traumatic, Pathology of the immune system (e.g. HIV), Painkiller overuse or new drug.[^25]
 
 ## See also
 - **Differential:**
-  - Subarachnoid Hemorrhage — thunderclap headache to exclude before calling it migraine.
-  - Giant Cell Arteritis — over-50 temporal headache mimic.
   - [Idiopathic Intracranial Hypertension](/notes/idiopathic-intracranial-hypertension/) — raised-pressure headache without a mass.
-  - Vestibular Disorders — vertigo/dizziness that is often migraine.
-- **Complications & sequelae:**
-  - Subdural Hematoma — risk with low-CSF-pressure (orthostatic) headache.
 - **Underlying anatomy / physiology / pathology:**
-  - Raised Intracranial Pressure and Coma — the raised-ICP headache pattern contrasted here.
   - [Brain-stem Syndromes and Cranial Nerve Disorders](/notes/brain-stem-syndromes-and-cranial-nerve-disorders/) — trigeminal neuralgia and cranial-nerve context.
 - **Related & same-system:**
   - [Horner's Syndrome](/notes/horners-syndrome/) — accompanies the cluster-headache attack.
-
 ## Sources
 - Davidson's Principles and Practice of Medicine. 21st ed. Edinburgh: Elsevier; 2010. Ch. 26 — Neurological disease.
 - Harrison's Principles of Internal Medicine. 20th ed. McGraw-Hill; 2018. Ch. 422 — Migraine and Other Primary Headache Disorders.
@@ -400,35 +489,35 @@ What is the first-line treatment for spontaneous intracranial hypotension, and h
 [^36]: ICHD-3 13.1.1; Bendtsen et al., Eur J Neurol 2019; Katusic et al., Ann Neurol 1990
 [^37]: ICHD-3 13.1.1; Bendtsen et al., Eur J Neurol 2019
 [^38]: Bendtsen et al., Eur J Neurol 2019; Barker et al., NEJM 1996
-[^39]: Davidson's 21e, Ch. 26; NICE CG150
-[^40]: NICE CG150; patient.info: Migraine prophylaxis in adults; MHRA Drug Safety Update 2024
-[^41]: ICHD-3 1.1, 3.1
-[^42]: ICHD-3 1.1, 2.1
-[^43]: ICHD-3 3.1–3.3
-[^44]: ICHD-3 8.2; NICE CG150
-[^45]: Harrison's 20e, Ch. 422; NICE CG150
-[^46]: Harrison's 20e, Ch. 422; ICHD-3
-[^47]: Harrison's 20e, Ch. 422
-[^48]: Harrison's 20e, Ch. 422; ICHD-3 1
-[^49]: Harrison's 20e, Ch. 422; ICHD-3 1.2.3.1; J Headache Pain 2023 review
-[^50]: Harrison's 20e, Ch. 422; ICHD-3 1.1
-[^51]: Harrison's 20e, Ch. 422; ICHD-3 1.2.2, 1.3, A1.6.6
-[^52]: Harrison's 20e, Ch. 422; Friedman et al., Neurology 2017
-[^53]: Harrison's 20e, Ch. 422; Friedman et al., Neurology 2017; NICE CG150
-[^54]: Harrison's 20e, Ch. 422; ICHD-3 8.2
-[^55]: Harrison's 20e, Ch. 422; NICE CG150; MHRA Drug Safety Updates
-[^56]: Harrison's 20e, Ch. 422; ACR Appropriateness Criteria Headache 2022 update
-[^57]: Harrison's 20e, Ch. 422; ICHD-3 3.1–3.3; Cohen et al., Neurology 2007
-[^58]: Harrison's 20e, Ch. 422; Fischera et al., Cephalalgia 2008; ICHD-3 3.1; NICE CG150; Cohen et al., Neurology 2007
-[^59]: Harrison's 20e, Ch. 422; ICHD-3 3.2
-[^60]: Harrison's 20e, Ch. 422; ICHD-3 3.3
-[^61]: Adams & Victor's Neurology 12e, Ch. 29; ICHD-3 7.2
-[^62]: Adams & Victor's Neurology 12e, Ch. 29; ICHD-3 7.2.3; Cheema et al., Pract Neurol 2023
-[^63]: Adams & Victor's Neurology 12e, Ch. 29; ICHD-3 7.2; Cheema et al., Pract Neurol 2023
-[^64]: Adams & Victor's Neurology 12e, Ch. 29; Cheema et al., Pract Neurol 2023
-[^65]: Adams & Victor's Neurology 12e, Ch. 29; Schievink, JAMA 2006; Cheema et al., Pract Neurol 2023
-[^66]: Adams & Victor's Neurology 12e, Ch. 29; Cheema et al., Pract Neurol 2023; ICHD-3 7.2.1
-[^67]: Adams & Victor's Neurology 12e, Ch. 29; Nath et al., Lancet 2018
-[^68]: Adams & Victor's Neurology 12e, Ch. 29
-[^69]: ICHD-3 7.2; Schievink, JAMA 2006; Cheema et al., Pract Neurol 2023
-[^70]: Cheema et al., Pract Neurol 2023
+[^39]: Harrison's 20e, Ch. 422; ICHD-3
+[^40]: Harrison's 20e, Ch. 422
+[^41]: Harrison's 20e, Ch. 422; ICHD-3 1
+[^42]: Harrison's 20e, Ch. 422; ICHD-3 1.2.3.1; J Headache Pain 2023 review
+[^43]: Harrison's 20e, Ch. 422; ICHD-3 1.1
+[^44]: Harrison's 20e, Ch. 422; ICHD-3 1.2.2, 1.3, A1.6.6
+[^45]: Harrison's 20e, Ch. 422; Friedman et al., Neurology 2017
+[^46]: Harrison's 20e, Ch. 422; Friedman et al., Neurology 2017; NICE CG150
+[^47]: Harrison's 20e, Ch. 422; ICHD-3 8.2
+[^48]: Harrison's 20e, Ch. 422; NICE CG150; MHRA Drug Safety Updates
+[^49]: Harrison's 20e, Ch. 422; ACR Appropriateness Criteria Headache 2022 update
+[^50]: Harrison's 20e, Ch. 422; ICHD-3 3.1–3.3; Cohen et al., Neurology 2007
+[^51]: Harrison's 20e, Ch. 422; Fischera et al., Cephalalgia 2008; ICHD-3 3.1; NICE CG150; Cohen et al., Neurology 2007
+[^52]: Harrison's 20e, Ch. 422; ICHD-3 3.2
+[^53]: Harrison's 20e, Ch. 422; ICHD-3 3.3
+[^54]: Adams & Victor's Neurology 12e, Ch. 29; ICHD-3 7.2
+[^55]: Adams & Victor's Neurology 12e, Ch. 29; ICHD-3 7.2.3; Cheema et al., Pract Neurol 2023
+[^56]: Adams & Victor's Neurology 12e, Ch. 29; ICHD-3 7.2; Cheema et al., Pract Neurol 2023
+[^57]: Adams & Victor's Neurology 12e, Ch. 29; Cheema et al., Pract Neurol 2023
+[^58]: Adams & Victor's Neurology 12e, Ch. 29; Schievink, JAMA 2006; Cheema et al., Pract Neurol 2023
+[^59]: Adams & Victor's Neurology 12e, Ch. 29; Cheema et al., Pract Neurol 2023; ICHD-3 7.2.1
+[^60]: Adams & Victor's Neurology 12e, Ch. 29; Nath et al., Lancet 2018
+[^61]: Adams & Victor's Neurology 12e, Ch. 29
+[^62]: Davidson's 21e, Ch. 26; NICE CG150
+[^63]: ICHD-3 1.1, 3.1
+[^64]: ICHD-3 1.1, 2.1
+[^65]: ICHD-3 8.2; NICE CG150
+[^66]: Harrison's 20e, Ch. 422; NICE CG150
+[^67]: ICHD-3 7.2; Schievink, JAMA 2006; Cheema et al., Pract Neurol 2023
+[^68]: Cheema et al., Pract Neurol 2023
+[^69]: NICE CG150; patient.info: Migraine prophylaxis in adults; MHRA Drug Safety Update 2024
+[^70]: ICHD-3 3.1–3.3

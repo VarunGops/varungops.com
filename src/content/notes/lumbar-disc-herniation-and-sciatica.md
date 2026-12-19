@@ -3,6 +3,7 @@ title: Lumbar Disc Herniation and Sciatica
 specialty: Neurosurgery
 summary: "Lumbar disc herniation from a neurosurgical viewpoint: root syndromes by level, nerve-root tension signs, cauda equina syndrome as a surgical emergency, and the evidence for conservative care versus discectomy. Updated to the 2023 UK national suspected cauda equina pathway and NICE NG59."
 checked: 2026-12
+aliases: ["Herniated Lumbar Disc", "HLD", "Sciatica", "Lumbar Radiculopathy", "Cauda Equina Syndrome", "Microdiscectomy", "Lumbar Discectomy", "Straight Leg Raise", "Lasègue's Sign", "Femoral Stretch Test", "Crossed Straight Leg Raise"]
 sources:
   - Greenberg MS. Handbook of Neurosurgery. Thieme.
   - "Textbook of Focused Neurosurgery, 1st ed. 2017"
@@ -21,6 +22,7 @@ The **neurosurgical** approach to a herniated lumbar disc (HLD): the **nerve-roo
 
 </aside>
 
+
 ## Snapshot
 **Low back pain (LBP) is extremely common**, affects all age groups and is **now the leading cause of disability worldwide**.[^1] [^2] For **nearly all people with LBP no specific cause can be identified** ("non-specific" LBP); only a small proportion have a specific pathology such as fracture, malignancy, infection or a symptomatic disc herniation with radiculopathy.[^3] [^2] [^4] **Most new episodes improve quickly, including sciatica from disc herniation, but recurrence is common** and a minority develop persistent, disabling pain.[^3] [^2]
 
@@ -35,6 +37,7 @@ Because (1) in the lumbar region the **nerve root exits below and close to the p
 **Lumbar (posterolateral disc):** compresses the root exiting **one level below** (L4–5 → L5; L5–S1 → S1). A **far-lateral (foraminal/extraforaminal)** disc is the exception — it compresses the root exiting at the **same level** (L4–5 → L4). **Cervical:** disc compresses the root exiting at the **same level** (C6–7 → C7). The difference is anatomical — cervical roots exit *above* their like-numbered pedicle (8 roots, 7 vertebrae).[^5] [^4] See [Cervical Disc Disease and Cervical Spondylotic Myelopathy](/notes/cervical-disc-disease-and-cervical-spondylotic-myelopathy/) and the orthopedic version in Prolapsed Intervertebral Disc.
 
 </aside>
+
 
 **Incidence by level:** the **L4–5 and L5–S1 discs account for the large majority (over 90%) of symptomatic lumbar disc herniations**; upper lumbar levels are much less often involved.[^2] [^6]
 
@@ -58,6 +61,7 @@ Used in isolation, most individual examination findings (weakness, reflex change
 | **L4–5** | **L5** | Ankle & great-toe dorsiflexion (EHL), hip abduction | Dorsum of foot | (Achilles preserved) |
 | **L5–S1** | **S1** | Plantar flexion | Lateral malleolus / lateral foot | Achilles (ankle) diminished |
 | **L3–4** | **L4** | Quadriceps / knee extension | Medial malleolus / medial foot | Knee diminished |
+
 [^2] (A detailed dermatomal/reflex table is given in Prolapsed Intervertebral Disc and Spinal Cord Disorders.)
 
 ### Nerve-root tension signs
@@ -70,6 +74,7 @@ Used in isolation, most individual examination findings (weakness, reflex change
 - **Far-lateral (foraminal/extraforaminal) disc herniation** — an uncommon variant; the involved root is the one **exiting at the same level**; the **SLR is usually negative**; commonest at **L4–5 (L4 root)**, next L3–4 (L3 root); the pain is often particularly severe because the dorsal root ganglion is compressed.[^4] [^5]
 
 ## Cauda Equina Syndrome (CES) — surgical emergency
+
 <aside class="callout callout-danger">
 <p class="callout-title">Cauda equina syndrome is a surgical emergency</p>
 
@@ -86,6 +91,7 @@ CES is acute or rapidly progressive compression of **multiple lumbar and sacral 
 
 </aside>
 
+
 <aside class="callout callout-warning">
 <p class="callout-title">Do not wait for retention — and do not use a bladder scan to rule CES out</p>
 
@@ -94,6 +100,7 @@ CES is acute or rapidly progressive compression of **multiple lumbar and sacral 
 A digital rectal examination is **not required** before referral, but the patient's own report of perianal sensation should be documented.[^8]
 
 </aside>
+
 
 The older AHCPR (1994) "red flags" for CES or severe neurological compromise — **acute urinary retention or overflow incontinence; faecal incontinence or loss of anal sphincter tone; saddle anaesthesia; global or progressive leg weakness** — describe **established, often late, CES**; current UK practice acts on the earlier symptoms listed above.[^2] [^8]
 
@@ -109,6 +116,7 @@ The older AHCPR (1994) "red flags" for CES or severe neurological compromise —
 - Technique: catheterise before surgery; **laminectomy, hemilaminectomy or laminotomy** are all acceptable; complication rates are higher than in non-CES decompression.[^8]
 
 </aside>
+
 
 ## Investigations and red-flag screening
 In the **absence of red flags**, imaging is **not needed** in the first weeks of acute low back pain or sciatica, even when a disc herniation is suspected. NICE advises **not routinely offering imaging in a non-specialist setting**, and considering it in a specialist setting only if the result is likely to change management.[^12] [^2] [^4] "Red flags" prompting earlier work-up cover **cancer/infection** (age > 50 or < 20, history of cancer, unexplained weight loss, immunosuppression, fever/IV-drug-use/UTI, pain not relieved by rest), **spinal fracture** (significant trauma, prolonged steroids, older age/osteoporosis), and **CES/neurologic compromise** (see above).[^2] [^4]
@@ -137,6 +145,7 @@ In the Leiden–The Hague randomised trial (283 patients with 6–12 weeks of se
 
 </aside>
 
+
 ### Surgical options for lumbar radiculopathy
 1. **Trans-canal approaches:**
    - **Standard open laminotomy/laminectomy and discectomy** — gives faster relief of leg pain than conservative care, with **similar results after the first year** in randomised trials.[^5] [^16]
@@ -151,12 +160,14 @@ In the Leiden–The Hague randomised trial (283 patients with 6–12 weeks of se
 Most patients have good relief of **leg pain** after discectomy; relief of back pain is less complete. Motor and sensory deficits often improve but may persist, and a small proportion develop a new deficit.[^4] [^16]
 
 ## Clinical Pearls
+
 <aside class="callout callout-tip">
 <p class="callout-title">L4–5 disc → L5 root; L5–S1 disc → S1 root</p>
 
 Test **great-toe/ankle dorsiflexion (L5)** and the **Achilles reflex (S1)** in every sciatica patient, together with foot sensation — these findings pick up most clinically significant L4–5/L5–S1 radiculopathy.[^2]
 
 </aside>
+
 
 <aside class="callout callout-danger">
 <p class="callout-title">Act on early CES symptoms — retention is a late sign</p>
@@ -165,29 +176,6 @@ Ask every patient with back pain or sciatica about **bladder sensation and flow,
 
 </aside>
 
-## Test Yourself
-#flashcards/neurosurgery
-
-- An L5–S1 herniated lumbar disc compresses which root, and what motor/reflex signs result? :: **S1 root** — weak **plantar flexion**, sensory loss over the **lateral foot/lateral malleolus**, **diminished Achilles (ankle) reflex**.[^2]
-- Which recent-onset symptoms in a patient with back or leg pain warrant emergency referral for suspected CES? :: **Difficulty initiating micturition or reduced sensation of urine flow; altered perianal/perineal/genital (saddle) sensation; severe or progressive bilateral leg weakness; loss of rectal-fullness sensation; new sexual dysfunction.**[^8]
-- Can a low post-void residual rule out cauda equina syndrome? :: **No** — 60% of patients needing emergency CES decompression had a PVR < 200 ml; bladder scans are an adjunct only.[^8]
-- What are the UK targets for imaging and surgery in suspected CES? :: **Emergency MRI as soon as possible and within 4 hours of request; CES-I decompressed as quickly as possible; CES-R within 24 hours of MRI.**[^8]
-- In the Leiden–The Hague trial, how did early surgery compare with prolonged conservative care for sciatica? :: **Faster leg-pain relief and recovery with early surgery, but similar disability at 1 year** (about 95% recovered in both arms).[^16]
-- Define a positive Lasègue (SLR) test and its accuracy. :: **Leg pain or paresthesia in the distribution of the patient's pain** (not back pain alone) on raising the straight leg, classically between about 30° and 60–70°; it mainly stretches **L5 and S1**; **sensitive (≈0.92) but not specific (≈0.28)**.[^5] [^18]
-- Why might the SLR be negative yet the femoral stretch test positive? :: The herniation involves an **upper-lumbar root (L2/L3/L4)** — e.g. an upper-lumbar or far-lateral disc — which the SLR (tensing L5/S1) does not stretch.[^5]
-- Which oral drugs does NICE advise against for sciatica? :: **Gabapentinoids, other antiepileptics, oral corticosteroids and benzodiazepines; and opioids for chronic sciatica.**[^12]
-
-<details class="callout callout-question"><summary>What does a positive crossed straight-leg-raise (Fajersztajn&#x27;s sign) tell you, and how does its accuracy compare with the ordinary SLR?</summary>
-
-Raising the **painless** leg reproduces pain in the **affected** leg. It is **specific but insensitive** (pooled specificity about 0.90, sensitivity about 0.28), the reverse of the ordinary SLR (sensitive, not specific), and may indicate a **larger or more central** disc herniation.[^5] [^18]
-
-</details>
-
-<details class="callout callout-question"><summary>A 40-year-old with 8 weeks of disabling L5 sciatica, no red flags, and a matching L4–5 herniation on MRI wants surgery. What options, and what should consent include?</summary>
-
-Options: **microdiscectomy or standard open discectomy** (similar efficacy; microdiscectomy has a smaller incision and shorter stay), or continued non-operative care (an epidural steroid injection is an option for acute severe sciatica). Explain that surgery gives **faster leg-pain relief but similar results at 1 year**. Consent should cover **recurrent same-level herniation** (reoperation in about 6%), a possible missed fragment, dural tear, infection and nerve injury, and that **back pain responds less well than leg pain**.[^5] [^16] [^12]
-
-</details>
 
 ## Sources
 - Greenberg MS. Handbook of Neurosurgery. Thieme. (§18.1 Low back pain and radiculopathy — red flags, exam, electrodiagnostics; §18.3 Intervertebral disc herniation — lumbar disc herniation, nerve-root tension signs, cauda equina syndrome, surgical options.)
@@ -199,16 +187,78 @@ Options: **microdiscectomy or standard open discectomy** (similar efficacy; micr
 - Hartvigsen J et al. What low back pain is and why we need to pay attention. Lancet 2018;391:2356-67.
 - Deyo RA, Mirza SK. Herniated lumbar intervertebral disk. N Engl J Med 2016;374:1763-72.
 
+## Test yourself
+
+<details class="callout callout-question"><summary>An L5–S1 herniated lumbar disc compresses which root, and what motor/reflex signs result?</summary>
+
+**S1 root** — weak **plantar flexion**, sensory loss over the **lateral foot/lateral malleolus**, **diminished Achilles (ankle) reflex**.[^2]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Which recent-onset symptoms in a patient with back or leg pain warrant emergency referral for suspected CES?</summary>
+
+**Difficulty initiating micturition or reduced sensation of urine flow; altered perianal/perineal/genital (saddle) sensation; severe or progressive bilateral leg weakness; loss of rectal-fullness sensation; new sexual dysfunction.**[^8]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Can a low post-void residual rule out cauda equina syndrome?</summary>
+
+**No** — 60% of patients needing emergency CES decompression had a PVR < 200 ml; bladder scans are an adjunct only.[^8]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What are the UK targets for imaging and surgery in suspected CES?</summary>
+
+**Emergency MRI as soon as possible and within 4 hours of request; CES-I decompressed as quickly as possible; CES-R within 24 hours of MRI.**[^8]
+
+</details>
+
+
+<details class="callout callout-question"><summary>In the Leiden–The Hague trial, how did early surgery compare with prolonged conservative care for sciatica?</summary>
+
+**Faster leg-pain relief and recovery with early surgery, but similar disability at 1 year** (about 95% recovered in both arms).[^16]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Why might the SLR be negative yet the femoral stretch test positive?</summary>
+
+The herniation involves an **upper-lumbar root (L2/L3/L4)** — e.g. an upper-lumbar or far-lateral disc — which the SLR (tensing L5/S1) does not stretch.[^5]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Which oral drugs does NICE advise against for sciatica?</summary>
+
+**Gabapentinoids, other antiepileptics, oral corticosteroids and benzodiazepines; and opioids for chronic sciatica.**[^12]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What does a positive crossed straight-leg-raise (Fajersztajn&#x27;s sign) tell you, and how does its accuracy compare with the ordinary SLR?</summary>
+
+Raising the **painless** leg reproduces pain in the **affected** leg. It is **specific but insensitive** (pooled specificity about 0.90, sensitivity about 0.28), the reverse of the ordinary SLR (sensitive, not specific), and may indicate a **larger or more central** disc herniation.[^5] [^18]
+
+</details>
+
+
+<details class="callout callout-question"><summary>A 40-year-old with 8 weeks of disabling L5 sciatica, no red flags, and a matching L4–5 herniation on MRI wants surgery. What options, and what should consent include?</summary>
+
+Options: **microdiscectomy or standard open discectomy** (similar efficacy; microdiscectomy has a smaller incision and shorter stay), or continued non-operative care (an epidural steroid injection is an option for acute severe sciatica). Explain that surgery gives **faster leg-pain relief but similar results at 1 year**. Consent should cover **recurrent same-level herniation** (reoperation in about 6%), a possible missed fragment, dural tear, infection and nerve injury, and that **back pain responds less well than leg pain**.[^5] [^16] [^12]
+
+</details>
+
+
+### Facts to remember
+
+- Define a positive Lasègue (SLR) test and its accuracy. :: **Leg pain or paresthesia in the distribution of the patient's pain** (not back pain alone) on raising the straight leg, classically between about 30° and 60–70°; it mainly stretches **L5 and S1**; **sensitive (≈0.92) but not specific (≈0.28)**.[^5] [^18]
+
 ## See also
-- **Differential:** Lumbar Spinal Stenosis and Spondylolisthesis — neurogenic claudication vs sciatica; a central disc can mimic stenosis.
-- **Investigations:** Magnetic Resonance Imaging (MRI): Principles — imaging of choice once red flags appear.
-- **Underlying anatomy / physiology / pathology:** Anatomy of the Back and Vertebral Column — lumbar root, disc and cauda-equina anatomy.
 - **Related & same-system:**
   - [Cervical Disc Disease and Cervical Spondylotic Myelopathy](/notes/cervical-disc-disease-and-cervical-spondylotic-myelopathy/) — cervical counterpart (opposite root rule; ACDF).
-  - Spinal Cord Disorders — medical-neurology view; central disc → cauda equina (Neurology).
-  - Prolapsed Intervertebral Disc — orthopedic disc-prolapse note (SLRT, surgical ladder) (Orthopedics).
-  - Approach to a Patient with Back Pain — bedside assessment of low back pain (Orthopedics).
-  - Neurosurgical Examination and Clinical Localization — root tension signs and motor/sensory localization.
 
 [^1]: Hartvigsen J et al. Lancet 2018;391:2356-67
 [^2]: Greenberg Handbook of Neurosurgery, §18.1

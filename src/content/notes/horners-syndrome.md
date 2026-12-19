@@ -3,6 +3,7 @@ title: "Horner's Syndrome"
 specialty: Neurology
 summary: "A study note on Horner's syndrome: the three-neuron oculosympathetic pathway, the clinical signs, how to localize the lesion, and how cocaine and apraclonidine eye drops confirm the diagnosis."
 checked: 2026-12
+aliases: ["Horner syndrome", "Oculosympathetic palsy", "Bernard-Horner syndrome"]
 sources:
   - "Davidson's Principles and Practice of Medicine, 21e"
   - "Adams and Victor's Principles of Neurology, 12e"
@@ -26,7 +27,8 @@ Pupil size reflects a balance between parasympathetic (constrictor) and sympathe
 | Pupil | **Small** |
 | Sweating | **Ipsilateral failure of sweating (anhidrosis)** |
 | Iris | Heterochromia if congenital |
-[^1]
+
+Source:[^1]
 
 **Localizing associated features** depend on the site of the lesion:[^1]
 - **Central** (hypothalamus/brain stem) → brain-stem signs.
@@ -44,12 +46,14 @@ Pupil size reflects a balance between parasympathetic (constrictor) and sympathe
 Other causes of ptosis and abnormal pupils — **3rd nerve palsy** (complete ptosis, dilated pupil, eye 'down and out'); myopathic ptosis (myasthenia gravis, dystrophia myotonica); Holmes–Adie tonic pupil; Argyll Robertson pupil. See Pupillary Reflexes and Abnormal Pupils and [Brain-stem Syndromes and Cranial Nerve Disorders](/notes/brain-stem-syndromes-and-cranial-nerve-disorders/).[^1]
 
 ## Clinical Pearls
+
 <aside class="callout callout-tip">
 <p class="callout-title">Partial vs complete ptosis</p>
 
 Horner's ptosis is **partial** (loss of sympathetic supply to Müller's muscle), whereas a 3rd nerve palsy can give **complete** ptosis. The pupil is **small** in Horner's and **dilated** in a pupil-involving 3rd nerve palsy.[^1]
 
 </aside>
+
 
 <aside class="callout callout-danger">
 <p class="callout-title">Painful Horner&#x27;s — think carotid dissection</p>
@@ -58,17 +62,6 @@ Eye pain with an ipsilateral Horner's syndrome may indicate **carotid artery dis
 
 </aside>
 
-## Test Yourself
-<details class="callout callout-question"><summary>Trace the oculosympathetic pathway whose interruption causes Horner&#x27;s syndrome.</summary>
-
-From the hypothalamus, down the brain stem and cervical cord, out of the cord in the upper thoracic ventral roots (mainly T1), then back up to the eye along the internal carotid artery to supply the dilator pupillae.[^2]
-
-</details>
-
-#flashcards/neurology
-What is the triad of Horner's syndrome?::Partial ptosis, a small (miotic) pupil, and ipsilateral failure of sweating (anhidrosis).[^1]
-
-Which lateral medullary brain-stem syndrome includes an ipsilateral Horner's syndrome?::Wallenberg syndrome (lateral medullary syndrome).[^1]
 
 ## Adams & Victor's perspective
 
@@ -86,13 +79,16 @@ Lesions are described as **central** (first-order neuron: hypothalamus, brain st
 
 </aside>
 
+
 ### Localizing pharmacology (Ch. 13)
+
 <aside class="callout callout-tip">
 <p class="callout-title">Apraclonidine has largely replaced cocaine for diagnosis</p>
 
 **Cocaine** (2–10%) blocks norepinephrine reuptake and so dilates a normally innervated pupil; a sympathetically denervated Horner pupil **fails to dilate**, and a post-cocaine anisocoria of **at least 0.8 mm** at about 45 minutes supports the diagnosis. Cocaine is a controlled drug and is hard to obtain. The more practical test is **apraclonidine** (0.5% or 1%; an α2-agonist with weak α1 activity): it has little effect on a normal pupil, but **denervation supersensitivity reverses the anisocoria** in Horner syndrome — the miotic pupil dilates, may become larger than the normal one, and the ptosis often improves, typically assessed about 45 minutes after instillation.[^4]
 
 </aside>
+
 
 - These responses occur with a lesion **at any level**, because first- or second-order lesions also reduce norepinephrine release from the third-order neuron.[^6]
 - Supersensitivity takes time to develop, so a **negative apraclonidine test in an acute Horner syndrome does not exclude it** (positive tests have nonetheless been reported within hours to days of onset). Apraclonidine can cause drowsiness or unresponsiveness in infants, so cocaine is preferred in infants and young children.[^3]
@@ -109,25 +105,65 @@ A central Horner syndrome is part of the **lateral medullary (Wallenberg) syndro
 
 </aside>
 
-#flashcards/neurology
-Which pharmacologic test has largely replaced cocaine for diagnosing Horner syndrome, and what is the expected response?::Apraclonidine (an α2-agonist with weak α1 activity): denervation supersensitivity makes the miotic pupil dilate, reversing the anisocoria so the affected pupil becomes larger than the normal one, often with improvement of ptosis. A negative test very early after onset does not exclude Horner syndrome.[^4]
 
-How does the facial-sweating pattern localize the level of a Horner-syndrome lesion?::Loss over the whole half of the face points to a lesion at or proximal to the common carotid artery; loss confined to the medial forehead and side of the nose (or no sweating loss) points to a lesion distal to the carotid bifurcation.[^6]
 
-What is "dilation lag," and which way does light/darkness shift the anisocoria in Horner syndrome versus a third-nerve palsy?::In Horner syndrome the small pupil dilates slowly in darkness (dilation lag), so darkness increases the anisocoria; with a third-nerve lesion the large pupil is the abnormal one and bright light increases the anisocoria.[^6]
+
+
+
+
+
+
+
+
+## Test yourself
+
+<details class="callout callout-question"><summary>Trace the oculosympathetic pathway whose interruption causes Horner&#x27;s syndrome.</summary>
+
+From the hypothalamus, down the brain stem and cervical cord, out of the cord in the upper thoracic ventral roots (mainly T1), then back up to the eye along the internal carotid artery to supply the dilator pupillae.[^2]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What is the triad of Horner&#x27;s syndrome?</summary>
+
+Partial ptosis, a small (miotic) pupil, and ipsilateral failure of sweating (anhidrosis).[^1]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Which lateral medullary brain-stem syndrome includes an ipsilateral Horner&#x27;s syndrome?</summary>
+
+Wallenberg syndrome (lateral medullary syndrome).[^1]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Which pharmacologic test has largely replaced cocaine for diagnosing Horner syndrome, and what is the expected response?</summary>
+
+Apraclonidine (an α2-agonist with weak α1 activity): denervation supersensitivity makes the miotic pupil dilate, reversing the anisocoria so the affected pupil becomes larger than the normal one, often with improvement of ptosis. A negative test very early after onset does not exclude Horner syndrome.[^4]
+
+</details>
+
+
+<details class="callout callout-question"><summary>How does the facial-sweating pattern localize the level of a Horner-syndrome lesion?</summary>
+
+Loss over the whole half of the face points to a lesion at or proximal to the common carotid artery; loss confined to the medial forehead and side of the nose (or no sweating loss) points to a lesion distal to the carotid bifurcation.[^6]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What is &quot;dilation lag,&quot; and which way does light/darkness shift the anisocoria in Horner syndrome versus a third-nerve palsy?</summary>
+
+In Horner syndrome the small pupil dilates slowly in darkness (dilation lag), so darkness increases the anisocoria; with a third-nerve lesion the large pupil is the abnormal one and bright light increases the anisocoria.[^6]
+
+</details>
+
 
 ## See also
 - **Differential:**
-  - Pupillary Reflexes and Abnormal Pupils — other small/abnormal pupils and ptosis to separate from this.
   - [Brain-stem Syndromes and Cranial Nerve Disorders](/notes/brain-stem-syndromes-and-cranial-nerve-disorders/) — 3rd-nerve palsy and ptosis mimics.
 - **Causes & risk factors:**
-  - Stroke and TIA — lateral medullary (Wallenberg) stroke gives a central Horner.
   - [Headache and Migraine](/notes/headache-and-migraine/) — cluster headache accompanied by ipsilateral Horner features.
-  - Lung Cancer — apical (Pancoast) tumor as a preganglionic cause.
-- **Underlying anatomy / physiology / pathology:**
-  - Neuro-ophthalmology and Eye Movement Disorders — the broader pupil-localization framework.
-  - Ocular Manifestations of CNS Disease — neuro-ophthalmic context (Ophthalmology).
-
 ## Sources
 - Davidson's Principles and Practice of Medicine. 21st ed. Edinburgh: Elsevier; 2010. Ch. 26 — Neurological disease.
 - Ropper AH, Samuels MA, Klein JP, Prasad S. Adams and Victor's Principles of Neurology. 12th ed. McGraw-Hill. Ch. 13 — Disorders of Ocular Movement and Pupillary Function (oculosympathetic pathway, localising pharmacology); Ch. 33 — Stroke and Cerebrovascular Diseases (Wallenberg syndrome).

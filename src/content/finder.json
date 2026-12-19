@@ -1,0 +1,157 @@
+[
+ {
+  "symptom": "Sudden, severe headache",
+  "to": [
+   {
+    "note": "subarachnoid-hemorrhage-and-cerebral-aneurysms",
+    "label": "Subarachnoid hemorrhage",
+    "section": "Presentation"
+   }
+  ]
+ },
+ {
+  "symptom": "Headache with drowsiness, with or without fever",
+  "to": [
+   {
+    "note": "brain-abscess-and-cns-suppuration",
+    "label": "Brain abscess",
+    "section": "Clinical features"
+   }
+  ]
+ },
+ {
+  "symptom": "Headache and vomiting in someone with a shunt",
+  "to": [
+   {
+    "note": "hydrocephalus-and-csf-shunts",
+    "label": "Shunt complications",
+    "section": "Shunt complications"
+   }
+  ]
+ },
+ {
+  "symptom": "A new seizure",
+  "to": [
+   {
+    "note": "arteriovenous-malformations-and-other-vascular-malformations",
+    "label": "Arteriovenous malformation",
+    "section": "Presentation"
+   },
+   {
+    "note": "brain-abscess-and-cns-suppuration",
+    "label": "Brain abscess",
+    "section": "Clinical features"
+   }
+  ]
+ },
+ {
+  "symptom": "A blow to the head",
+  "to": [
+   {
+    "note": "traumatic-brain-injury-and-concussion",
+    "label": "Head injury",
+    "section": "Emergency decision rules and operative thresholds"
+   }
+  ]
+ },
+ {
+  "symptom": "Drowsy or confused in the weeks after a minor fall",
+  "to": [
+   {
+    "note": "traumatic-brain-injury-and-concussion",
+    "label": "Chronic subdural hematoma",
+    "section": "Extra-axial hematomas"
+   }
+  ]
+ },
+ {
+  "symptom": "Droopy eyelid with a dilated pupil",
+  "to": [
+   {
+    "note": "subarachnoid-hemorrhage-and-cerebral-aneurysms",
+    "label": "Cerebral aneurysm",
+    "section": "Presentation other than major rupture (\"warning signs\")"
+   },
+   {
+    "note": "brain-stem-syndromes-and-cranial-nerve-disorders",
+    "label": "Third-nerve palsy",
+    "section": "Ocular motor nerve palsies (3rd, 4th, 6th)"
+   }
+  ]
+ },
+ {
+  "symptom": "Bulging, pulsating eye",
+  "to": [
+   {
+    "note": "arteriovenous-malformations-and-other-vascular-malformations",
+    "label": "Carotid-cavernous fistula",
+    "section": "Carotid-Cavernous Fistula (CCF)"
+   }
+  ]
+ },
+ {
+  "symptom": "Weakness of one side of the face",
+  "to": [
+   {
+    "note": "brain-stem-syndromes-and-cranial-nerve-disorders",
+    "label": "Facial nerve palsy",
+    "section": "Facial nerve palsy (Bell's palsy)"
+   }
+  ]
+ },
+ {
+  "symptom": "Electric-shock pain in the face",
+  "to": [
+   {
+    "note": "brain-stem-syndromes-and-cranial-nerve-disorders",
+    "label": "Trigeminal neuralgia",
+    "section": "Trigeminal neuralgia (tic douloureux)"
+   }
+  ]
+ },
+ {
+  "symptom": "Face affected on one side, limbs on the other",
+  "to": [
+   {
+    "note": "brain-stem-syndromes-and-cranial-nerve-disorders",
+    "label": "Brain-stem syndromes",
+    "section": "Major focal brain-stem syndromes"
+   }
+  ]
+ },
+ {
+  "symptom": "Trouble walking, with memory or bladder problems",
+  "to": [
+   {
+    "note": "hydrocephalus-and-csf-shunts",
+    "label": "Normal-pressure hydrocephalus",
+    "section": "Normal-pressure hydrocephalus (NPH)"
+   }
+  ]
+ },
+ {
+  "symptom": "Back pain with fever or leg weakness",
+  "to": [
+   {
+    "note": "brain-abscess-and-cns-suppuration",
+    "label": "Spinal epidural abscess",
+    "section": "Spinal epidural abscess"
+   },
+   {
+    "note": "spinal-tumors",
+    "label": "Spinal tumors",
+    "section": "Presentation (general)"
+   }
+  ]
+ },
+ {
+  "symptom": "Back pain that is worse lying down",
+  "to": [
+   {
+    "note": "spinal-tumors",
+    "label": "Spinal tumors",
+    "section": "Presentation (general)"
+   }
+  ]
+ }
+]

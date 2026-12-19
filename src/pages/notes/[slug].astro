@@ -1,21 +1,38 @@
 ---
 import { render } from 'astro:content';
-import Detail from '../../layouts/Detail.astro';
+import Base from '../../layouts/Base.astro';
 import { publishedNotes } from '../../lib/content.js';
 import { monthYear } from '../../lib/dates.js';
+import { cite, contents, foldSources, minutes } from '../../lib/notes.js';
 export async function getStaticPaths() {
   return (await publishedNotes()).map(e => ({ params: { slug: e.id }, props: { e } }));
 }
 const { e } = Astro.props;
-const { Content } = await render(e);
+const { headings } = await render(e);
+const html = foldSources(e.rendered?.html ?? '');
+const parts = contents(headings);
 ---
-<Detail title={e.data.title} description={e.data.summary}>
-  <p class="label">Notes · {e.data.specialty} · Checked {monthYear(e.data.checked)}</p>
-  <h1>{e.data.title}</h1>
-  <p class="note-summary">{e.data.summary}</p>
-  <p class="note-disclaimer">My study notes, checked against current guidance in {monthYear(e.data.checked)}. They are for learning, not for clinical decisions: always follow local and national guidance.</p>
-  <div class="prose note"><Content /></div>
-  {!/^##\s+Sources/m.test(e.body ?? '') && <><h2 class="part">Built from</h2>
-  <ul class="note-sources">{e.data.sources.map(s => <li>{s}</li>)}</ul></>}
-  <p class="back"><a href="/writing/">Back to writing and notes</a></p>
-</Detail>
+<Base title={`${e.data.title} · Varun Gopal Rajan`} description={e.data.summary}>
+  <div class="detail note-page gutter">
+    <a class="home-link" href="/">Varun Gopal Rajan</a>
+    <nav class="toc" aria-label="Contents">
+      <button type="button" class="toc-button" aria-expanded="false" aria-controls="toc-list"><span>Contents</span><span class="toc-now"></span></button>
+      <p class="toc-title">Contents</p>
+      <ol id="toc-list">{parts.map(p => <li><a href={`#${p.slug}`}>{p.text}</a>{p.under.length > 0 && <ol>{p.under.map(u => <li><a href={`#${u.slug}`}>{u.text}</a></li>)}</ol>}</li>)}</ol>
+    </nav>
+    <article>
+      <p class="label">Notes · {e.data.specialty}</p>
+      <h1>{e.data.title}</h1>
+      <p class="note-summary">{e.data.summary}</p>
+      <p class="note-meta">Checked {monthYear(e.data.checked)} · {minutes(e.body ?? '')} min read</p>
+      <p class="note-disclaimer">My study notes, checked against current guidance in {monthYear(e.data.checked)}. They are for learning, not for clinical decisions: always follow local and national guidance, and check any dose against the SmPC or your local formulary before use.</p>
+      <div class="prose note" set:html={html} />
+      {!/^##\s+Sources/m.test(e.body ?? '') && <details class="fold"><summary><h2>Built from</h2></summary>
+      <ul class="note-sources">{e.data.sources.map(s => <li>{s}</li>)}</ul></details>}
+      <p class="cite-note"><span>Cite this note</span>{cite({ ...e.data, id: e.id })}</p>
+      <p class="back"><a href="/writing/">Back to writing and notes</a></p>
+    </article>
+    <aside class="source" role="dialog" aria-labelledby="source-title" tabindex="-1" hidden><p id="source-title"></p><div class="source-text"></div><button type="button" class="source-close">Close</button></aside>
+  </div>
+  <script>import { notePage } from '../../client/notes.js'; notePage();</script>
+</Base>

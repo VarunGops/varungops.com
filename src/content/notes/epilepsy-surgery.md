@@ -3,6 +3,7 @@ title: Epilepsy Surgery
 specialty: Neurosurgery
 summary: "An overview of epilepsy surgery for drug-resistant epilepsy: who to refer, how the seizure focus is localized, the resective, disconnective, ablative and neuromodulation options, and the seizure-freedom, cognitive and complication outcomes used to counsel patients."
 checked: 2026-12
+aliases: ["Epilepsy Surgery", "Seizure Surgery", "Anterior Temporal Lobectomy", "Amygdalohippocampectomy", "Corpus Callosotomy", "Hemispherectomy", "Vagus Nerve Stimulation", "VNS", "Responsive Neurostimulation", "RNS", "Engel Class", "Wada Test", "Mesial Temporal Sclerosis (Surgical)"]
 sources:
   - "Greenberg, Handbook of Neurosurgery (Thieme)"
   - "Textbook of Focused Neurosurgery, 1st ed (2017)"
@@ -23,6 +24,7 @@ draft: true
 The **surgical** management of drug-resistant (medically refractory) epilepsy — pre-surgical evaluation, resective and ablative procedures, disconnection, and neuromodulation. For seizure classification, semiology and **medical (antiseizure medication) management**, see Epilepsy and Seizures (this note does not duplicate drug therapy).
 
 </aside>
+
 
 ## Snapshot
 Roughly **one-third of people with epilepsy continue to have seizures despite antiseizure medication**: in the Glasgow cohort of newly treated patients, more than a third remained uncontrolled, and the chance of seizure freedom fell sharply with each additional drug regimen after the first two.[^1][^2] Many of these patients may be candidates for surgery.[^3] Uncontrolled seizures carry risks of injury, cognitive and psychosocial harm and premature death, yet surgery is still offered late — adults in the largest European surgical series had had epilepsy for a mean of about **20 years** before resection.[^4][^5] Drug-resistant patients should therefore be referred for specialist surgical evaluation early rather than after years of further drug trials.[^6][^7]
@@ -45,6 +47,7 @@ Patients suitable for epilepsy surgery fall into broad groups:[^3][^7]
 Refer people with **drug-resistant epilepsy** — **including those with no lesion on MRI** — for consideration of assessment for resective epilepsy surgery (adults to a tertiary epilepsy service; children to a tertiary paediatric epilepsy service). Refer early if MRI shows an abnormality that signals a high risk of drug resistance. Do **not** exclude people from surgical assessment because of a learning disability or an underlying genetic abnormality. If resective surgery is not suitable, **consider VNS** as an add-on to antiseizure medication.[^9]
 
 </aside>
+
 
 ### Mesial temporal sclerosis (MTS)
 **Hippocampal sclerosis** (neuronal loss and gliosis in the hippocampus on one side) is the pathologic basis of MTS and the **most common cause of intractable temporal lobe epilepsy**.[^3] In the European Epilepsy Brain Bank series it was the commonest histopathologic diagnosis overall (36%) and in adults, whereas **focal cortical dysplasia was the commonest in children**; tumors (mainly ganglioglioma) were second in both groups.[^4] Seizures often respond to medication at first but later become refractory, and **respond well to surgery**.[^3] Typical features of the mesial temporal syndrome: a history of (often prolonged or complicated) **febrile seizures** in early childhood, onset of habitual seizures in later childhood or adolescence, frequent **auras** (especially a rising epigastric sensation or fear; olfactory/gustatory auras less often), **focal impaired-awareness seizures** (formerly "complex partial") with behavioral arrest, staring and oroalimentary automatisms lasting 1–2 minutes, and postictal confusion with recent-memory impairment ± dysphasia when the dominant hemisphere is involved.[^3][^10]
@@ -97,6 +100,7 @@ Major risks relate to: removal of essential cortex; injury to the white matter b
 
 </aside>
 
+
 **Anterior temporal lobectomy (ATL).** The anterior/mesial temporal lobe is the commonest site of a resectable focus; a standard resection of the anterior temporal neocortex together with the amygdala and hippocampus is performed.[^3] **Limits of lateral resection** are measured back from the temporal pole along the middle temporal gyrus and are classically about **4–5 cm on the dominant side** (to protect language areas) and **5–6 cm on the non-dominant side**; textbooks differ (Greenberg allows up to 6–7 cm non-dominant), and larger posterior resections increase the risk of a contralateral superior quadrantanopia.[^3][^7] The amygdala lies at the **anterior end and roof of the temporal horn**; selective amygdalohippocampectomy can be done **transcortically** (Niemeyer — through the middle temporal gyrus) or **transsylvian** (Yasargil — greater risk to the MCA and its branches). Vascular injury is the most serious intra-operative risk.[^3][^7]
 
 ### Disconnection procedures
@@ -118,6 +122,7 @@ Used when **eloquent brain is involved**, or to stop the spread of seizure activ
 ## Outcomes
 
 ### Engel classification
+
 <aside class="callout callout-note">
 <p class="callout-title">Engel&#x27;s class — postoperative outcomes for epilepsy surgery (Focused Table 7.3)</p>
 
@@ -132,12 +137,14 @@ Source: Engel, *Surgical Treatment of the Epilepsies*, 1993.[^7]
 
 </aside>
 
+
 <aside class="callout callout-note">
 <p class="callout-title">ILAE outcome scale (Wieser et al., 2001)</p>
 
 A stricter, six-class scale based on **seizure days per year**: **Class 1** completely seizure-free with no auras (1a = seizure- and aura-free since surgery); **Class 2** auras only; **Class 3** 1–3 seizure days per year; **Class 4** 4 seizure days per year up to a 50% reduction of baseline seizure days; **Class 5** less than 50% reduction up to a 100% increase; **Class 6** more than 100% increase. Because auras count against ILAE class 1, ILAE seizure-freedom rates are usually lower than Engel class I rates for the same patients.[^34]
 
 </aside>
+
 
 ### Outcome by procedure / focus
 - **Temporal lobe epilepsy — randomized evidence.** In the **Wiebe trial (2001)**, 80 patients were randomized to ATL or continued medical therapy: at 1 year, **58% of the surgical group vs 8% of the medical group** were free of seizures impairing awareness, with better quality of life after surgery.[^35] In **ERSET (2012)**, patients with mesial TLE operated on within 2 years of failing two medications were compared with continued medication: **11 of 15 surgical vs 0 of 23 medical** patients were seizure-free in year 2 (trial stopped early for slow recruitment).[^5]
@@ -154,43 +161,6 @@ Continued medical management of established drug resistance rarely produces seiz
 
 </aside>
 
----
-
-## Flashcards
-
-#flashcards/neurosurgery
-What are the three basic categories of epilepsy surgery, with an example of each?::**Resection** (anterior temporal lobectomy, amygdalohippocampectomy, lesionectomy — plus minimally invasive ablation such as LITT), **disconnection** (corpus callosotomy, hemispherotomy, multiple subpial transection), and **stimulation/neuromodulation** (VNS, anterior-thalamic DBS, responsive neurostimulation).[^3][^7]
-
-How does the ILAE (2010) define drug-resistant epilepsy?::Failure of adequate trials of **two tolerated, appropriately chosen and used antiseizure medication schedules** (monotherapy or combination) to achieve sustained seizure freedom.[^8]
-
-State the Engel classification of post-operative seizure outcome.::**Class I** — free of disabling seizures; **Class II** — rare disabling seizures ("almost seizure-free"); **Class III** — worthwhile improvement; **Class IV** — no worthwhile improvement.[^7]
-
-What did the Wiebe (2001) randomized trial show?::At 1 year, **58%** of patients with TLE randomized to surgery vs **8%** randomized to continued medical therapy were free of seizures impairing awareness, with better quality of life after surgery.[^35]
-
-What does the Wada test assess, and what has partly replaced it?::The **intracarotid amobarbital (Wada) test** lateralizes **language** and tests whether the hemisphere opposite the planned resection can **support memory alone**; **fMRI** now replaces it for language lateralization in many centers, and it is used selectively.[^3][^12]
-
-What is the main indication for corpus callosotomy and its typical effect?::**Atonic/tonic seizures ("drop attacks")** causing falls and injury; it is palliative and rarely abolishes all seizures, but > 50% seizure reduction occurred in about 86% in a systematic review; anterior two-thirds division reduces the risk of disconnection syndrome.[^3][^18]
-
-What is the most common visual deficit after temporal lobectomy and its anatomical basis?::A **contralateral superior quadrantanopia ("pie-in-the-sky" defect)** from injury to **Meyer's loop** of the optic radiation (fibers for the superior visual field that loop forward around the temporal horn toward the temporal tip).[^3]
-
-What is the risk of verbal memory decline after temporal lobe surgery?::About **44% after left (dominant) temporal surgery vs 20% after right**; naming declines in about 34% after left temporal surgery.[^13]
-
-What seizure reductions do VNS and anterior-thalamic DBS achieve?::**VNS:** mean ≈ 45% reduction, with ≈ 50% of patients having ≥ 50% reduction; seizure freedom is rare. **ANT-DBS (SANTE):** median reduction 41% at 1 year and 69% at 5 years.[^24][^27]
-
----
-
-## Test yourself
-<details class="callout callout-question"><summary>Why is the largest group of surgical candidates patients with mesial temporal lobe epilepsy?</summary>
-
-Hippocampal sclerosis is the **most common cause of intractable temporal lobe epilepsy** and the commonest pathology in adult epilepsy surgery; these patients are often drug resistant, have a well-localized focus visible on MRI, and have high seizure-free rates after resection (58% vs 8% with medication at 1 year in the Wiebe trial; about two-thirds seizure-free long term).[^3][^4][^35][^19]
-
-</details>
-
-<details class="callout callout-question"><summary>When is multiple subpial transection used instead of resection?</summary>
-
-When the seizure focus lies in **eloquent cortex** that cannot be resected safely; the cortex is transected at about 5 mm intervals to interrupt horizontal seizure spread while preserving vertically oriented columnar fibers. Long-term seizure freedom is low (about 16%) and the evidence base is weak, so it is now rarely used; RNS is an alternative for eloquent-cortex foci.[^3][^19][^23]
-
-</details>
 
 ---
 
@@ -207,12 +177,105 @@ When the seizure focus lies in **eloquent cortex** that cannot be resected safel
 - Fisher R, et al. (SANTE). *Epilepsia* 2010;51:899–908. Salanova V, et al. *Neurology* 2015;84:1017–25. Morrell MJ. *Neurology* 2011;77:1295–304. Nair DR, et al. *Neurology* 2020;95:e1244–56. Dalic LJ, et al. (ESTEL). *Ann Neurol* 2022;91:253–67.
 - Englot DJ, et al. *J Neurosurg* 2011;115:1248–55. Rolston JD, et al. *Epilepsy Behav* 2015;51:13–7. Hu et al. *J Neurosurg* 2016;124:952–61. Youngerman et al. *J Neurol Neurosurg Psychiatry* 2023;94:879–86 (mesial temporal LITT cohort). Chen et al. *Neurology* 2023;101:e410–24 (hemispherotomy IPD meta-analysis). Cochrane review: subpial transection surgery for epilepsy (CD008153). Rasmussen T. Hemispherectomy for seizures revisited. *Can J Neurol Sci* 1983.
 
+## Test yourself
+
+<details class="callout callout-question"><summary>What are the three basic categories of epilepsy surgery, with an example of each?</summary>
+
+**Resection** (anterior temporal lobectomy, amygdalohippocampectomy, lesionectomy — plus minimally invasive ablation such as LITT), **disconnection** (corpus callosotomy, hemispherotomy, multiple subpial transection), and **stimulation/neuromodulation** (VNS, anterior-thalamic DBS, responsive neurostimulation).[^3][^7]
+
+</details>
+
+
+<details class="callout callout-question"><summary>How does the ILAE (2010) define drug-resistant epilepsy?</summary>
+
+Failure of adequate trials of **two tolerated, appropriately chosen and used antiseizure medication schedules** (monotherapy or combination) to achieve sustained seizure freedom.[^8]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What did the Wiebe (2001) randomized trial show?</summary>
+
+At 1 year, **58%** of patients with TLE randomized to surgery vs **8%** randomized to continued medical therapy were free of seizures impairing awareness, with better quality of life after surgery.[^35]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What does the Wada test assess, and what has partly replaced it?</summary>
+
+The **intracarotid amobarbital (Wada) test** lateralizes **language** and tests whether the hemisphere opposite the planned resection can **support memory alone**; **fMRI** now replaces it for language lateralization in many centers, and it is used selectively.[^3][^12]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What is the main indication for corpus callosotomy and its typical effect?</summary>
+
+**Atonic/tonic seizures ("drop attacks")** causing falls and injury; it is palliative and rarely abolishes all seizures, but > 50% seizure reduction occurred in about 86% in a systematic review; anterior two-thirds division reduces the risk of disconnection syndrome.[^3][^18]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What is the most common visual deficit after temporal lobectomy and its anatomical basis?</summary>
+
+A **contralateral superior quadrantanopia ("pie-in-the-sky" defect)** from injury to **Meyer's loop** of the optic radiation (fibers for the superior visual field that loop forward around the temporal horn toward the temporal tip).[^3]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What is the risk of verbal memory decline after temporal lobe surgery?</summary>
+
+About **44% after left (dominant) temporal surgery vs 20% after right**; naming declines in about 34% after left temporal surgery.[^13]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What seizure reductions do VNS and anterior-thalamic DBS achieve?</summary>
+
+**VNS:** mean ≈ 45% reduction, with ≈ 50% of patients having ≥ 50% reduction; seizure freedom is rare. **ANT-DBS (SANTE):** median reduction 41% at 1 year and 69% at 5 years.[^24][^27]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Why is the largest group of surgical candidates patients with mesial temporal lobe epilepsy?</summary>
+
+Hippocampal sclerosis is the **most common cause of intractable temporal lobe epilepsy** and the commonest pathology in adult epilepsy surgery; these patients are often drug resistant, have a well-localized focus visible on MRI, and have high seizure-free rates after resection (58% vs 8% with medication at 1 year in the Wiebe trial; about two-thirds seizure-free long term).[^3][^4][^35][^19]
+
+</details>
+
+
+<details class="callout callout-question"><summary>When is multiple subpial transection used instead of resection?</summary>
+
+When the seizure focus lies in **eloquent cortex** that cannot be resected safely; the cortex is transected at about 5 mm intervals to interrupt horizontal seizure spread while preserving vertically oriented columnar fibers. Long-term seizure freedom is low (about 16%) and the evidence base is weak, so it is now rarely used; RNS is an alternative for eloquent-cortex foci.[^3][^19][^23]
+
+</details>
+
+
+### Facts to remember
+
+State the Engel classification of post-operative seizure outcome.::**Class I** — free of disabling seizures; **Class II** — rare disabling seizures ("almost seizure-free"); **Class III** — worthwhile improvement; **Class IV** — no worthwhile improvement.[^7]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
 ## See also
-- **Causes & risk factors:** Intracranial Tumors: Classification and Approach — tumor as the lesion in secondary ("lesional") epilepsy treated by lesionectomy.
-- **Investigations:** Neuroimaging in Neurosurgery — MRI/PET/SPECT localization of the seizure focus.
 - **Management & procedures:** [Functional Neurosurgery](/notes/functional-neurosurgery/) — DBS, VNS and stereotactic technique shared with neuromodulation here; [Radiation Neurosurgery: Radiotherapy and Stereotactic Radiosurgery](/notes/radiation-neurosurgery/) — radiosurgery for epileptogenic lesions.
-- **Underlying anatomy / physiology / pathology:** Surgical Neuroanatomy — temporal-lobe, limbic and Meyer's-loop anatomy; Visual Pathway and Field Defects — basis of the "pie-in-the-sky" quadrantanopia after temporal lobectomy; Electrical Activity of the Brain, Sleep and Circadian Rhythms — the EEG signals used in video-EEG and RNS.
-- **Related & same-system:** Epilepsy and Seizures — seizure classification, semiology and medical (antiseizure medication) management; Seizure Disorders in Children — pediatric epilepsy syndromes (e.g. Lennox–Gastaut); [Hydrocephalus and CSF Shunts](/notes/hydrocephalus-and-csf-shunts/) — companion neuroendoscopic/functional-neurosurgery note.
+- **Related & same-system:** [Hydrocephalus and CSF Shunts](/notes/hydrocephalus-and-csf-shunts/) — companion neuroendoscopic/functional-neurosurgery note.
 
 [^1]: Kwan & Brodie, NEJM 2000
 [^2]: Chen et al., JAMA Neurol 2018

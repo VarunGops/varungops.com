@@ -338,26 +338,97 @@ html[data-art-page="hands"]::before,html[data-art-page="eyes"]::before{opacity:.
 
 /* ---------- his study notes ---------- */
 .note-summary{font-size:1.05rem;color:var(--fg);margin-bottom:12px}
-.note-disclaimer{font-size:.88rem;padding:10px 14px;border-left:2px solid var(--red);background:rgba(255,35,56,.05);margin-bottom:5vh}
+.note-disclaimer{font-size:.88rem;padding:10px 14px;border-left:2px solid rgba(255,255,255,.22);background:rgba(255,255,255,.03);margin-bottom:5vh}   /* red boxes are for danger and warnings */
+.note-meta{font:500 11px/1.5 var(--mono);letter-spacing:.08em;color:var(--dim);margin:0 0 16px}
 .notes-spec{font:500 11px/1.4 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin:2.2em 0 .4em}
 .note table{width:100%;border-collapse:collapse;margin:1.2em 0;font-size:.9rem}
 .note th,.note td{border-bottom:1px solid rgba(255,255,255,.1);padding:8px 10px;text-align:left;vertical-align:top;color:var(--dim)}
 .note th{color:var(--fg);font-weight:600}
 .note strong{color:var(--fg)}
+.note{overflow-wrap:anywhere}.note table{overflow-wrap:normal}
+/* a wide table scrolls sideways on a phone; without this its last columns are cut off */
+@media (max-width:720px){.note table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}.note th,.note td{min-width:8.5em}.note th:first-child,.note td:first-child{min-width:5em}}
 .note ol{padding-left:1.3em;color:var(--dim)}
 .note ol li{padding-left:0}.note ol li::before{display:none}
 .callout{margin:1.4em 0;padding:14px 18px;border-radius:10px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03)}
 .callout>*:last-child{margin-bottom:0}
-.callout-title,.callout summary{font:500 11px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--fg);margin:0 0 .6em}
+.callout-title,.callout summary{font:400 1.02rem/1.4 var(--display);color:var(--fg);margin:0 0 .5em}
 .callout summary{cursor:pointer;margin:0}
 .callout[open] summary{margin-bottom:.8em}
 .callout-danger,.callout-warning{border-color:rgba(255,35,56,.4);background:rgba(255,35,56,.05)}
 .callout-danger .callout-title,.callout-warning .callout-title{color:var(--red)}
 .callout-tip{border-color:rgba(62,207,110,.3)}.callout-tip .callout-title{color:#5fe08a}
 .callout-question{border-style:dashed}
+.flow{margin:1.4em 0}.flow svg{display:block;width:100%;max-width:560px;height:auto}
+.flow text{font:12.5px/1 "Source Serif 4 Variable",Georgia,serif;fill:var(--fg);text-anchor:middle}.flow .edge{font-size:11.5px;fill:var(--dim)}
+.flow rect{fill:rgba(255,255,255,.04);stroke:rgba(255,255,255,.25)}.flow .arrow,.flow .line{fill:none;stroke:var(--red);stroke-width:1.3}.flow marker path{fill:var(--red)}
 .footnotes{margin-top:6vh;font-size:.82rem}
 .footnotes h2{font:500 11px/1.4 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
 .note-sources{list-style:none;padding:0;color:var(--dim);font-size:.9rem}
 .note-sources li{padding:4px 0}
 .note hr{border:0;height:1px;background:rgba(255,255,255,.1);margin:3em 0}
 .footnotes [data-footnote-backref]{display:none}   /* one source backs many claims: its numbers in the text are enough */
+
+/* the list of notes: search, the symptom finder, reading times */
+.note-search{margin:2em 0 0}.note-search[hidden]{display:none}
+.note-search label{display:block;font:500 11px/1.4 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:.7em}
+.note-search input{width:100%;font:400 1.05rem/1.4 var(--display);color:var(--fg);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.22);border-radius:10px;padding:12px 14px;color-scheme:dark}
+.note-search input::placeholder{color:var(--dim)}
+.note-search input:focus{outline:2px solid var(--red);outline-offset:2px}
+.note-count{font-size:.88rem;color:var(--dim);margin:.6em 0 0;min-height:1.4em}
+.notes-list [hidden]{display:none!important}
+.seeing{list-style:none;margin:.8em 0 0;padding:0}
+.seeing li{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:4px 24px;padding:11px 0;border-top:1px solid rgba(255,255,255,.09)}
+.seeing li>span:first-child{color:var(--fg);font:400 1.02rem/1.4 var(--display)}
+.seeing-to{display:flex;flex-wrap:wrap;gap:2px 18px}.seeing-to a{font-size:.95rem;line-height:1.5;padding:2px 0}
+.seeing-note{margin-top:.9em!important;color:var(--dim)}
+.read-time{font:500 11px/1.4 var(--mono)!important;letter-spacing:.08em;color:var(--dim)}
+@media (max-width:620px){.seeing li{grid-template-columns:1fr}.seeing-to a{padding:6px 0}}
+
+/* a note: contents, text, and the source a reference number opens */
+.note :is(h2,h3){scroll-margin-top:72px}
+.toc{font:400 .88rem/1.4 var(--display);margin:0 0 6vh}
+.toc ol{list-style:none;margin:0;padding:0}.toc li{margin:0}.toc ol ol{padding-left:14px}
+.toc a{display:block;color:var(--dim);text-decoration:none;padding:5px 0 5px 12px;border-left:2px solid rgba(255,255,255,.1)}
+.toc a:hover{color:var(--fg)}.toc a[aria-current]{color:var(--fg);border-left-color:var(--red)}
+.toc-title{font:500 11px/1.4 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin:0 0 10px}
+.toc-button{display:none}
+.toc.live ol ol{display:none}.toc.live .here ol{display:block}
+.cite-note{margin-top:6vh;padding-top:16px;border-top:1px solid rgba(255,255,255,.1);font-size:.86rem;color:var(--dim);overflow-wrap:anywhere}
+.cite-note span{display:block;font:500 11px/1.4 var(--mono);letter-spacing:.2em;text-transform:uppercase;margin-bottom:6px}
+.note sup{line-height:0}   /* or lines with a number sit further apart than the rest */
+.note sup a{display:inline-block;padding:0 3px;min-width:1.1em;text-align:center;text-decoration:none;color:var(--red);font:500 .8em/1.3 var(--mono)}
+.note sup a:hover,.note sup a[aria-expanded]{background:var(--red);color:#fff;border-radius:3px}
+.source{box-sizing:border-box;background:#120709;border:1px solid var(--red-dim);border-radius:10px;padding:14px 16px;font-size:.88rem;color:var(--fg);overflow-wrap:anywhere;z-index:30}
+.source[hidden]{display:none}.source:focus{outline:none}.source:focus-visible{outline:2px solid var(--red)}
+#source-title{font:500 11px/1.4 var(--mono);letter-spacing:.12em;color:var(--red);margin:0 0 6px}.source-text p{margin:0}
+.source-close{margin-top:12px;background:none;border:1px solid rgba(255,255,255,.25);border-radius:8px;color:var(--fg);font:400 .85rem/1 var(--display);padding:9px 14px;cursor:pointer}
+.source-close:hover{border-color:var(--red)}.source-close:focus-visible,.toc-button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+@media (min-width:1180px){
+  .note-page{max-width:1150px;display:grid;grid-template-columns:206px minmax(0,640px) 236px;column-gap:34px;justify-content:space-between}
+  .note-page::before{left:max(10px,calc(50% - 605px))}
+  .note-page .home-link{grid-column:1/-1;margin-bottom:9vh}
+  .toc{position:sticky;top:34px;align-self:start;margin:0}
+  .toc #toc-list{max-height:calc(100vh - 100px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#444 transparent}
+  .source{position:absolute;right:16px;width:236px}
+}
+@media (max-width:1179.98px){
+  .toc.live{position:sticky;top:0;z-index:20;margin-inline:-16px;background:#000;border-bottom:1px solid rgba(255,255,255,.12)}
+  .toc.live .toc-title,.toc.live #toc-list{display:none}
+  .toc.live .toc-button{display:flex;gap:14px;align-items:baseline;width:100%;min-height:46px;padding:14px 16px;background:none;border:0;color:var(--fg);font:500 11px/1.4 var(--mono);letter-spacing:.12em;text-align:left;cursor:pointer}
+  .toc-button::before{content:"+";color:var(--red)}.toc.open .toc-button::before{content:"–"}
+  .toc-now{flex:1;min-width:0;color:var(--dim);letter-spacing:0;font:400 .88rem/1.3 var(--display);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .toc.live.open #toc-list{display:block;max-height:62vh;overflow-y:auto;padding:0 16px 16px}.toc.live a{padding-block:9px}
+  .note-page .home-link{margin-bottom:6vh}
+  .source{position:fixed;inset:auto 10px max(10px,env(safe-area-inset-bottom,0px)) 10px;max-width:560px;margin-inline:auto;max-height:50vh;overflow-y:auto;box-shadow:0 0 0 100vmax rgba(0,0,0,.35)}
+}
+/* the sources, closed until opened */
+.fold{margin-top:5vh;border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:0 18px;scroll-margin-top:72px}
+.fold summary{display:flex;align-items:baseline;gap:6px 14px;flex-wrap:wrap;padding:16px 0;cursor:pointer;list-style:none}
+.fold summary::-webkit-details-marker{display:none}
+.fold summary::before{content:"+";color:var(--red);font:500 1rem/1 var(--mono)}.fold[open] summary::before{content:"–"}
+.fold summary h2{margin:0!important;font-family:var(--display);font-weight:300;font-size:1.2rem;line-height:1.3}
+.fold summary span{margin-left:auto;color:var(--dim);font:500 11px/1.4 var(--mono);letter-spacing:.08em}
+.fold:hover{border-color:var(--red-dim)}.fold summary:focus-visible{outline:2px solid var(--red);outline-offset:4px;border-radius:6px}
+.fold[open]{padding-bottom:18px}.fold .footnotes{margin-top:2em;padding-top:1.4em;border-top:1px solid rgba(255,255,255,.1)}
+@media print{.toc,.source{display:none!important}}

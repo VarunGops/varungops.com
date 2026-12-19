@@ -3,6 +3,7 @@ title: "Huntington's Disease"
 specialty: Neurology
 summary: "A clinical overview of Huntington's disease — the CAG-repeat genetics, motor, psychiatric and cognitive features, imaging, genetic counselling and symptomatic treatment — including current repeat-length thresholds and the status of gene-silencing therapy."
 checked: 2026-12
+aliases: ["Huntington disease", "Huntington's chorea", "HD"]
 sources:
   - "Harrison's Principles of Internal Medicine, 20e"
   - "Davidson's Principles and Practice of Medicine, 21e"
@@ -36,6 +37,7 @@ Davidson's describes the same genetics (autosomal dominant CAG-repeat expansion 
 
 </aside>
 
+
 ## Clinical features
 - Hallmark: **chorea** — brief, irregular, involuntary movements that flow unpredictably from one body part to another and can look semi-purposeful (hence the former name "Huntington's chorea"). Early chorea is focal or segmental and later spreads to many body regions.[^1]
 - **With advancing disease, chorea tends to lessen while dystonia, rigidity, bradykinesia and myoclonus emerge.**[^1]
@@ -53,12 +55,14 @@ Davidson's describes the same genetics (autosomal dominant CAG-repeat expansion 
 - Supportive: reduced metabolic activity in caudate/putamen (FDG-PET); reduced MR-spectroscopy metabolites.[^1]
 
 ## Management
+
 <aside class="callout callout-warning">
 <p class="callout-title">No approved disease-modifying therapy (December 2026)</p>
 
 More than 30 years after the gene was identified (1993), no disease-modifying therapy is yet approved; care is symptomatic and multidisciplinary (medical, neuropsychiatric, social, genetic counseling).[^1] The closest candidate is **AMT-130 (ifezuntirgene inilparvovec)**, a one-time gene therapy delivered by MRI-guided neurosurgical infusion into the striatum, carrying a microRNA that lowers huntingtin. In a phase I/II study the high dose was associated with slower progression than a matched external control at 36 months, and the FDA accepted a biologics licence application for priority review in November 2026 (target action date 1 May 2027). It is not approved, and the evidence rests on an external control comparison.[^11]
 
 </aside>
+
 
 - **Chorea:** treat only when it causes distress, discomfort or functional problems.[^12]
   - **VMAT2 inhibitors** (presynaptic monoamine depletors): **tetrabenazine** (first-line in international guidelines unless depression or suicidality is poorly controlled); **deutetrabenazine** (deuterated tetrabenazine — slower metabolism and lower peak levels, so fewer dose-related side effects at comparable effect); and **valbenazine** (FDA-approved for HD chorea in August 2023). All carry US **boxed warnings for depression and suicidality in HD**, and can cause parkinsonism, sedation and akathisia.[^13]
@@ -76,12 +80,14 @@ Rare inherited HD mimics:[^1]
 - **C9orf72** expansions (the ALS/FTD gene) were the **most common identified genetic cause** in a large UK cohort of HD phenocopies (about 2%).[^16]
 
 ## Clinical Pearls
+
 <aside class="callout callout-danger">
 <p class="callout-title">Counsel before testing</p>
 
 Predictive/diagnostic genetic testing must be paired with trained counseling — a positive result can precipitate depression and suicide.[^1]
 
 </aside>
+
 
 <aside class="callout callout-tip">
 <p class="callout-title">Chorea diminishes, rigidity emerges</p>
@@ -90,18 +96,57 @@ As HD advances, the early chorea gives way to **dystonia, rigidity, bradykinesia
 
 </aside>
 
-## Test Yourself
+
+## Adams & Victor's perspective
+
+### Historical & genealogic detail (Ch. 38)
+George Huntington's 1872 paper (read to the Meigs and Mason Academy of Medicine and published in the *Medical and Surgical Reporter* of Philadelphia) drew on patients his **father and grandfather** had observed in **East Hampton, Long Island**.[^17] Early twentieth-century genealogies (Davenport and Muncey; later Vessie, 1932) claimed that most affected families in the eastern United States descended from a handful of emigrants who left **Bures, Suffolk, England, in 1630**. Those pedigrees were later shown to be unreliable, and the Long Island families described by Huntington have no established link to them.[^18] Prevalence is highest in populations of northern European ancestry (see Snapshot for meta-analytic figures).[^19]
+
+### CAG-repeat ranges and anticipation (Ch. 38)
+Adams & Victor give the normal range as **11–34 CAG repeats (median 19)**, with **35–39** sometimes causing late, mild disease (or presenting only as "senile chorea") and **>42 repeats** almost always causing disease in those who live long enough. Current laboratory reporting uses **≤26 normal, 27–35 intermediate, 36–39 reduced penetrance, ≥40 full penetrance**.[^20]
+- Age of onset is driven by the length of the **expanded** allele; the length of the normal allele has little or no influence. **Anticipation** results from increasing repeat length, and **juvenile-onset patients usually inherit the gene from their father**.[^17]
+- In the large Venezuelan kindreds, repeat length is the main determinant of onset, but of the **remaining** variability in age of onset about **40% is attributable to genes other than HTT and about 60% to environment**.[^21]
+
+### Clinical phenomenology (Ch. 38)
+- Often the first change is a subtle **personality alteration** (fault-finding, irritability, suspiciousness, impulsiveness); **depression is common** and may be the most prominent early symptom. The cognitive decline is a **"subcortical dementia"** — memory relatively spared, with little aphasia/agnosia/apraxia; on the Wechsler scales the performance subscale falls more than the verbal.[^17]
+- The chorea is **slower and involves more muscles** than the abrupt jerks of Sydenham chorea; **increased blink frequency (the opposite of parkinsonism)** and **motor impersistence — inability to keep the tongue protruded** — are characteristic; oculomotor signs include **delayed initiation and slowing of saccades**, with the patient sometimes needing a head movement to start a voluntary saccade.[^17]
+- **High suicide rate** (noted by Huntington himself); falls and head injury are frequent, and **chronic subdural hematoma is a common autopsy finding**.[^17] Death occurs on average **15–20 years after onset**.[^17]
+
+### Pathology (Ch. 38)
+Gross **bilateral atrophy of the head of the caudate and putamen** — the caudate head's normal convex bulge into the frontal horn is **lost**, and the **bicaudate ratio is increased** on CT, supporting the diagnosis. In genetically confirmed *early* cases the striatum may look normal, and **caudate hypometabolism on FDG-PET precedes volume loss**.[^17] Striatal degeneration begins **dorsomedially in the caudate** and spreads ventrolaterally, with the nucleus accumbens relatively spared; the **medium spiny projection neurons are lost first**, while the large aspiny interneurons are relatively preserved.[^17]
+
+<aside class="callout callout-tip">
+<p class="callout-title">&quot;Senile chorea&quot; and HD phenocopies</p>
+
+A late-life chorea without family history may still carry a mildly expanded *HTT* gene; alternatives include **HDL2 (junctophilin-3)** and **C9orf72 hexanucleotide expansions** (the ALS/FTD gene — about 2% of a large HD-phenocopy cohort).[^22] An orolingual dyskinesia that looks drug-induced in someone who has never taken a neuroleptic should prompt consideration of HD.[^17]
+
+</aside>
+
+
+
+
+
+
+
+
+
+
+
+## Test yourself
+
 <details class="callout callout-question"><summary>What is the genetic lesion in Huntington&#x27;s disease, and what governs age of onset?</summary>
 
-An expanded CAG (polyglutamine) repeat in the huntingtin (HTT) gene on chromosome 4p — 36–39 repeats give reduced penetrance, ≥40 full penetrance. The larger the repeat, the earlier the onset; expansion through successive (especially paternal) generations causes anticipation.[^17]
+An expanded CAG (polyglutamine) repeat in the huntingtin (HTT) gene on chromosome 4p — 36–39 repeats give reduced penetrance, ≥40 full penetrance. The larger the repeat, the earlier the onset; expansion through successive (especially paternal) generations causes anticipation.[^23]
 
 </details>
+
 
 <details class="callout callout-question"><summary>Which drugs are approved for the chorea of HD, and what is their main safety concern?</summary>
 
-The VMAT2 inhibitors — tetrabenazine, deutetrabenazine and (in the US) valbenazine — presynaptic monoamine depletors. They can cause or worsen depression and suicidality (US boxed warning) and can cause parkinsonism. Second-generation antipsychotics are an alternative first-line option, especially with coexisting psychiatric symptoms.[^18]
+The VMAT2 inhibitors — tetrabenazine, deutetrabenazine and (in the US) valbenazine — presynaptic monoamine depletors. They can cause or worsen depression and suicidality (US boxed warning) and can cause parkinsonism. Second-generation antipsychotics are an alternative first-line option, especially with coexisting psychiatric symptoms.[^24]
 
 </details>
+
 
 <details class="callout callout-question"><summary>Which structure shows the earliest atrophy on MRI in HD?</summary>
 
@@ -109,60 +154,59 @@ The head of the caudate nucleus (with the putamen often equally/more affected).[
 
 </details>
 
-#flashcards/neurology
-What is the inheritance pattern and molecular basis of Huntington's disease?::Autosomal dominant; expanded CAG (polyglutamine) repeat in the huntingtin (HTT) gene on chromosome 4p — ≥40 repeats fully penetrant, 36–39 reduced penetrance — with anticipation.[^17]
 
-In Huntington's disease, what cognitive domain is spared until late, and which are affected early?::Memory is often spared until late; attention, judgment, self-awareness and executive function are impaired early.[^8]
+<details class="callout callout-question"><summary>What is the inheritance pattern and molecular basis of Huntington&#x27;s disease?</summary>
 
-What is the Westphal variant of Huntington's disease?::The akinetic-rigid (parkinsonian) presentation typical of juvenile HD (onset ≤20 years, about 5% of cases), rather than chorea.[^19]
+Autosomal dominant; expanded CAG (polyglutamine) repeat in the huntingtin (HTT) gene on chromosome 4p — ≥40 repeats fully penetrant, 36–39 reduced penetrance — with anticipation.[^23]
 
-Which HDL disorder is actually a prion disease?::HDL-1, caused by an octapeptide-repeat insertion in PRNP (the prion protein gene).[^1]
+</details>
 
-## Adams & Victor's perspective
 
-### Historical & genealogic detail (Ch. 38)
-George Huntington's 1872 paper (read to the Meigs and Mason Academy of Medicine and published in the *Medical and Surgical Reporter* of Philadelphia) drew on patients his **father and grandfather** had observed in **East Hampton, Long Island**.[^20] Early twentieth-century genealogies (Davenport and Muncey; later Vessie, 1932) claimed that most affected families in the eastern United States descended from a handful of emigrants who left **Bures, Suffolk, England, in 1630**. Those pedigrees were later shown to be unreliable, and the Long Island families described by Huntington have no established link to them.[^21] Prevalence is highest in populations of northern European ancestry (see Snapshot for meta-analytic figures).[^22]
+<details class="callout callout-question"><summary>In Huntington&#x27;s disease, what cognitive domain is spared until late, and which are affected early?</summary>
 
-### CAG-repeat ranges and anticipation (Ch. 38)
-Adams & Victor give the normal range as **11–34 CAG repeats (median 19)**, with **35–39** sometimes causing late, mild disease (or presenting only as "senile chorea") and **>42 repeats** almost always causing disease in those who live long enough. Current laboratory reporting uses **≤26 normal, 27–35 intermediate, 36–39 reduced penetrance, ≥40 full penetrance**.[^23]
-- Age of onset is driven by the length of the **expanded** allele; the length of the normal allele has little or no influence. **Anticipation** results from increasing repeat length, and **juvenile-onset patients usually inherit the gene from their father**.[^20]
-- In the large Venezuelan kindreds, repeat length is the main determinant of onset, but of the **remaining** variability in age of onset about **40% is attributable to genes other than HTT and about 60% to environment**.[^24]
+Memory is often spared until late; attention, judgment, self-awareness and executive function are impaired early.[^8]
 
-### Clinical phenomenology (Ch. 38)
-- Often the first change is a subtle **personality alteration** (fault-finding, irritability, suspiciousness, impulsiveness); **depression is common** and may be the most prominent early symptom. The cognitive decline is a **"subcortical dementia"** — memory relatively spared, with little aphasia/agnosia/apraxia; on the Wechsler scales the performance subscale falls more than the verbal.[^20]
-- The chorea is **slower and involves more muscles** than the abrupt jerks of Sydenham chorea; **increased blink frequency (the opposite of parkinsonism)** and **motor impersistence — inability to keep the tongue protruded** — are characteristic; oculomotor signs include **delayed initiation and slowing of saccades**, with the patient sometimes needing a head movement to start a voluntary saccade.[^20]
-- **High suicide rate** (noted by Huntington himself); falls and head injury are frequent, and **chronic subdural hematoma is a common autopsy finding**.[^20] Death occurs on average **15–20 years after onset**.[^20]
+</details>
 
-### Pathology (Ch. 38)
-Gross **bilateral atrophy of the head of the caudate and putamen** — the caudate head's normal convex bulge into the frontal horn is **lost**, and the **bicaudate ratio is increased** on CT, supporting the diagnosis. In genetically confirmed *early* cases the striatum may look normal, and **caudate hypometabolism on FDG-PET precedes volume loss**.[^20] Striatal degeneration begins **dorsomedially in the caudate** and spreads ventrolaterally, with the nucleus accumbens relatively spared; the **medium spiny projection neurons are lost first**, while the large aspiny interneurons are relatively preserved.[^20]
 
-<aside class="callout callout-tip">
-<p class="callout-title">&quot;Senile chorea&quot; and HD phenocopies</p>
+<details class="callout callout-question"><summary>What is the Westphal variant of Huntington&#x27;s disease?</summary>
 
-A late-life chorea without family history may still carry a mildly expanded *HTT* gene; alternatives include **HDL2 (junctophilin-3)** and **C9orf72 hexanucleotide expansions** (the ALS/FTD gene — about 2% of a large HD-phenocopy cohort).[^25] An orolingual dyskinesia that looks drug-induced in someone who has never taken a neuroleptic should prompt consideration of HD.[^20]
+The akinetic-rigid (parkinsonian) presentation typical of juvenile HD (onset ≤20 years, about 5% of cases), rather than chorea.[^25]
 
-</aside>
+</details>
 
-#flashcards/neurology
-What CAG-repeat ranges define normal, intermediate, reduced-penetrance and fully penetrant HTT alleles?::**≤26 normal; 27–35 intermediate** (no disease, may expand in offspring); **36–39 reduced penetrance; ≥40 full penetrance**. (Adams & Victor's older ranges: normal 11–34, >42 almost always causes disease.)[^26]
 
-Which parent's transmission tends to give earlier-onset (juvenile) Huntington disease?::**Paternal (father's) transmission** — repeats are more unstable in the male germline, so juvenile cases usually inherit from the father.[^20]
+<details class="callout callout-question"><summary>Which HDL disorder is actually a prion disease?</summary>
 
-What gross neuroimaging change supports the diagnosis of Huntington disease?::**Bilateral atrophy of the head of the caudate** — loss of its normal bulge into the frontal horn, with an **increased bicaudate ratio**; FDG-PET caudate hypometabolism precedes volume loss.[^20]
+HDL-1, caused by an octapeptide-repeat insertion in PRNP (the prion protein gene).[^1]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What CAG-repeat ranges define normal, intermediate, reduced-penetrance and fully penetrant HTT alleles?</summary>
+
+**≤26 normal; 27–35 intermediate** (no disease, may expand in offspring); **36–39 reduced penetrance; ≥40 full penetrance**. (Adams & Victor's older ranges: normal 11–34, >42 almost always causes disease.)[^26]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Which parent&#x27;s transmission tends to give earlier-onset (juvenile) Huntington disease?</summary>
+
+**Paternal (father's) transmission** — repeats are more unstable in the male germline, so juvenile cases usually inherit from the father.[^17]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What gross neuroimaging change supports the diagnosis of Huntington disease?</summary>
+
+**Bilateral atrophy of the head of the caudate** — loss of its normal bulge into the frontal horn, with an **increased bicaudate ratio**; FDG-PET caudate hypometabolism precedes volume loss.[^17]
+
+</details>
+
 
 ## See also
-- **Differential:**
-  - Parkinson's Disease and Movement Disorders — chorea vs the akinetic-rigid Westphal/late HD picture.
-  - Hereditary Ataxia — SCA17 (HDL-4) overlaps and shares CAG-repeat biology.
-  - Prion Diseases — HDL-1 (PRNP) is genuinely a prion disease.
 - **Complications & sequelae:**
   - [Dementia](/notes/dementia/) — cognitive decline that develops in most HD patients.
-  - Chronic Subdural Hematoma — frequent autopsy finding from head trauma in HD.
-- **Investigations:**
-  - Genetic Testing and Counseling — confirmatory CAG testing with mandatory counseling.
-- **Underlying anatomy / physiology / pathology:**
-  - Patterns of Inheritance — autosomal-dominant trinucleotide repeat with anticipation (Core Concepts).
-
 ## Sources
 - Harrison's Principles of Internal Medicine. 20th ed. McGraw-Hill; 2018. Ch. 428 — Tremor, Chorea, and Other Movement Disorders; Ch. 423 — Alzheimer's Disease (HD differential).
 - Davidson's Principles and Practice of Medicine. 21st ed. Edinburgh: Elsevier; 2010. Ch. 26 — Neurological disease.
@@ -191,13 +235,13 @@ What gross neuroimaging change supports the diagnosis of Huntington disease?::**
 [^14]: Bachoud-Lévi et al., 2019
 [^15]: Harrison's 20e, Ch. 428; Bachoud-Lévi et al., 2019
 [^16]: Hensman Moss et al., Neurology 2014, https://doi.org/10.1212/WNL.0000000000000061
-[^17]: GeneReviews; Harrison's 20e, Ch. 428
-[^18]: Bachoud-Lévi et al., 2019; valbenazine US label
-[^19]: Quarrell et al., 2012; Harrison's 20e, Ch. 428
-[^20]: Adams & Victor's Neurology 12e, Ch. 38
-[^21]: Hans & Gilmore, J Nerv Ment Dis 1969;148:5–13; Bures local history, https://bures-online.co.uk/huntington.htm
-[^22]: Pringsheim et al., 2012
-[^23]: Adams & Victor's Neurology 12e, Ch. 38; GeneReviews
-[^24]: Wexler et al., PNAS 2004, https://doi.org/10.1073/pnas.0308679101
-[^25]: Adams & Victor's Neurology 12e, Ch. 38; Hensman Moss et al., Neurology 2014
+[^17]: Adams & Victor's Neurology 12e, Ch. 38
+[^18]: Hans & Gilmore, J Nerv Ment Dis 1969;148:5–13; Bures local history, https://bures-online.co.uk/huntington.htm
+[^19]: Pringsheim et al., 2012
+[^20]: Adams & Victor's Neurology 12e, Ch. 38; GeneReviews
+[^21]: Wexler et al., PNAS 2004, https://doi.org/10.1073/pnas.0308679101
+[^22]: Adams & Victor's Neurology 12e, Ch. 38; Hensman Moss et al., Neurology 2014
+[^23]: GeneReviews; Harrison's 20e, Ch. 428
+[^24]: Bachoud-Lévi et al., 2019; valbenazine US label
+[^25]: Quarrell et al., 2012; Harrison's 20e, Ch. 428
 [^26]: GeneReviews; Adams & Victor's Neurology 12e, Ch. 38

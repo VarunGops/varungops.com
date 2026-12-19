@@ -3,6 +3,7 @@ title: Neuromyelitis Optica and Autoimmune Encephalitis
 specialty: Neurology
 summary: "A study note on two antibody-mediated CNS diseases: neuromyelitis optica spectrum disorder (AQP4-IgG) and MOGAD, and autoimmune and paraneoplastic encephalitis (anti-NMDA receptor, LGI1, CASPR2 and onconeural antibodies), covering diagnostic criteria, investigations and treatment."
 checked: 2026-12
+aliases: ["NMO", "NMOSD", "Neuromyelitis optica spectrum disorder", "Devic disease", "MOGAD", "MOG antibody disease", "Autoimmune encephalitis", "Anti-NMDA receptor encephalitis", "Anti-NMDAR encephalitis", "Limbic encephalitis", "LGI1 encephalitis", "Paraneoplastic encephalitis", "AQP4"]
 sources:
   - "Adams and Victor's Principles of Neurology, 12e"
   - "Wingerchuk DM et al. International consensus diagnostic criteria for neuromyelitis optica spectrum disorders. Neurology 2015;85:177-89"
@@ -34,6 +35,7 @@ Several agents used for MS — **interferon-β, natalizumab, fingolimod (and oth
 
 </aside>
 
+
 ---
 
 # Part 1 — Neuromyelitis Optica Spectrum Disorder (Devic disease)
@@ -59,6 +61,7 @@ Beyond optic nerve and cord, NMO preferentially affects the **area postrema** (i
 
 </aside>
 
+
 ## NMOSD vs Multiple Sclerosis
 | Feature | NMOSD (Devic) | Multiple Sclerosis |
 |---|---|---|
@@ -70,7 +73,8 @@ Beyond optic nerve and cord, NMO preferentially affects the **area postrema** (i
 | Area-postrema syndrome | **Characteristic** | Rare |
 | Coincident autoimmune disease | Up to about **one-third** (e.g., Sjögren, SLE, autoimmune thyroid disease, myasthenia gravis) | Less common |
 | MS disease-modifying drugs | **May worsen** | Beneficial |
-[^11]
+
+Source:[^11]
 
 ## Diagnostic criteria
 - **2006 revised criteria (historical):** required **both optic neuritis and myelitis**, plus at least **two of three supportive features** — a contiguous cord lesion of ≥3 segments, an onset brain MRI not diagnostic of MS, and NMO-IgG seropositivity. In the derivation sample this combination was **99% sensitive and 90% specific**; NMO-IgG alone (tested by indirect immunofluorescence) was **76% sensitive and 94% specific**.[^12]
@@ -85,12 +89,14 @@ Beyond optic nerve and cord, NMO preferentially affects the **area postrema** (i
 
 </aside>
 
+
 <aside class="callout callout-info">
 <p class="callout-title">MOGAD — 2023 International Panel criteria (Banwell)</p>
 
 Three steps: (1) a **core clinical demyelinating event** — optic neuritis, myelitis, ADEM, cerebral monofocal or polyfocal deficits, brainstem or cerebellar deficits, or cerebral cortical encephalitis (often with seizures); (2) a **positive MOG-IgG on a cell-based assay** — a clear positive needs nothing further, whereas a low-positive result, a positive result without a reported titer, or CSF-only positivity requires a **negative AQP4-IgG plus at least one supporting clinical or MRI feature**; (3) **exclusion of a better diagnosis**, including MS.[^14]
 
 </aside>
+
 
 ## Investigations
 - **Serum AQP4-IgG by cell-based assay** (the most sensitive and specific method; confirm unexpected results with a second technique) — diagnostic when positive with a typical phenotype; if negative, test **serum MOG-IgG** by cell-based assay.[^15]
@@ -113,6 +119,7 @@ A **progressive/saltatory subacute necrotic myelopathy without optic neuritis** 
 
 </aside>
 
+
 ---
 
 # Part 2 — Autoimmune and Paraneoplastic Encephalitis
@@ -130,12 +137,14 @@ Suspect it when an "encephalitis" is **PCR-negative** with prominent **psychiatr
 
 </aside>
 
+
 <aside class="callout callout-info">
 <p class="callout-title">Graus 2016 — possible autoimmune encephalitis</p>
 
 All three required: (1) **subacute onset (rapid progression over less than 3 months)** of working-memory deficits, altered mental status, or psychiatric symptoms; (2) at least one of: **new focal CNS findings**, **seizures** not explained by a known seizure disorder, **CSF pleocytosis (>5 white cells/mm³)**, or **MRI features suggestive of encephalitis**; (3) reasonable exclusion of alternative causes. The criteria are designed so that **immunotherapy can be started before antibody results return**; further panels define definite autoimmune limbic encephalitis, probable/definite anti-NMDAR encephalitis and antibody-negative probable autoimmune encephalitis.[^25]
 
 </aside>
+
 
 ## Antibody–syndrome–tumor table
 | Antibody | Core syndrome | Typical tumor |
@@ -147,7 +156,8 @@ All three required: (1) **subacute onset (rapid progression over less than 3 mon
 | **Anti-Ma / Ma2** | Limbic, diencephalic & **brainstem** encephalitis ± hypokinetic parkinsonism | **Testicular** tumors (also non-small cell lung) |
 | **Anti-CRMP-5** | Encephalitis, chorea, **optic neuritis**, neuropathy | Small cell lung; thymoma |
 | **Anti-mGluR5** | Encephalitis (**Ophelia syndrome**) | Hodgkin disease |
-[^26]
+
+Source:[^26]
 
 ## Anti-NMDA-receptor encephalitis (high yield)
 The syndrome was first described in **four young women with ovarian teratoma** (Vitaliani, 2005); the antibody targets the **GluN1 (NR1) subunit of the NMDA receptor** and is **pathogenic** (Dalmau).[^27]
@@ -159,12 +169,14 @@ A non-specific **prodrome** (malaise, fatigue, headache, sleepiness, low fever) 
 
 </aside>
 
+
 <aside class="callout callout-info">
 <p class="callout-title">Graus 2016 — probable and definite anti-NMDAR encephalitis</p>
 
 **Probable:** rapid onset (<3 months) of at least **four of six** symptom groups — abnormal behavior or cognitive dysfunction; speech dysfunction; seizures; movement disorder, dyskinesias, rigidity or abnormal postures; decreased consciousness; autonomic dysfunction or central hypoventilation — plus **an abnormal EEG or CSF pleocytosis/oligoclonal bands**, with other disorders reasonably excluded. Three groups plus a systemic teratoma also qualify. **Definite:** one or more of the six groups with **IgG anti-GluN1 antibodies**, tested in **CSF** (if only serum is available, a confirmatory test is required).[^25]
 
 </aside>
+
 
 - In Dalmau's 2008 series of 100 patients, **91 were women (median age 23)**; **95 had abnormal CSF** (lymphocytic pleocytosis in 91; oligoclonal bands in 26 of 39 tested). **MRI was abnormal in only 55**, and medial-temporal involvement was seen in a minority. In the larger 2013 cohort (577 patients), **MRI was abnormal in only 33%**, whereas EEG was abnormal in 90% and CSF in 79%.[^28]
 - **Tumors:** in the 577-patient cohort, **38% had a tumor, 94% of them ovarian teratomas**; teratoma was much more frequent in females aged 12 or older (52%) than in young children and males (6%). Extra-ovarian tumors (e.g., testicular teratoma, small cell lung cancer) are rare, and **most patients overall have no detectable tumor**.[^29]
@@ -182,6 +194,7 @@ Antibodies once reported as "voltage-gated potassium channel complex" antibodies
 
 </aside>
 
+
 ## Paraneoplastic "limbic encephalitis" (onconeural antibodies)
 Bilateral medial-temporal inflammation producing a **confusional-agitated state, memory defect (Korsakoff-type), seizures, hallucinations and dementia**, evolving subacutely; an **amnestic component is almost universal**.[^22] With **small cell lung cancer**, the classic onconeural antibody is **anti-Hu (ANNA-1)**, which can be synthesized intrathecally; **GABA-B receptor** antibodies (at least half associated with SCLC) are an important cell-surface alternative. Low-titer anti-Hu is found in about **16%** of SCLC patients without a neurological syndrome.[^35] MRI shows medial-temporal T2 hyperintensity (occasionally normal).[^22]
 
@@ -195,12 +208,14 @@ Bilateral medial-temporal inflammation producing a **confusional-agitated state,
 - **Onconeural (intracellular) antibody syndromes**: treat the tumor and give immunotherapy, but benefit is limited by **irreversible neuronal loss** — **early treatment** offers the best (still modest) chance.[^22]
 
 ## Clinical Pearls
+
 <aside class="callout callout-tip">
 <p class="callout-title">AQP4 hits the astrocyte; MOG hits myelin</p>
 
 NMOSD is an **astrocytopathy** (AQP4-IgG); MOGAD targets the **native MOG glycoprotein** on the outer surface of the myelin sheath, is a separate disease with its own 2023 criteria, and is commoner in children/young adults, with an optic-nerve-predominant course that is monophasic in many but relapsing in a substantial minority.[^36]
 
 </aside>
+
 
 <aside class="callout callout-danger">
 <p class="callout-title">A young woman with new psychosis, seizures and dyskinesias</p>
@@ -209,35 +224,6 @@ Think **anti-NMDA-receptor encephalitis with an ovarian teratoma** — send CSF 
 
 </aside>
 
-## Test Yourself
-<details class="callout callout-question"><summary>What single clinical feature, in an AQP4-IgG–positive patient, suffices for a diagnosis of NMOSD under the 2015 criteria?</summary>
-
-Any **one** of the six core features — optic neuritis, acute myelitis, **area postrema syndrome (hiccups/vomiting)**, acute brainstem syndrome, symptomatic narcolepsy/acute diencephalic syndrome, or symptomatic cerebral syndrome (the last two with typical MRI lesions). Seronegative patients need **at least two different core features**, at least one being optic neuritis, myelitis with LETM or area postrema syndrome, **plus the additional MRI requirements**.[^13]
-
-</details>
-
-<details class="callout callout-question"><summary>A 24-year-old woman develops psychosis, then seizures, orofacial dyskinesias and autonomic instability. Antibody, tumor, and treatment?</summary>
-
-**Anti-NMDA-receptor (GluN1) antibody** (test CSF); **ovarian teratoma**; treat by **tumor removal + first-line immunotherapy (steroids, IVIg/plasma exchange)**, escalating to **rituximab/cyclophosphamide** if needed — about 81% have a good outcome at 2 years.[^37]
-
-</details>
-
-<details class="callout callout-question"><summary>Why must NMOSD be distinguished from MS before starting a disease-modifying drug?</summary>
-
-Because **interferon-β, natalizumab, fingolimod, alemtuzumab and dimethyl fumarate can trigger severe NMOSD attacks**; NMOSD is instead prevented with targeted agents (eculizumab, ravulizumab, inebilizumab, satralizumab) or immunosuppression (rituximab, azathioprine, mycophenolate), and attacks are treated with high-dose steroids ± early plasma exchange.[^20]
-
-</details>
-
-#flashcards/neurology
-Against what antigen is the diagnostic antibody of neuromyelitis optica directed, and what cell does it injure?::The **aquaporin-4 (AQP4) water channel**, on the **astrocyte** foot-processes — making NMO an astrocytopathy (vs the oligodendrocyte/myelin target in MS); AQP4-IgG by cell-based assay has a sensitivity of about 77% with very few false positives.[^13]
-
-What spinal-cord MRI feature distinguishes NMOSD from multiple sclerosis?::A **longitudinally extensive transverse myelitis spanning ≥3 contiguous vertebral segments** (MS cord lesions rarely exceed 3 segments).[^10]
-
-What seizure type is characteristic of LGI1-antibody limbic encephalitis?::**Faciobrachial dystonic seizures** — brief, frequent unilateral dystonic posturing of the arm and ipsilateral face — in about half of LGI1 patients, often with hyponatremia.[^38]
-
-In which patients does anti-NMDA-receptor encephalitis classically arise, and what tumor is sought?::Classically **young women**, in whom an **ovarian teratoma** is sought (it also occurs after HSV encephalitis, in children and men, and often with no tumor).[^39]
-
-Which class of paraneoplastic antibody (cell-surface vs intracellular) carries the better treatment response?::**Cell-surface/synaptic** antibodies (NMDA-R, LGI1, CASPR2) — often pathogenic and treatable; **intracellular onconeural** antibodies (Hu, Yo, Ma2, CRMP-5) are markers of largely irreversible T-cell-mediated neuronal loss.[^22]
 
 ## Sources
 - Ropper AH, Samuels MA, Klein JP, Prasad S. Adams and Victor's Principles of Neurology. 12th ed. McGraw-Hill. Ch. 35 — Multiple Sclerosis and Other Neuroimmunologic Disorders (neuromyelitis optica, MOGAD, ADEM); Ch. 30 — Intracranial Neoplasms and Paraneoplastic Disorders (limbic/anti-NMDA/VGKC encephalitis); Ch. 32 — Viral Infections of the Nervous System (post-HSV anti-NMDA antibodies).
@@ -259,20 +245,68 @@ Which class of paraneoplastic antibody (cell-surface vs intracellular) carries t
 - Pittock SJ, Kryzer TJ, Lennon VA. Paraneoplastic antibodies coexist and predict cancer, not neurological syndrome. Ann Neurol 2004;56:715-9.
 - Dalmau J et al. Detection of the anti-Hu antibody in the serum of patients with small cell lung cancer. Ann Neurol 1990;27:544-52.
 
+## Test yourself
+
+<details class="callout callout-question"><summary>What single clinical feature, in an AQP4-IgG–positive patient, suffices for a diagnosis of NMOSD under the 2015 criteria?</summary>
+
+Any **one** of the six core features — optic neuritis, acute myelitis, **area postrema syndrome (hiccups/vomiting)**, acute brainstem syndrome, symptomatic narcolepsy/acute diencephalic syndrome, or symptomatic cerebral syndrome (the last two with typical MRI lesions). Seronegative patients need **at least two different core features**, at least one being optic neuritis, myelitis with LETM or area postrema syndrome, **plus the additional MRI requirements**.[^13]
+
+</details>
+
+
+<details class="callout callout-question"><summary>A 24-year-old woman develops psychosis, then seizures, orofacial dyskinesias and autonomic instability. Antibody, tumor, and treatment?</summary>
+
+**Anti-NMDA-receptor (GluN1) antibody** (test CSF); **ovarian teratoma**; treat by **tumor removal + first-line immunotherapy (steroids, IVIg/plasma exchange)**, escalating to **rituximab/cyclophosphamide** if needed — about 81% have a good outcome at 2 years.[^37]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Why must NMOSD be distinguished from MS before starting a disease-modifying drug?</summary>
+
+Because **interferon-β, natalizumab, fingolimod, alemtuzumab and dimethyl fumarate can trigger severe NMOSD attacks**; NMOSD is instead prevented with targeted agents (eculizumab, ravulizumab, inebilizumab, satralizumab) or immunosuppression (rituximab, azathioprine, mycophenolate), and attacks are treated with high-dose steroids ± early plasma exchange.[^20]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Against what antigen is the diagnostic antibody of neuromyelitis optica directed, and what cell does it injure?</summary>
+
+The **aquaporin-4 (AQP4) water channel**, on the **astrocyte** foot-processes — making NMO an astrocytopathy (vs the oligodendrocyte/myelin target in MS); AQP4-IgG by cell-based assay has a sensitivity of about 77% with very few false positives.[^13]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What spinal-cord MRI feature distinguishes NMOSD from multiple sclerosis?</summary>
+
+A **longitudinally extensive transverse myelitis spanning ≥3 contiguous vertebral segments** (MS cord lesions rarely exceed 3 segments).[^10]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What seizure type is characteristic of LGI1-antibody limbic encephalitis?</summary>
+
+**Faciobrachial dystonic seizures** — brief, frequent unilateral dystonic posturing of the arm and ipsilateral face — in about half of LGI1 patients, often with hyponatremia.[^38]
+
+</details>
+
+
+<details class="callout callout-question"><summary>In which patients does anti-NMDA-receptor encephalitis classically arise, and what tumor is sought?</summary>
+
+Classically **young women**, in whom an **ovarian teratoma** is sought (it also occurs after HSV encephalitis, in children and men, and often with no tumor).[^39]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Which class of paraneoplastic antibody (cell-surface vs intracellular) carries the better treatment response?</summary>
+
+**Cell-surface/synaptic** antibodies (NMDA-R, LGI1, CASPR2) — often pathogenic and treatable; **intracellular onconeural** antibodies (Hu, Yo, Ma2, CRMP-5) are markers of largely irreversible T-cell-mediated neuronal loss.[^22]
+
+</details>
+
+
 ## See also
 - **Differential:**
-  - Multiple Sclerosis — the principal differential; an oligodendrocyte/myelin disease, not an astrocytopathy.
   - [Encephalitis](/notes/encephalitis/) — PCR-positive infective (HSV) encephalitis vs antibody-mediated.
   - [Myasthenia Gravis](/notes/myasthenia-gravis/) — thymoma/paraneoplastic autoimmune overlap.
-- **Complications & sequelae:**
-  - Epilepsy and Seizures — seizures complicating autoimmune/limbic encephalitis.
-- **Causes & risk factors:**
-  - Paraneoplastic Syndromes (Oncology) — onconeural antibodies and the tumor associations.
-- **Investigations:**
-  - Optic Neuritis (Ophthalmology) — the severe optic neuritis seen in NMOSD.
-  - Spinal Cord Disorders — longitudinally extensive myelitis on cord MRI.
-- **Related & same-system:**
-  - Neuro-ophthalmology and Eye Movement Disorders — neurological localization of the optic neuritis.
 
 [^1]: Adams & Victor's Neurology 12e, Ch. 35; NEMOS recommendations, J Neurol 2024
 [^2]: Adams & Victor's Neurology 12e, Ch. 30; Graus et al., Lancet Neurol 2016

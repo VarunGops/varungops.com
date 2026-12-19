@@ -3,6 +3,7 @@ title: Myasthenia Gravis
 specialty: Neurology
 summary: "Myasthenia gravis and the other neuromuscular junction disorders (Lambert–Eaton syndrome, botulism, congenital myasthenic syndromes): antibodies, clinical features, MGFA classification, diagnosis, crisis management and treatment, including thymectomy and the newer complement, FcRn and B-cell therapies. Updated to the 2020 international consensus guidance and approvals to late 2026."
 checked: 2026-12
+aliases: ["Myasthenia gravis", "MG", "Lambert-Eaton myasthenic syndrome", "LEMS", "Myasthenic syndromes", "Neuromuscular junction disorders"]
 sources:
   - "Davidson's Principles and Practice of Medicine, 21e"
   - "Harrison's Principles of Internal Medicine, 20e"
@@ -31,6 +32,7 @@ Most commonly caused by **autoantibodies to acetylcholine receptors (AChR)** on 
 Several drugs can worsen neuromuscular transmission and should be avoided or used with great caution in myasthenia, notably **aminoglycosides, fluoroquinolones (e.g. ciprofloxacin), macrolides, intravenous magnesium, neuromuscular blocking agents and botulinum toxin**; immune checkpoint inhibitors can precipitate severe MG.[^1] [^5]
 
 </aside>
+
 
 ## Clinical Features
 Onset can be at any age, with a **female predominance in early-onset disease** and a **male predominance in late-onset disease** (the late-onset group has grown as populations age). The course is fluctuating, with relapses and remissions, especially early.[^1] [^3]
@@ -64,6 +66,7 @@ Onset can be at any age, with a **female predominance in early-onset disease** a
 
 </aside>
 
+
 ## Lambert–Eaton myasthenic syndrome (LEMS)
 - Impaired **acetylcholine release**, caused by antibodies to **presynaptic P/Q-type voltage-gated calcium channels (VGCC)**.[^1]
 - Patients often have **autonomic dysfunction (dry mouth)** as well as proximal weakness; tendon reflexes are **reduced or absent** and can **return transiently after brief sustained contraction**.[^1]
@@ -77,13 +80,16 @@ In **myasthenia**, antibodies to **post-synaptic acetylcholine receptors** impai
 
 </aside>
 
+
 ## Clinical Pearls
+
 <aside class="callout callout-tip">
 <p class="callout-title">Fatigability is the hallmark</p>
 
 Fatigable weakness — strong initially, rapidly weakening with use, worse at the end of the day — is the cardinal feature; there are no sensory signs.[^1]
 
 </aside>
+
 
 <aside class="callout callout-danger">
 <p class="callout-title">Always exclude thymoma</p>
@@ -92,32 +98,11 @@ Every patient with myasthenia should have CT (or MRI) of the chest — thymoma m
 
 </aside>
 
-## Test Yourself
-<details class="callout callout-question"><summary>What was the edrophonium (Tensilon) test, and why is it rarely used now?</summary>
-
-IV **edrophonium chloride** 2 mg, then 8 mg if tolerated, looking for a brief, objective improvement (e.g. in ptosis). It has largely been abandoned because of false positives and the risk of bradycardia/asystole, and because antibody testing and neurophysiology are more reliable; it was discontinued for this use in the US in 2018.[^1] [^2]
-
-</details>
-
-<details class="callout callout-question"><summary>How do the electrophysiology and tendon reflexes differ between myasthenia gravis and LEMS?</summary>
-
-MG: decremental response on slow repetitive stimulation; reflexes usually preserved. LEMS: low baseline CMAP with marked increment after brief exercise or high-frequency (20–50 Hz) stimulation; reduced or absent reflexes that can return after sustained contraction.[^1]
-
-</details>
-
-#flashcards/neurology
-What antibody is found in about 85% of generalized myasthenia gravis (and in only about half of purely ocular disease)?::Anti-acetylcholine receptor (AChR) antibody.[^1] [^2]
-
-What is the first-line symptomatic drug for myasthenia gravis and how is it dosed?::Pyridostigmine, started low (e.g. 30–60 mg) and titrated, every 3–6 hours while awake; most need about 180 mg/day, and doses above about 360–450 mg/day rarely help.[^1] [^10]
-
-Which antibody and which tumour characterize Lambert-Eaton myasthenic syndrome?::Antibodies to presynaptic P/Q-type voltage-gated calcium channels; about half have small-cell lung carcinoma.[^1] [^11]
-
-Which antibiotic classes should be avoided or used with great caution in myasthenia gravis?::Aminoglycosides, fluoroquinolones (e.g. ciprofloxacin) and macrolides — they impair neuromuscular transmission.[^1] [^5]
 
 ## Harrison's (20e) perspective
 
 ### Pathophysiology & antibody subtypes (Ch. 440)
-MG is uncommon: a 2021 meta-analysis estimated a worldwide **prevalence of about 12 per 100,000** (pooled estimates across reviews range roughly 8–17 per 100,000, and recorded prevalence has risen over time with better diagnosis and longer survival). Antibodies reduce functional AChRs by (1) accelerated receptor turnover (cross-linking and internalisation), (2) complement-mediated end-plate damage, (3) blocking ACh binding.[^2] [^12] [^13]
+MG is uncommon: a 2021 meta-analysis estimated a worldwide **prevalence of about 12 per 100,000** (pooled estimates across reviews range roughly 8–17 per 100,000, and recorded prevalence has risen over time with better diagnosis and longer survival). Antibodies reduce functional AChRs by (1) accelerated receptor turnover (cross-linking and internalisation), (2) complement-mediated end-plate damage, (3) blocking ACh binding.[^2] [^10] [^11]
 - **AChR antibodies** — ~85% of generalized MG, ~50% of ocular MG.
 - **MuSK antibodies** — found in a substantial minority (up to about 40%) of AChR-negative generalized MG; **prominent bulbar/respiratory weakness**; **often respond poorly to, or are made worse by, anticholinesterases**, and **rituximab is an effective early option** when initial immunotherapy is unsatisfactory.[^2] [^5]
 - **LRP4 antibodies** in some double-seronegative patients.[^2]
@@ -128,12 +113,14 @@ MG is uncommon: a 2021 meta-analysis estimated a worldwide **prevalence of about
 - **CT/MRI chest mandatory** to exclude thymoma; screen for associated autoimmune disease (thyroid, RA, SLE) and for **NMOSD/CIDP** associations.[^2]
 
 ### Treatment — thymectomy now evidence-based (MGTX)
+
 <aside class="callout callout-tip">
 <p class="callout-title">Thymectomy proven by RCT (MGTX trial)</p>
 
 The international **MGTX trial** randomised patients aged **18–65** with **non-thymomatous, AChR-positive, generalized MG (MGFA class II–IV) of less than 5 years' duration** to **extended transsternal thymectomy plus prednisone** or prednisone alone. Over 3 years, thymectomy **improved clinical scores, lowered the prednisone dose, reduced the need for azathioprine and reduced hospitalisations for exacerbations**; benefit persisted in the 5-year extension. Ocular, MuSK-positive and seronegative MG were not studied, and **thymectomy is not recommended for MuSK-positive MG**. **Thymoma always requires surgical removal** regardless.[^6] [^5] [^2]
 
 </aside>
+
 
 - **Pyridostigmine** — onset within about 15–30 min, effect lasting about 3–4 h; dose titrated to response (see above).[^2]
 - **Immunotherapy by time-frame:** **rapid** (crisis/pre-op) — **IVIg or plasma exchange**; **intermediate (weeks to months)** — **glucocorticoids, ciclosporin/tacrolimus**; **long-term** — **azathioprine, mycophenolate, methotrexate** (slow onset); **rituximab** (especially MuSK-MG).[^2] [^5]
@@ -142,7 +129,7 @@ The international **MGTX trial** randomised patients aged **18–65** with **non
 <aside class="callout callout-info">
 <p class="callout-title">Targeted biological therapies for generalized MG (status at December 2026)</p>
 
-These are add-on treatments for generalized MG, mainly for **refractory or poorly controlled antibody-positive disease**:[^14] [^5]
+These are add-on treatments for generalized MG, mainly for **refractory or poorly controlled antibody-positive disease**:[^12] [^5]
 - **Complement C5 inhibitors** (AChR-positive gMG): **eculizumab** (IV; FDA 2017), **ravulizumab** (IV; FDA 2022), **zilucoplan** (daily subcutaneous peptide; FDA 2023), **gefurulimab** (weekly subcutaneous; FDA November 2026) and **cemdisiran** (an siRNA that reduces C5 production, subcutaneous every 3 months; FDA November 2026). Complement inhibition raises the risk of **meningococcal infection** — vaccinate before starting and follow local prophylaxis guidance.
 - **FcRn blockers** (lower circulating IgG, including the pathogenic antibodies): **efgartigimod** (FDA December 2021 for AChR-positive gMG; extended in May 2026 to adults with gMG regardless of antibody status), **rozanolixizumab** (FDA 27 June 2023, AChR- or MuSK-positive), **nipocalimab** (FDA April 2025, AChR- or MuSK-positive, age 12 and over).
 - **B-cell depletion:** **inebilizumab** (anti-CD19; FDA December 2025 for AChR- or MuSK-positive gMG); **rituximab** (anti-CD20) is used off-label, especially in MuSK-MG.
@@ -150,9 +137,10 @@ These are add-on treatments for generalized MG, mainly for **refractory or poorl
 
 </aside>
 
+
 ### Lambert-Eaton myasthenic syndrome (LEMS) — Harrison's detail
-- **Anti-P/Q-type voltage-gated calcium channel antibodies in ~85%** impair presynaptic ACh release.[^2] [^11]
-- **Older adults, especially smokers: often paraneoplastic (small-cell lung cancer)** — the tumour expresses calcium channels that drive the autoimmune response; younger patients (often women): usually non-paraneoplastic.[^2] [^11]
+- **Anti-P/Q-type voltage-gated calcium channel antibodies in ~85%** impair presynaptic ACh release.[^2] [^13]
+- **Older adults, especially smokers: often paraneoplastic (small-cell lung cancer)** — the tumour expresses calcium channels that drive the autoimmune response; younger patients (often women): usually non-paraneoplastic.[^2] [^13]
 - Electrophysiology: low baseline CMAP, **decrement at 2–3 Hz but a marked INCREMENT (classically > 100%) at 20–50 Hz or after brief exercise** (post-tetanic potentiation). Depressed reflexes + autonomic features (dry mouth) distinguish it from MG.[^2]
 - **Treatment: 3,4-diaminopyridine (amifampridine)** (blocks K⁺ channels → prolongs depolarization → ↑ACh release) ± pyridostigmine; plus immunotherapy and treatment of any cancer.[^2]
 
@@ -176,7 +164,8 @@ MG can be thought of as a **fluctuating, fatigable weakness of the ocular, facia
 | **III** | Moderate non-ocular weakness (IIIa / IIIb) |
 | **IV** | Severe non-ocular weakness (IVa / IVb; a feeding tube without intubation = IVb) |
 | **V** | **Intubation, with or without mechanical ventilation, except when used during routine post-operative management** |
-[^3] [^15] (The older **Osserman** classification remains in use but has been superseded by this Myasthenia Gravis Foundation of America task-force scheme.)
+
+[^3] [^14] (The older **Osserman** classification remains in use but has been superseded by this Myasthenia Gravis Foundation of America task-force scheme.)
 
 <aside class="callout callout-tip">
 <p class="callout-title">MuSK-antibody myasthenia is a distinct phenotype</p>
@@ -185,20 +174,22 @@ A proportion of AChR-negative generalized MG is due to **IgG4 antibodies against
 
 </aside>
 
+
 ### Thymic pathology & diagnostic tests (Adams)
 - **Lymphofollicular thymic hyperplasia is common (especially in early-onset AChR-positive MG); thymoma in about 10–15%** (older patients) — thymoma may be missed on plain films and needs **contrast CT (or MRI) of the chest**.[^3] MG has **no CNS lesion**; the ultrastructural lesion is at the **motor end-plate** (fewer and simplified post-synaptic folds, widened synaptic cleft) with **normal pre-synaptic ACh vesicles and quantal content**.[^3]
 - **AChR antibodies: 80–90% of generalized MG, about half to 60% of ocular MG**; titres stay raised even in clinical remission and do not track severity closely between patients.[^3]
-- The **ice-pack test** (ice over a ptotic lid for about 2 minutes) reduced ptosis in **8 of 10** patients with MG and in none of the controls in Sethi's original study.[^3] [^16] Anticholinesterase testing carries a **small risk of bradyarrhythmia and cardiac arrest** — only with monitoring and atropine available.[^3]
+- The **ice-pack test** (ice over a ptotic lid for about 2 minutes) reduced ptosis in **8 of 10** patients with MG and in none of the controls in Sethi's original study.[^3] [^15] Anticholinesterase testing carries a **small risk of bradyarrhythmia and cardiac arrest** — only with monitoring and atropine available.[^3]
 
 ### Prognosis & myasthenic crisis (Adams)
-**Mortality from MG has fallen dramatically with modern intensive care and immunotherapy; myasthenic crisis now carries a mortality of about 4–5% in modern series.** The **most severe weakness and the highest mortality occur in the first 1–2 years** of the disease, after which many patients improve.[^3] [^17] [^18] Purely ocular MG often generalizes, usually within the first 2 years; the longer it stays purely ocular, the lower the risk.[^3]
+**Mortality from MG has fallen dramatically with modern intensive care and immunotherapy; myasthenic crisis now carries a mortality of about 4–5% in modern series.** The **most severe weakness and the highest mortality occur in the first 1–2 years** of the disease, after which many patients improve.[^3] [^16] [^17] Purely ocular MG often generalizes, usually within the first 2 years; the longer it stays purely ocular, the lower the risk.[^3]
 
 <aside class="callout callout-danger">
 <p class="callout-title">Myasthenic crisis — withdraw anticholinesterases at intubation</p>
 
-Crisis (rapid deterioration to respiratory failure) is precipitated most often by **infection**, and also by aspiration, surgery, drugs that impair neuromuscular transmission, or steroid initiation; in the Columbia series the **median interval from symptom onset to first crisis was 8 months**. Monitor **vital capacity and negative inspiratory force** rather than oxygen saturation alone. Manage by **timely intubation + mechanical ventilation**, and **withhold anticholinesterase drugs while intubated** (they increase secretions). **Plasma exchange (typically 5 exchanges) or IVIg (2 g/kg total, divided over 2–5 days)** are both effective; plasma exchange may act faster. Start or optimise long-term immunotherapy; high-dose steroids can cause transient worsening. In the Columbia series (**73 crises in 53 patients**), **50% were extubated by 13 days and 75% by 31 days**; 3 crises were fatal (4%), and 4 further patients died after extubation, all from medical comorbidity.[^3] [^18] [^5]
+Crisis (rapid deterioration to respiratory failure) is precipitated most often by **infection**, and also by aspiration, surgery, drugs that impair neuromuscular transmission, or steroid initiation; in the Columbia series the **median interval from symptom onset to first crisis was 8 months**. Monitor **vital capacity and negative inspiratory force** rather than oxygen saturation alone. Manage by **timely intubation + mechanical ventilation**, and **withhold anticholinesterase drugs while intubated** (they increase secretions). **Plasma exchange (typically 5 exchanges) or IVIg (2 g/kg total, divided over 2–5 days)** are both effective; plasma exchange may act faster. Start or optimise long-term immunotherapy; high-dose steroids can cause transient worsening. In the Columbia series (**73 crises in 53 patients**), **50% were extubated by 13 days and 75% by 31 days**; 3 crises were fatal (4%), and 4 further patients died after extubation, all from medical comorbidity.[^3] [^17] [^5]
 
 </aside>
+
 
 <aside class="callout callout-warning">
 <p class="callout-title">Cholinergic crisis is over-diagnosed</p>
@@ -206,6 +197,7 @@ Crisis (rapid deterioration to respiratory failure) is precipitated most often b
 A cholinergic crisis (anticholinesterase over-dosage) gives rising weakness **plus muscarinic excess — nausea, vomiting, sweating, salivation, bronchorrhoea, colic, diarrhoea, MIOSIS, bradycardia** (small pupils are a clue; give IV atropine 0.6 mg for symptomatic bradycardia). Adams notes that true cholinergic crisis is rare in practice — infection or progression of MG is a far commoner cause of deterioration.[^3]
 
 </aside>
+
 
 ### Treatment (Adams) & MG vs LEMS
 
@@ -218,44 +210,115 @@ A cholinergic crisis (anticholinesterase over-dosage) gives rising weakness **pl
 | Anticholinesterase response | Good (poor in MuSK) | **Modest** |
 | Autonomic features | Absent | **Dry mouth, constipation, erectile dysfunction** |
 | Sex / association | F>M when young; thymoma in 10–15% | **About half have small-cell lung cancer** (SCLC-LEMS mainly older male smokers; non-tumour LEMS often younger women) |
-[^3] [^11]
 
-- **Pyridostigmine** is the preferred anticholinesterase (see dosing above); **neostigmine** is shorter-acting and used mainly when oral intake is not possible (parenteral) or as an alternative.[^3] [^19]
+[^3] [^13]
+
+- **Pyridostigmine** is the preferred anticholinesterase (see dosing above); **neostigmine** is shorter-acting and used mainly when oral intake is not possible (parenteral) or as an alternative.[^3] [^18]
 - **Prednisolone/prednisone** is the most consistently effective long-term agent; to avoid early worsening, it is usually **started at a low dose and increased gradually** (or started in hospital if disease is severe), then tapered once remission is achieved; azathioprine (about 2–3 mg/kg/day) is a slow-onset steroid-sparing adjunct.[^3] [^5]
-- **Thymectomy:** an elective procedure, done when the patient is stable (not during deterioration); the randomised **MGTX trial (Wolfe et al.)** established its benefit in AChR-positive generalized MG (see above); **thymoma always requires removal** (with radiotherapy for residual/invasive tumour).[^3] [^20]
+- **Thymectomy:** an elective procedure, done when the patient is stable (not during deterioration); the randomised **MGTX trial (Wolfe et al.)** established its benefit in AChR-positive generalized MG (see above); **thymoma always requires removal** (with radiotherapy for residual/invasive tumour).[^3] [^19]
 - **LEMS pathophysiology:** anti-VGCC IgG cross-links and reduces functioning presynaptic channels; the **post-synaptic membrane area is actually increased** (opposite of MG); neuromuscular blocking drugs (both depolarising and non-depolarising) are hazardous, as in MG.[^3]
 
-#flashcards/neurology
-What proportion of myasthenia gravis patients have a thymoma, and how does the sex ratio vary with age of onset?::Thymoma in about 10–15% (mainly older patients); early-onset MG is predominantly female and late-onset MG more often male.[^3]
 
-On repetitive nerve stimulation, how does the electrophysiology of LEMS differ from myasthenia gravis?::Myasthenia gravis shows a decremental response at slow rates; LEMS has a low baseline CMAP that increments markedly (classically > 100%) with high-frequency stimulation or after brief maximal contraction, reflecting pre-synaptic P/Q-type calcium-channel antibodies.[^3] [^2]
 
-What is the total IVIg dose used for myasthenic crisis?::2 g/kg in total, divided over 2–5 days (plasma exchange, typically 5 exchanges, is the alternative).[^5]
 
-What defines MGFA class V?::Intubation, with or without mechanical ventilation, except during routine post-operative management (a feeding tube without intubation is class IVb).[^21]
 
-Which patients benefit from thymectomy according to the MGTX trial and the 2020 consensus guidance?::Non-thymomatous, AChR-positive generalized MG, ideally early in the disease in patients aged about 18–50 (MGTX enrolled 18–65); not recommended in MuSK-positive MG; any thymoma must be removed.[^20] [^5]
 
-Name the two classes of targeted biologic that act on complement and on IgG recycling in generalized MG.::Complement C5 inhibitors (eculizumab, ravulizumab, zilucoplan, gefurulimab, cemdisiran) and FcRn blockers (efgartigimod, rozanolixizumab, nipocalimab).[^22]
+
+
+
+
+
+
+
+
+
+
+Name the two classes of targeted biologic that act on complement and on IgG recycling in generalized MG.::Complement C5 inhibitors (eculizumab, ravulizumab, zilucoplan, gefurulimab, cemdisiran) and FcRn blockers (efgartigimod, rozanolixizumab, nipocalimab).[^20]
+
+## Test yourself
+
+<details class="callout callout-question"><summary>What was the edrophonium (Tensilon) test, and why is it rarely used now?</summary>
+
+IV **edrophonium chloride** 2 mg, then 8 mg if tolerated, looking for a brief, objective improvement (e.g. in ptosis). It has largely been abandoned because of false positives and the risk of bradycardia/asystole, and because antibody testing and neurophysiology are more reliable; it was discontinued for this use in the US in 2018.[^1] [^2]
+
+</details>
+
+
+<details class="callout callout-question"><summary>How do the electrophysiology and tendon reflexes differ between myasthenia gravis and LEMS?</summary>
+
+MG: decremental response on slow repetitive stimulation; reflexes usually preserved. LEMS: low baseline CMAP with marked increment after brief exercise or high-frequency (20–50 Hz) stimulation; reduced or absent reflexes that can return after sustained contraction.[^1]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What antibody is found in about 85% of generalized myasthenia gravis (and in only about half of purely ocular disease)?</summary>
+
+Anti-acetylcholine receptor (AChR) antibody.[^1] [^2]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What is the first-line symptomatic drug for myasthenia gravis and how is it dosed?</summary>
+
+Pyridostigmine, started low (e.g. 30–60 mg) and titrated, every 3–6 hours while awake; most need about 180 mg/day, and doses above about 360–450 mg/day rarely help.[^1] [^21]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Which antibody and which tumour characterize Lambert-Eaton myasthenic syndrome?</summary>
+
+Antibodies to presynaptic P/Q-type voltage-gated calcium channels; about half have small-cell lung carcinoma.[^1] [^13]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Which antibiotic classes should be avoided or used with great caution in myasthenia gravis?</summary>
+
+Aminoglycosides, fluoroquinolones (e.g. ciprofloxacin) and macrolides — they impair neuromuscular transmission.[^1] [^5]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What proportion of myasthenia gravis patients have a thymoma, and how does the sex ratio vary with age of onset?</summary>
+
+Thymoma in about 10–15% (mainly older patients); early-onset MG is predominantly female and late-onset MG more often male.[^3]
+
+</details>
+
+
+<details class="callout callout-question"><summary>On repetitive nerve stimulation, how does the electrophysiology of LEMS differ from myasthenia gravis?</summary>
+
+Myasthenia gravis shows a decremental response at slow rates; LEMS has a low baseline CMAP that increments markedly (classically > 100%) with high-frequency stimulation or after brief maximal contraction, reflecting pre-synaptic P/Q-type calcium-channel antibodies.[^3] [^2]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What is the total IVIg dose used for myasthenic crisis?</summary>
+
+2 g/kg in total, divided over 2–5 days (plasma exchange, typically 5 exchanges, is the alternative).[^5]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What defines MGFA class V?</summary>
+
+Intubation, with or without mechanical ventilation, except during routine post-operative management (a feeding tube without intubation is class IVb).[^22]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Which patients benefit from thymectomy according to the MGTX trial and the 2020 consensus guidance?</summary>
+
+Non-thymomatous, AChR-positive generalized MG, ideally early in the disease in patients aged about 18–50 (MGTX enrolled 18–65); not recommended in MuSK-positive MG; any thymoma must be removed.[^19] [^5]
+
+</details>
+
 
 ## See also
 - **Differential:**
-  - Muscle Disease and Myopathy — fixed myopathic weakness, not fatigable NMJ weakness.
-  - Tetanus and Botulism — botulism blocks presynaptic ACh release, mimicking MG.
   - [Brain-stem Syndromes and Cranial Nerve Disorders](/notes/brain-stem-syndromes-and-cranial-nerve-disorders/) — central cause of ptosis/diplopia/bulbar palsy.
-  - Neuro-ophthalmology and Eye Movement Disorders — MG can mimic a central eye-movement disorder.
-- **Complications & sequelae:**
-  - Raised Intracranial Pressure and Coma — respiratory failure and ventilation in myasthenic crisis.
-- **Causes & risk factors:**
-  - Brain Tumors — thymoma association screened for in every patient.
-  - Paraneoplastic Syndromes (Oncology) — LEMS as a paraneoplastic small-cell-lung-cancer marker.
-- **Investigations:**
-  - Thyrotoxicosis and Graves' Disease (Endocrinology) — associated autoimmune thyroid disease screened for.
-- **Underlying anatomy / physiology / pathology:**
-  - Autonomic Nervous System Disorders — autonomic (dry mouth) features distinguish LEMS.
 - **Related & same-system:**
   - [Peripheral Neuropathy](/notes/peripheral-neuropathy/) — sibling neuromuscular disorder localizing distal to the cord.
-
 ## Sources
 - Davidson's Principles and Practice of Medicine. 21st ed. Edinburgh: Elsevier; 2010. Ch. 26 — Neurological disease.
 - Harrison's Principles of Internal Medicine. 20th ed. McGraw-Hill; 2018. Ch. 440 — Myasthenia Gravis and Other Diseases of the Neuromuscular Junction.
@@ -277,16 +340,16 @@ Name the two classes of targeted biologic that act on complement and on IgG recy
 [^7]: NHS Scotland Right Decisions: pyridostigmine for myasthenia gravis
 [^8]: NHS Specialist Pharmacy Service: switching between pyridostigmine and neostigmine
 [^9]: Titulaer MJ et al. Lancet Neurol 2011;10:1098-107
-[^10]: NHS Scotland Right Decisions
-[^11]: Titulaer MJ et al. Lancet Neurol 2011
-[^12]: Salari N et al. J Transl Med 2021;19:516
-[^13]: Carr AS et al. BMC Neurol 2010;10:46
-[^14]: FDA approval announcements; manufacturers' prescribing information
-[^15]: Jaretzki A et al. Neurology 2000;55:16-23
-[^16]: Sethi KD et al. Neurology 1987;37:1383-5
-[^17]: Grob D et al. Muscle Nerve 2008;37:141-9
-[^18]: Thomas CE et al. Neurology 1997;48:1253-60
-[^19]: NHS Specialist Pharmacy Service
-[^20]: Wolfe GI et al. N Engl J Med 2016
-[^21]: Jaretzki A et al. Neurology 2000
-[^22]: FDA approval announcements, 2017–2026
+[^10]: Salari N et al. J Transl Med 2021;19:516
+[^11]: Carr AS et al. BMC Neurol 2010;10:46
+[^12]: FDA approval announcements; manufacturers' prescribing information
+[^13]: Titulaer MJ et al. Lancet Neurol 2011
+[^14]: Jaretzki A et al. Neurology 2000;55:16-23
+[^15]: Sethi KD et al. Neurology 1987;37:1383-5
+[^16]: Grob D et al. Muscle Nerve 2008;37:141-9
+[^17]: Thomas CE et al. Neurology 1997;48:1253-60
+[^18]: NHS Specialist Pharmacy Service
+[^19]: Wolfe GI et al. N Engl J Med 2016
+[^20]: FDA approval announcements, 2017–2026
+[^21]: NHS Scotland Right Decisions
+[^22]: Jaretzki A et al. Neurology 2000

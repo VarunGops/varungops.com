@@ -3,6 +3,7 @@ title: Dementia
 specialty: Neurology
 summary: "A clinical overview of dementia: causes, assessment and investigation, and the main subtypes (Alzheimer's disease, Lewy body, frontotemporal and vascular dementia, and Wernicke–Korsakoff syndrome), checked against current NICE, WHO and consensus criteria."
 checked: 2026-12
+aliases: ["Dementia", "Alzheimer's disease", "Lewy body dementia", "Fronto-temporal dementia", "Pick's disease", "Wernicke-Korsakoff disease", "Korsakoff's syndrome", "Vascular dementia"]
 sources:
   - "Davidson's Principles and Practice of Medicine, 21e"
   - "Harrison's Principles of Internal Medicine, 20e"
@@ -38,6 +39,7 @@ Dementias are often divided into 'cortical' and 'subcortical' types depending on
 
 </aside>
 
+
 Distinguishing features: **Creutzfeldt–Jakob disease** is relatively rapidly progressive (months), with myoclonus and characteristic EEG; **fronto-temporal dementia** presents with focal (temporal/frontal) dysfunction often affecting language early; **Lewy body dementia** may present with visual hallucinations.[^1]
 
 ## Clinical Features
@@ -63,12 +65,14 @@ Directed at removing correctable causes and providing support. **Anticholinester
 
 </aside>
 
+
 <aside class="callout callout-tip">
 <p class="callout-title">Treat depression / pseudo-dementia</p>
 
 Depression can mimic dementia ('pseudo-dementia', with poor concentration and memory) and often improves with antidepressant treatment; depression is also common early in true dementia, and both are treatable.[^1]
 
 </aside>
+
 
 ---
 
@@ -94,6 +98,7 @@ Includes Pick's disease and the primary progressive aphasias. Patients present w
 ---
 
 ## Wernicke–Korsakoff disease
+
 <aside class="callout callout-danger">
 <p class="callout-title">Treat empirically — potentially reversible</p>
 
@@ -101,18 +106,21 @@ Because the condition can be reversed, **consider it in every confused or cognit
 
 </aside>
 
+
 - **Wernicke's encephalopathy:** acute confusional state + brain-stem abnormalities — **ataxia, nystagmus and extraocular muscle weakness (especially lateral rectus)**. Caused by **thiamin (vitamin B₁) deficiency**, often associated with alcoholism (also malnutrition, malabsorption, protracted vomiting e.g. hyperemesis gravidarum).[^1]
 - If inadequately treated → **Korsakoff's syndrome:** an **amnestic syndrome** with profound anterograde (and some retrograde) memory loss, relatively preserved immediate recall, and a tendency to **confabulate**.[^14]
 - Diagnosis is essentially clinical; laboratory confirmation (historically red cell transketolase, now blood thiamine levels) is often unavailable in time and must never delay treatment.[^1]
 - **Treatment (UK): intravenous Pabrinex (vitamins B and C, IV High Potency), 2 pairs (each pair = ampoule 1 + ampoule 2) three times daily**, usually for 3–5 days or longer while symptoms improve (the product licence allows 2–3 pairs every 8 hours), then **oral thiamine (e.g. 100 mg three times daily)**, plus treatment of the underlying cause; give thiamine before IV glucose.[^20]
 
 ## Clinical Pearls
+
 <aside class="callout callout-danger">
 <p class="callout-title">Neuroleptic sensitivity in Lewy body dementia</p>
 
 Patients with Lewy body dementia are exquisitely sensitive to neuroleptic and anti-parkinsonian medication — prescribe with great caution.[^1] Antipsychotics can worsen motor features and occasionally cause severe sensitivity reactions.[^21]
 
 </aside>
+
 
 <aside class="callout callout-tip">
 <p class="callout-title">Image to find the treatable cause</p>
@@ -121,34 +129,13 @@ Always image the brain to exclude treatable structural causes (hydrocephalus, tu
 
 </aside>
 
-## Test Yourself
-<details class="callout callout-question"><summary>What is the histological hallmark of Alzheimer&#x27;s disease, and which neurotransmitter system is principally impaired?</summary>
-
-Senile (neuritic) plaques with a β-amyloid core and neurofibrillary tangles of hyperphosphorylated tau; cholinergic transmission is principally impaired.[^14]
-
-</details>
-
-<details class="callout callout-question"><summary>How is Wernicke&#x27;s encephalopathy treated, and why treat on suspicion?</summary>
-
-Intravenous Pabrinex, 2 pairs three times daily (usually for 3–5 days), then oral thiamine (e.g. 100 mg three times daily), plus treatment of the underlying cause. It is potentially reversible and the classic triad is often incomplete, so treat any confused patient at risk if there is doubt.[^23]
-
-</details>
-
-#flashcards/neurology
-What are the two most common causes of dementia?::Alzheimer's disease and diffuse (small-vessel) vascular disease.[^1]
-
-What clinical triad characterizes Lewy body dementia?::Dementia + parkinsonian signs + visual hallucinations (with a fluctuating cognitive state and marked sensitivity to neuroleptics).[^24]
-
-Which protein forms the cytoplasmic inclusions in fronto-temporal dementia (Pick bodies)?::Pick bodies are tau (3-repeat) inclusions. But FTLD as a whole is split: about half of cases have TDP-43 (tau-negative) inclusions, slightly fewer have tau, and about 5% have FUS.[^17]
-
-What is the triad of Wernicke's encephalopathy?::Acute confusional state, ataxia, and eye signs (nystagmus and extraocular muscle weakness, especially lateral rectus) — due to thiamin deficiency; the full triad is often absent.[^1]
 
 ## Harrison's (20e) perspective
 
 ### Alzheimer's disease — amyloid & tau cascade (Ch. 423)
-Prevalence rises steeply with age (see Snapshot for current UK figures).[^25]
-- **Amyloid pathway:** Aβ (39–42 aa) is cleaved from amyloid precursor protein (**APP**) by **β- and γ-secretase**; excess **Aβ42** is the key initiator. Soluble **oligomers** may be the early toxic species → polymerise into **neuritic plaques**. **Tau** normally stabilizes microtubules; once **hyperphosphorylated** it redistributes from axon → cytoplasm forming **neurofibrillary tangles (paired helical filaments)**; tau may spread by a prion-like templating mechanism.[^26]
-- Earliest/most severe degeneration: **medial temporal lobe (entorhinal cortex, hippocampus) and nucleus basalis of Meynert** → cholinergic deficit (↓choline acetyltransferase); also noradrenergic (locus coeruleus) and serotonergic (dorsal raphe) loss.[^26]
+Prevalence rises steeply with age (see Snapshot for current UK figures).[^23]
+- **Amyloid pathway:** Aβ (39–42 aa) is cleaved from amyloid precursor protein (**APP**) by **β- and γ-secretase**; excess **Aβ42** is the key initiator. Soluble **oligomers** may be the early toxic species → polymerise into **neuritic plaques**. **Tau** normally stabilizes microtubules; once **hyperphosphorylated** it redistributes from axon → cytoplasm forming **neurofibrillary tangles (paired helical filaments)**; tau may spread by a prion-like templating mechanism.[^24]
+- Earliest/most severe degeneration: **medial temporal lobe (entorhinal cortex, hippocampus) and nucleus basalis of Meynert** → cholinergic deficit (↓choline acetyltransferase); also noradrenergic (locus coeruleus) and serotonergic (dorsal raphe) loss.[^24]
 
 ### AD genetics
 | Gene | Chromosome | Effect |
@@ -157,7 +144,8 @@ Prevalence rises steeply with age (see Snapshot for current UK figures).[^25]
 | **PSEN-1 (presenilin-1)** | 14 | **Commonest cause of early-onset autosomal-dominant AD**; carries the largest number of known pathogenic variants |
 | **PSEN-2** | 1 | Least common of the three; onset generally later and more variable |
 | **ApoE ε4** | 19 | **Major risk factor for sporadic/late-onset AD**; in white populations ~3× with one allele and ~15× with two (odds ratios); effect modified by age, sex and ancestry; neither necessary nor sufficient (ε2 is protective) |
-[^27] Other risk loci and variants include *CLU*, *PICALM*, *CR1* and *TREM2* (homozygous loss of function of TREM2 causes Nasu-Hakola disease).[^26]
+
+[^25] Other risk loci and variants include *CLU*, *PICALM*, *CR1* and *TREM2* (homozygous loss of function of TREM2 causes Nasu-Hakola disease).[^24]
 
 <aside class="callout callout-note">
 <p class="callout-title">ApoE risk magnitude — reconciling the textbooks</p>
@@ -166,41 +154,42 @@ Davidson's gives ε4 risk as 2–4× (heterozygote) / 6–8× (homozygote); Harr
 
 </aside>
 
+
 ### AD clinical course, MCI & biomarkers
-- Typical course: insidious **episodic-memory loss → language → visuospatial → executive dysfunction**; a minority present non-amnestically (logopenic aphasia, posterior cortical atrophy, corticobasal, or behavioral/frontal variant), more often in young-onset disease. Typical symptomatic duration **8–10 years** (range 1–25).[^26]
-- **Mild cognitive impairment (MCI)** = objective cognitive decline (typically memory) with preserved daily function. In people over 65 with MCI, about **15% develop dementia over 2 years**.[^28] Terminology: **"preclinical AD"** = biomarker-positive but asymptomatic; **"prodromal AD"** = the symptomatic MCI stage with positive AD biomarkers. The 2024 Alzheimer's Association criteria define AD biologically by core biomarkers (amyloid PET, CSF or accurate plasma biomarkers) and stage it separately by clinical severity.[^29]
-- **Biomarkers:** **amyloid PET** positivity; **CSF Aβ42 (or Aβ42/40) reduced, phospho-tau elevated**; FDG-PET shows **posterior temporoparietal hypometabolism**. MRI excludes other causes and shows posterior-predominant + hippocampal atrophy. Against autopsy, the clinical diagnosis of AD in specialist centres has a sensitivity of about 71–87% and a specificity of about 44–71%. Seizures (incl. nonconvulsive) can herald AD, esp. in younger patients.[^30]
-- Risk factors: age, family history, female sex (esp. ε4 carriers), head trauma, low education, **diabetes (type 2 diabetes carries a 50–100% higher risk)**, vascular disease/stroke (lowers threshold), hyperhomocysteinemia.[^31]
+- Typical course: insidious **episodic-memory loss → language → visuospatial → executive dysfunction**; a minority present non-amnestically (logopenic aphasia, posterior cortical atrophy, corticobasal, or behavioral/frontal variant), more often in young-onset disease. Typical symptomatic duration **8–10 years** (range 1–25).[^24]
+- **Mild cognitive impairment (MCI)** = objective cognitive decline (typically memory) with preserved daily function. In people over 65 with MCI, about **15% develop dementia over 2 years**.[^26] Terminology: **"preclinical AD"** = biomarker-positive but asymptomatic; **"prodromal AD"** = the symptomatic MCI stage with positive AD biomarkers. The 2024 Alzheimer's Association criteria define AD biologically by core biomarkers (amyloid PET, CSF or accurate plasma biomarkers) and stage it separately by clinical severity.[^27]
+- **Biomarkers:** **amyloid PET** positivity; **CSF Aβ42 (or Aβ42/40) reduced, phospho-tau elevated**; FDG-PET shows **posterior temporoparietal hypometabolism**. MRI excludes other causes and shows posterior-predominant + hippocampal atrophy. Against autopsy, the clinical diagnosis of AD in specialist centres has a sensitivity of about 71–87% and a specificity of about 44–71%. Seizures (incl. nonconvulsive) can herald AD, esp. in younger patients.[^28]
+- Risk factors: age, family history, female sex (esp. ε4 carriers), head trauma, low education, **diabetes (type 2 diabetes carries a 50–100% higher risk)**, vascular disease/stroke (lowers threshold), hyperhomocysteinemia.[^29]
 
 ### AD treatment
-- **Cholinesterase inhibitors:** donepezil (target 10 mg/d), rivastigmine (6 mg BID or 9.5-mg patch), galantamine (24 mg/d ER) — escalate over 4–6 weeks; SE: GI, vivid dreams, bradycardia, cramps. **Memantine** (NMDA antagonist, 10 mg BID or 20 mg once daily) for **moderate-severe** AD (not mild). The benefit is modest. Tacrine withdrawn (hepatotoxic).[^32]
-- **Neuropsychiatric:** SSRIs (e.g. escitalopram) for depression; **atypical antipsychotics** (risperidone, quetiapine, olanzapine) low-dose for agitation/psychosis carry an **FDA boxed warning (↑death)** in elderly dementia. In the UK, offer antipsychotics only when the person is at risk of harming themselves or others, or when agitation, hallucinations or delusions cause severe distress, and follow MHRA advice. **Avoid strong anticholinergics** (diphenhydramine, oxybutynin). Seizures → levetiracetam.[^33]
-- **Anti-amyloid monoclonal antibodies — updated since Harrison's 20e.** Earlier anti-amyloid approaches (vaccination, secretase inhibitors, early antibodies) failed in symptomatic AD, and the γ-secretase inhibitor semagacestat worsened decline.[^26] Since then, **lecanemab** (FDA traditional approval July 2023) and **donanemab** (FDA approval July 2024) have shown modest slowing of decline in early symptomatic AD (MCI or mild dementia) with confirmed amyloid pathology; both carry a risk of **amyloid-related imaging abnormalities (ARIA)**, highest in APOE ε4 homozygotes, and require MRI monitoring. The UK **MHRA licensed lecanemab (August 2024) and donanemab (October 2024) only for people with one or no copies of APOE ε4**. **NICE did not recommend either drug for NHS use** in its June 2025 final guidance; after successful appeals (2026) both appraisals were sent back for reconsideration, so check the current NICE position before advising patients.[^34]
+- **Cholinesterase inhibitors:** donepezil (target 10 mg/d), rivastigmine (6 mg BID or 9.5-mg patch), galantamine (24 mg/d ER) — escalate over 4–6 weeks; SE: GI, vivid dreams, bradycardia, cramps. **Memantine** (NMDA antagonist, 10 mg BID or 20 mg once daily) for **moderate-severe** AD (not mild). The benefit is modest. Tacrine withdrawn (hepatotoxic).[^30]
+- **Neuropsychiatric:** SSRIs (e.g. escitalopram) for depression; **atypical antipsychotics** (risperidone, quetiapine, olanzapine) low-dose for agitation/psychosis carry an **FDA boxed warning (↑death)** in elderly dementia. In the UK, offer antipsychotics only when the person is at risk of harming themselves or others, or when agitation, hallucinations or delusions cause severe distress, and follow MHRA advice. **Avoid strong anticholinergics** (diphenhydramine, oxybutynin). Seizures → levetiracetam.[^31]
+- **Anti-amyloid monoclonal antibodies — updated since Harrison's 20e.** Earlier anti-amyloid approaches (vaccination, secretase inhibitors, early antibodies) failed in symptomatic AD, and the γ-secretase inhibitor semagacestat worsened decline.[^24] Since then, **lecanemab** (FDA traditional approval July 2023) and **donanemab** (FDA approval July 2024) have shown modest slowing of decline in early symptomatic AD (MCI or mild dementia) with confirmed amyloid pathology; both carry a risk of **amyloid-related imaging abnormalities (ARIA)**, highest in APOE ε4 homozygotes, and require MRI monitoring. The UK **MHRA licensed lecanemab (August 2024) and donanemab (October 2024) only for people with one or no copies of APOE ε4**. **NICE did not recommend either drug for NHS use** in its June 2025 final guidance; after successful appeals (2026) both appraisals were sent back for reconsideration, so check the current NICE position before advising patients.[^32]
 
 ### Frontotemporal dementia (Ch. 424)
-Focal atrophy of **frontal/insular/temporal cortex**; cholinergic system relatively **spared** (so cholinesterase inhibitors don't help, and NICE advises against them). Genetics: **C9ORF72 hexanucleotide (GGGGCC) repeat expansion** = commonest genetic cause in both familial and apparently sporadic cases (bvFTD ± MND/ALS; TDP-43 inclusions); **MAPT** (tau splicing → tauopathy); **GRN/progranulin** (haploinsufficiency, ~50% reduction in progranulin; lysosomal dysfunction). MAPT/GRN can have parkinsonism; TARDBP/FUS cause familial ALS ± FTD.[^35]
+Focal atrophy of **frontal/insular/temporal cortex**; cholinergic system relatively **spared** (so cholinesterase inhibitors don't help, and NICE advises against them). Genetics: **C9ORF72 hexanucleotide (GGGGCC) repeat expansion** = commonest genetic cause in both familial and apparently sporadic cases (bvFTD ± MND/ALS; TDP-43 inclusions); **MAPT** (tau splicing → tauopathy); **GRN/progranulin** (haploinsufficiency, ~50% reduction in progranulin; lysosomal dysfunction). MAPT/GRN can have parkinsonism; TARDBP/FUS cause familial ALS ± FTD.[^33]
 
 ### Vascular dementia (VCI-VaD, Ch. 425)
-A spectrum of cognitive deficits caused by cerebrovascular disease — among the commonest dementias. White-matter disease and lacunar infarcts are very common in older brains, and a substantial proportion of stroke survivors develop post-stroke cognitive impairment or dementia. **Small-vessel disease** has the strongest association. **Binswanger's disease** = subcortical small-vessel disease with confluent white-matter injury + hypertension. Pure VaD *decreases* with age while **mixed (VaD+AD/Lewy) pathology increases**. Treatment = vascular risk-factor control (BP, smoking, diabetes, lipids); in the UK, AChE inhibitors or memantine are considered only if comorbid Alzheimer's disease, PDD or DLB is suspected.[^36]
+A spectrum of cognitive deficits caused by cerebrovascular disease — among the commonest dementias. White-matter disease and lacunar infarcts are very common in older brains, and a substantial proportion of stroke survivors develop post-stroke cognitive impairment or dementia. **Small-vessel disease** has the strongest association. **Binswanger's disease** = subcortical small-vessel disease with confluent white-matter injury + hypertension. Pure VaD *decreases* with age while **mixed (VaD+AD/Lewy) pathology increases**. Treatment = vascular risk-factor control (BP, smoking, diabetes, lipids); in the UK, AChE inhibitors or memantine are considered only if comorbid Alzheimer's disease, PDD or DLB is suspected.[^34]
 
 ### Dementia with Lewy bodies / Lewy body disease (Ch. 426)
-**α-synuclein** Lewy-body/neurite pathology may begin in the **enteric/autonomic NS or olfactory bulb** before ascending through brainstem → substantia nigra → limbic → neocortex (3 stages: brainstem-predominant → transitional limbic → diffuse neocortical).[^37]
-- **Core clinical features (2017 consensus):** **fluctuating cognition**, **recurrent visual hallucinations**, **REM sleep behavior disorder (RBD)**, and **parkinsonism**; **severe neuroleptic sensitivity** is a supportive feature, as are hyposmia, hypersomnia, autonomic features (constipation, orthostasis) and delusions/reduplication. Cognitively: **episodic memory relatively preserved** early but visuospatial/executive deficits worse than early AD.[^38]
-- **DLB vs PDD:** if dementia precedes or begins within a year of parkinsonism → **DLB**; if dementia develops in established PD → **Parkinson's disease dementia (PDD)** — points on one Lewy body spectrum (arbitrary "1-year rule").[^39]
-- **Diagnostic aids:** reduced **dopamine-transporter uptake on SPECT/PET** and abnormal **¹²³I-MIBG cardiac scintigraphy** (indicative biomarkers) help distinguish DLB from AD; NICE recommends DaT SPECT first, MIBG if it is unavailable. Distinguish from **MSA-P** (early disabling syncope, laryngeal stridor, anterocollis).[^40]
-- **Treatment:** **cholinesterase inhibitors** help (profound cholinergic deficit) and can reduce hallucinations. **Antipsychotics worsen parkinsonism even at low doses (use cautiously, ↑death risk)**; patients are also sensitive to dopaminergic drugs.[^41]
+**α-synuclein** Lewy-body/neurite pathology may begin in the **enteric/autonomic NS or olfactory bulb** before ascending through brainstem → substantia nigra → limbic → neocortex (3 stages: brainstem-predominant → transitional limbic → diffuse neocortical).[^35]
+- **Core clinical features (2017 consensus):** **fluctuating cognition**, **recurrent visual hallucinations**, **REM sleep behavior disorder (RBD)**, and **parkinsonism**; **severe neuroleptic sensitivity** is a supportive feature, as are hyposmia, hypersomnia, autonomic features (constipation, orthostasis) and delusions/reduplication. Cognitively: **episodic memory relatively preserved** early but visuospatial/executive deficits worse than early AD.[^36]
+- **DLB vs PDD:** if dementia precedes or begins within a year of parkinsonism → **DLB**; if dementia develops in established PD → **Parkinson's disease dementia (PDD)** — points on one Lewy body spectrum (arbitrary "1-year rule").[^37]
+- **Diagnostic aids:** reduced **dopamine-transporter uptake on SPECT/PET** and abnormal **¹²³I-MIBG cardiac scintigraphy** (indicative biomarkers) help distinguish DLB from AD; NICE recommends DaT SPECT first, MIBG if it is unavailable. Distinguish from **MSA-P** (early disabling syncope, laryngeal stridor, anterocollis).[^38]
+- **Treatment:** **cholinesterase inhibitors** help (profound cholinergic deficit) and can reduce hallucinations. **Antipsychotics worsen parkinsonism even at low doses (use cautiously, ↑death risk)**; patients are also sensitive to dopaminergic drugs.[^39]
 
 ### Other Harrison's dementia entities worth noting
-- **Normal-pressure hydrocephalus (NPH):** triad of **gait apraxia ("magnetic" gait) + dementia (executive) + urinary incontinence**; communicating hydrocephalus, patent aqueduct, high-normal LP pressure. In a 2024 meta-analysis about **74% of selected patients improved after shunting** (gait 72%, cognition and continence about 50–55%); subdural collections, infection and shunt failure are risks. Gait disturbance precedes memory loss (unlike AD).[^42]
-- **Chronic traumatic encephalopathy (CTE):** repeated head trauma (contact-sport athletes); tau-immunoreactive NFTs clustered in **depths of sulci + perivascular**, ± TDP-43; may co-occur with MND.[^26]
-- **Transient global amnesia (TGA):** sudden isolated anterograde amnesia, usually in people over 50, often after exertion/emotion; resolves within hours; recurrence occurs in a minority.[^26]
-- **Limbic encephalitis** (paraneoplastic, often small-cell lung Ca; or **anti-NMDA-receptor** in young women with ovarian teratoma — Ch. 90), neurosyphilis, HIV-associated dementia (now uncommon with effective antiretroviral therapy — about 2% in a large US cohort, although milder HIV-associated neurocognitive disorders remain common), B12 deficiency (subacute combined degeneration), and chronic metal poisoning are treatable/specific causes.[^43]
-- **Korsakoff's:** memory for new events impaired with preserved immediate memory; **dorsomedial thalamus** damage correlates with memory loss; mammillary-body atrophy on MRI; treat with high-dose parenteral thiamine as above, then oral.[^44]
+- **Normal-pressure hydrocephalus (NPH):** triad of **gait apraxia ("magnetic" gait) + dementia (executive) + urinary incontinence**; communicating hydrocephalus, patent aqueduct, high-normal LP pressure. In a 2024 meta-analysis about **74% of selected patients improved after shunting** (gait 72%, cognition and continence about 50–55%); subdural collections, infection and shunt failure are risks. Gait disturbance precedes memory loss (unlike AD).[^40]
+- **Chronic traumatic encephalopathy (CTE):** repeated head trauma (contact-sport athletes); tau-immunoreactive NFTs clustered in **depths of sulci + perivascular**, ± TDP-43; may co-occur with MND.[^24]
+- **Transient global amnesia (TGA):** sudden isolated anterograde amnesia, usually in people over 50, often after exertion/emotion; resolves within hours; recurrence occurs in a minority.[^24]
+- **Limbic encephalitis** (paraneoplastic, often small-cell lung Ca; or **anti-NMDA-receptor** in young women with ovarian teratoma — Ch. 90), neurosyphilis, HIV-associated dementia (now uncommon with effective antiretroviral therapy — about 2% in a large US cohort, although milder HIV-associated neurocognitive disorders remain common), B12 deficiency (subacute combined degeneration), and chronic metal poisoning are treatable/specific causes.[^41]
+- **Korsakoff's:** memory for new events impaired with preserved immediate memory; **dorsomedial thalamus** damage correlates with memory loss; mammillary-body atrophy on MRI; treat with high-dose parenteral thiamine as above, then oral.[^42]
 
 ## Adams & Victor's perspective
 
 ### Alzheimer disease — the five restricted presenting syndromes (Ch. 38)
-The onset is usually so gradual that it cannot be dated, though it sometimes comes to light as unexpected confusion during a febrile illness, after surgery or a minor head injury, or after a new drug. The traditional teaching that remote memories survive while recent ones are lost (one of "Ribot's laws of memory") is only partly true: formal testing shows loss across all past decades.[^45] Adams & Victor stress that **one of five restricted deficits may open the disease** (each mild enough to qualify as MCI):[^45]
+The onset is usually so gradual that it cannot be dated, though it sometimes comes to light as unexpected confusion during a febrile illness, after surgery or a minor head injury, or after a new drug. The traditional teaching that remote memories survive while recent ones are lost (one of "Ribot's laws of memory") is only partly true: formal testing shows loss across all past decades.[^43] Adams & Victor stress that **one of five restricted deficits may open the disease** (each mild enough to qualify as MCI):[^43]
 1. **Amnesia** — disproportionate failure of **episodic (autobiographical) memory** with intact immediate memory (digit span); the most common and persistent.
 2. **Dysnomia** — losing proper names → common nouns; **category verbal-fluency testing** (e.g. naming animals in one minute) is a sensitive bedside test, on which patients produce markedly fewer items than healthy peers.
 3. **Visuospatial disorientation** — when pure, termed **posterior cortical atrophy** (prosopagnosia, losing one's way, inability to read a road map or set a table); may evolve into Balint or Gerstmann syndromes.
@@ -210,42 +199,48 @@ The onset is usually so gradual that it cannot be dated, though it sometimes com
 <aside class="callout callout-tip">
 <p class="callout-title">When a &quot;restricted&quot; deficit is NOT Alzheimer&#x27;s</p>
 
-If one of these isolated deficits persists **without** more typical features over a long period, suspect an alternative — **frontotemporal dementia, Binswanger disease, hydrocephalus, or embolic infarction** of the temporal/parietal lobe.[^45] Throughout AD, **corticospinal/corticosensory function, visual acuity, eye movements and fields remain intact** — hemiplegia, hemianopia or the like mean either the diagnosis is wrong or a stroke/tumor/subdural has supervened. Plantar responses **almost always remain flexor**, and seizures are uncommon until late in typical late-onset disease.[^45]
+If one of these isolated deficits persists **without** more typical features over a long period, suspect an alternative — **frontotemporal dementia, Binswanger disease, hydrocephalus, or embolic infarction** of the temporal/parietal lobe.[^43] Throughout AD, **corticospinal/corticosensory function, visual acuity, eye movements and fields remain intact** — hemiplegia, hemianopia or the like mean either the diagnosis is wrong or a stroke/tumor/subdural has supervened. Plantar responses **almost always remain flexor**, and seizures are uncommon until late in typical late-onset disease.[^43]
 
 </aside>
 
+
 ### AD diagnostic criteria, course & pathology (Ch. 38)
-The **NINCDS-ADRDA criteria** (McKhann 1984) required: (1) dementia established by clinical examination and documented with a cognitive scale (such as the MMSE), confirmed by neuropsychological tests; (2) age 40–90; (3) **deficits in ≥2 areas of cognition with progressive worsening of memory and other functions**; (4) **no disturbance of consciousness**; (5) absence of other systemic or brain disease that could explain the deficits. They were **revised and replaced by the NIA-AA criteria in 2011** (McKhann 2011), and in 2024 the Alzheimer's Association published biomarker-based criteria for research and clinical use. Against autopsy, the clinical diagnosis has a sensitivity of about 71–87% and a specificity of about 44–71%; the diagnosis remains largely clinical, with biomarkers supportive.[^46]
-- Symptomatic course usually **≥5 years**; in dominantly inherited forms, **CSF/imaging biomarkers may change 15 years or more before clinical onset** (Bateman).[^45]
-- **Pathology:** brain weight is reduced; the **earliest, most severe neuronal loss is in layer II of the entorhinal cortex**, then the hippocampus (CA1 and subiculum), with depletion of the **nucleus basalis of Meynert (cholinergic)** and locus ceruleus. The three distinctive microscopic changes are **(1) neurofibrillary tangles** (hyperphosphorylated **tau**, paired helical filaments); **(2) neuritic (amyloid) plaques** with **congophilic (amyloid) angiopathy** in vessel walls; and **(3) granulovacuolar degeneration**. Crucially, **it is the neurofibrillary tangles and neuronal loss — not the amyloid plaques — that correlate best with the severity of dementia (Arriagada).**[^45]
+The **NINCDS-ADRDA criteria** (McKhann 1984) required: (1) dementia established by clinical examination and documented with a cognitive scale (such as the MMSE), confirmed by neuropsychological tests; (2) age 40–90; (3) **deficits in ≥2 areas of cognition with progressive worsening of memory and other functions**; (4) **no disturbance of consciousness**; (5) absence of other systemic or brain disease that could explain the deficits. They were **revised and replaced by the NIA-AA criteria in 2011** (McKhann 2011), and in 2024 the Alzheimer's Association published biomarker-based criteria for research and clinical use. Against autopsy, the clinical diagnosis has a sensitivity of about 71–87% and a specificity of about 44–71%; the diagnosis remains largely clinical, with biomarkers supportive.[^44]
+- Symptomatic course usually **≥5 years**; in dominantly inherited forms, **CSF/imaging biomarkers may change 15 years or more before clinical onset** (Bateman).[^43]
+- **Pathology:** brain weight is reduced; the **earliest, most severe neuronal loss is in layer II of the entorhinal cortex**, then the hippocampus (CA1 and subiculum), with depletion of the **nucleus basalis of Meynert (cholinergic)** and locus ceruleus. The three distinctive microscopic changes are **(1) neurofibrillary tangles** (hyperphosphorylated **tau**, paired helical filaments); **(2) neuritic (amyloid) plaques** with **congophilic (amyloid) angiopathy** in vessel walls; and **(3) granulovacuolar degeneration**. Crucially, **it is the neurofibrillary tangles and neuronal loss — not the amyloid plaques — that correlate best with the severity of dementia (Arriagada).**[^43]
 
 ### Diffuse Lewy body disease (Ch. 38)
-Next to Alzheimer's, a **leading pathologic diagnosis** in demented patients; recognition increased once **ubiquitin and α-synuclein immunostaining** became available, because cortical Lewy bodies, unlike brainstem ones, **lack a distinct halo**. First described by Okazaki (1961). Clinically, about 5% of diagnosed dementia in UK secondary care is DLB, and pathological series give higher figures, so it is under-recognised in life.[^47] The typical triad: **parkinsonian features, dementia, and episodes of delirium (especially at night)**, with REM sleep behavior disorder.[^45]
+Next to Alzheimer's, a **leading pathologic diagnosis** in demented patients; recognition increased once **ubiquitin and α-synuclein immunostaining** became available, because cortical Lewy bodies, unlike brainstem ones, **lack a distinct halo**. First described by Okazaki (1961). Clinically, about 5% of diagnosed dementia in UK secondary care is DLB, and pathological series give higher figures, so it is under-recognised in life.[^45] The typical triad: **parkinsonian features, dementia, and episodes of delirium (especially at night)**, with REM sleep behavior disorder.[^43]
 
 ### Frontotemporal lobar degeneration & the primary progressive aphasias (Ch. 38)
-Language disorder is common in temporal-predominant atrophy. The three **primary progressive aphasia** variants (2011 consensus):[^48]
+Language disorder is common in temporal-predominant atrophy. The three **primary progressive aphasia** variants (2011 consensus):[^46]
 - **Non-fluent/agrammatic variant** (first described as slowly progressive aphasia by Mesulam, 1982): **agrammatism** in speech and/or **effortful, halting speech with apraxia of speech**; single-word comprehension and object knowledge are spared; may progress to mutism.
 - **Semantic variant (semantic dementia):** impaired confrontation naming and **single-word comprehension** with **fluent speech**; loss of the *meaning* of words and objects; severe prosopagnosia if atrophy is right-sided; **day-to-day memory relatively preserved**.
 - **Logopenic variant:** impaired **single-word retrieval** and **repetition of sentences and phrases**; word meaning and grammar are relatively preserved.
-Pathology differs by variant: the non-fluent variant is usually a tauopathy, the semantic variant usually FTLD-TDP, and the logopenic variant most often **Alzheimer's disease** — which is why NICE no longer groups logopenic aphasia with FTD.[^49]
+Pathology differs by variant: the non-fluent variant is usually a tauopathy, the semantic variant usually FTLD-TDP, and the logopenic variant most often **Alzheimer's disease** — which is why NICE no longer groups logopenic aphasia with FTD.[^47]
 
 <aside class="callout callout-tip">
 <p class="callout-title">Tangles, not plaques, track dementia severity</p>
 
-A high-yield Adams & Victor point: the **density of neurofibrillary tangles and the quantitative neuronal loss — not the amyloid-plaque burden — correlate best with the severity of dementia** in Alzheimer disease.[^45]
+A high-yield Adams & Victor point: the **density of neurofibrillary tangles and the quantitative neuronal loss — not the amyloid-plaque burden — correlate best with the severity of dementia** in Alzheimer disease.[^43]
 
 </aside>
 
-#flashcards/neurology
-Which bedside language test is a sensitive screen for Alzheimer disease?::**Category (semantic) verbal fluency** — e.g. naming as many animals as possible in one minute; patients with AD produce markedly fewer items than healthy peers.[^45]
 
-Which correlates best with dementia severity in Alzheimer disease — neurofibrillary tangles or amyloid plaques?::The **neurofibrillary tangles and quantitative neuronal loss** (not the amyloid plaques) correlate best with dementia severity (Arriagada).[^45]
 
-Where is the earliest, most severe neuronal loss in Alzheimer disease?::In **layer II of the entorhinal cortex**, followed by the hippocampus (CA1 and subiculum) and the cholinergic nucleus basalis of Meynert.[^45]
 
-How does semantic-variant PPA differ from non-fluent/agrammatic PPA?::**Semantic variant** has **fluent** speech but loss of word and object *meaning* (impaired naming and single-word comprehension); **non-fluent variant** has **agrammatism and/or effortful speech with apraxia of speech**, with single-word comprehension spared, progressing to mutism.[^50]
 
-What did the 1984 NINCDS-ADRDA criteria require for Alzheimer disease, and what replaced them?::Dementia documented clinically and with cognitive testing, age 40–90, **deficits in ≥2 cognitive areas with progressive worsening of memory and other functions**, no disturbance of consciousness, and no other explanatory disease. They were replaced by the **2011 NIA-AA criteria**, and the Alzheimer's Association published biomarker-based criteria in 2024.[^51]
+
+
+
+
+
+
+
+
+
+
+
 
 ## Updates
 - **2026-09-06** — Added the WHO second-edition dementia risk-reduction guidelines and the CRHCP cluster-randomized dementia-prevention result from ESC Congress 2026.
@@ -265,23 +260,88 @@ What did the 1984 NINCDS-ADRDA criteria require for Alzheimer disease, and what 
 - Beach TG et al. Accuracy of the clinical diagnosis of Alzheimer disease at NIA Alzheimer Disease Centers, 2005–2010. J Neuropathol Exp Neurol 2012;71:266–73.
 - FDA and MHRA approval announcements for lecanemab and donanemab; Alzheimer Europe report on NICE appeals (2026).
 
+## Test yourself
+
+<details class="callout callout-question"><summary>What is the histological hallmark of Alzheimer&#x27;s disease, and which neurotransmitter system is principally impaired?</summary>
+
+Senile (neuritic) plaques with a β-amyloid core and neurofibrillary tangles of hyperphosphorylated tau; cholinergic transmission is principally impaired.[^14]
+
+</details>
+
+
+<details class="callout callout-question"><summary>How is Wernicke&#x27;s encephalopathy treated, and why treat on suspicion?</summary>
+
+Intravenous Pabrinex, 2 pairs three times daily (usually for 3–5 days), then oral thiamine (e.g. 100 mg three times daily), plus treatment of the underlying cause. It is potentially reversible and the classic triad is often incomplete, so treat any confused patient at risk if there is doubt.[^48]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What are the two most common causes of dementia?</summary>
+
+Alzheimer's disease and diffuse (small-vessel) vascular disease.[^1]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What clinical triad characterizes Lewy body dementia?</summary>
+
+Dementia + parkinsonian signs + visual hallucinations (with a fluctuating cognitive state and marked sensitivity to neuroleptics).[^49]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Which protein forms the cytoplasmic inclusions in fronto-temporal dementia (Pick bodies)?</summary>
+
+Pick bodies are tau (3-repeat) inclusions. But FTLD as a whole is split: about half of cases have TDP-43 (tau-negative) inclusions, slightly fewer have tau, and about 5% have FUS.[^17]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What is the triad of Wernicke&#x27;s encephalopathy?</summary>
+
+Acute confusional state, ataxia, and eye signs (nystagmus and extraocular muscle weakness, especially lateral rectus) — due to thiamin deficiency; the full triad is often absent.[^1]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Which bedside language test is a sensitive screen for Alzheimer disease?</summary>
+
+**Category (semantic) verbal fluency** — e.g. naming as many animals as possible in one minute; patients with AD produce markedly fewer items than healthy peers.[^43]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Which correlates best with dementia severity in Alzheimer disease — neurofibrillary tangles or amyloid plaques?</summary>
+
+The **neurofibrillary tangles and quantitative neuronal loss** (not the amyloid plaques) correlate best with dementia severity (Arriagada).[^43]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Where is the earliest, most severe neuronal loss in Alzheimer disease?</summary>
+
+In **layer II of the entorhinal cortex**, followed by the hippocampus (CA1 and subiculum) and the cholinergic nucleus basalis of Meynert.[^43]
+
+</details>
+
+
+<details class="callout callout-question"><summary>How does semantic-variant PPA differ from non-fluent/agrammatic PPA?</summary>
+
+**Semantic variant** has **fluent** speech but loss of word and object *meaning* (impaired naming and single-word comprehension); **non-fluent variant** has **agrammatism and/or effortful speech with apraxia of speech**, with single-word comprehension spared, progressing to mutism.[^50]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What did the 1984 NINCDS-ADRDA criteria require for Alzheimer disease, and what replaced them?</summary>
+
+Dementia documented clinically and with cognitive testing, age 40–90, **deficits in ≥2 cognitive areas with progressive worsening of memory and other functions**, no disturbance of consciousness, and no other explanatory disease. They were replaced by the **2011 NIA-AA criteria**, and the Alzheimer's Association published biomarker-based criteria in 2024.[^51]
+
+</details>
+
+
 ## See also
-- **Differential:**
-  - Parkinson's Disease and Movement Disorders — DLB/PDD overlap; parkinsonism with dementia.
-  - Prion Diseases — rapidly progressive CJD with myoclonus and EEG changes.
-  - Hydrocephalus — normal-pressure hydrocephalus is a treatable cause.
-  - Wilson's Disease — young-onset dementia with movement disorder.
-- **Complications & sequelae:**
-  - Epilepsy and Seizures — seizures can herald Alzheimer's, especially in younger patients.
-- **Causes & risk factors:**
-  - Stroke and TIA — cerebrovascular disease underlies vascular dementia.
-  - Subdural Hematoma — chronic subdural is a treatable structural cause.
-  - Brain Tumors — secondary deposits / paraneoplastic limbic encephalitis.
-- **Underlying anatomy / physiology / pathology:**
-  - Autonomic Nervous System Disorders — Lewy body disease shares α-synuclein dysautonomia.
 - **Related & same-system:**
   - [Encephalitis](/notes/encephalitis/) — limbic/anti-NMDA encephalitis and post-encephalitic dementia.
-  - CNS Viral Infections — neurosyphilis (general paresis) and HIV dementia.
 
 [^1]: Davidson's 21e, Ch. 26
 [^2]: Alzheimer's Society UK prevalence estimates, https://www.alzheimers.org.uk/blog/how-many-people-have-dementia-uk
@@ -305,32 +365,32 @@ What did the 1984 NINCDS-ADRDA criteria require for Alzheimer disease, and what 
 [^20]: Pabrinex IV High Potency SmPC; NHS BNSSG protocol v5.2, https://remedy.bnssg.icb.nhs.uk/media/6606/wernickesencephalopathyandpabrinex-5_2.pdf; NHS Scotland CEM Pabrinex guide, https://www.cem.scot.nhs.uk/drugs/DrugsPabrinex.pdf
 [^21]: NICE NG97, rec 1.7.4
 [^22]: Davidson's 21e, Ch. 26; NICE NG97, rec 1.2.13
-[^23]: NHS BNSSG protocol v5.2; Davidson's 21e, Ch. 26
-[^24]: Davidson's 21e, Ch. 26; McKeith et al., Neurology 2017
-[^25]: Alzheimer's Society UK prevalence estimates
-[^26]: Harrison's 20e, Ch. 423
-[^27]: Harrison's 20e, Ch. 423; Farrer et al., JAMA 1997; review of autosomal dominant AD, https://pmc.ncbi.nlm.nih.gov/articles/PMC4857183
-[^28]: Petersen et al., AAN MCI guideline, Neurology 2018 (since retired by AAN), https://doi.org/10.1212/WNL.0000000000004826
-[^29]: Jack et al., Alzheimer's Dement 2024, https://doi.org/10.1002/alz.13859
-[^30]: Harrison's 20e, Ch. 423; Beach et al., J Neuropathol Exp Neurol 2012, https://doi.org/10.1097/NEN.0b013e31824b211b
-[^31]: Harrison's 20e, Ch. 423; WHO 2026 dementia risk-reduction guideline
-[^32]: Harrison's 20e, Ch. 423; NICE NG97, recs 1.5.2–1.5.4
-[^33]: Harrison's 20e, Ch. 423; NICE NG97, rec 1.7.3
-[^34]: FDA press release, https://www.fda.gov/news-events/press-announcements/fda-converts-novel-alzheimers-disease-treatment-traditional-approval; MHRA press releases, https://gov.uk/government/news/lecanemab-licensed-for-adult-patients-in-the-early-stages-of-alzheimers-disease and https://gov.uk/government/news/donanemab-licensed-for-early-stages-of-alzheimers-disease-in-adult-patients-who-have-one-or-no-copies-of-apolipoprotein-e4-gene; Alzheimer Europe, https://www.alzheimer-europe.org/news/nice-reconsider-lecanemab-and-donanemab-following-successful-appeals
-[^35]: Harrison's 20e, Ch. 424; NICE NG97, rec 1.5.15
-[^36]: Harrison's 20e, Ch. 425; NICE NG97, rec 1.5.14
-[^37]: Harrison's 20e, Ch. 426
-[^38]: Harrison's 20e, Ch. 426; McKeith et al., Neurology 2017, https://doi.org/10.1212/WNL.0000000000004058
-[^39]: Harrison's 20e, Ch. 426; McKeith et al., Neurology 2017
-[^40]: Harrison's 20e, Ch. 426; NICE NG97, recs 1.2.20–1.2.22
-[^41]: Harrison's 20e, Ch. 426; NICE NG97, recs 1.5.10, 1.7.4
-[^42]: Harrison's 20e, Ch. 423; Salih et al., eClinicalMedicine 2024, https://pmc.ncbi.nlm.nih.gov/articles/PMC11558045
-[^43]: Harrison's 20e, Ch. 423; Heaton et al., Neurology 2010, https://doi.org/10.1212/WNL.0b013e318200d727
-[^44]: Harrison's 20e, Ch. 423; NHS BNSSG protocol v5.2
-[^45]: Adams & Victor's Neurology 12e, Ch. 38
-[^46]: Adams & Victor's Neurology 12e, Ch. 38; Jack et al., Alzheimer's Dement 2024; Beach et al., 2012
-[^47]: Adams & Victor's Neurology 12e, Ch. 38; Kane et al., Alzheimer's Res Ther 2018, https://doaj.org/article/1a25d6ae02c7481ca1be6c6136d9bcd1
-[^48]: Gorno-Tempini et al., Neurology 2011, https://pubmed.ncbi.nlm.nih.gov/21325651/; Adams & Victor's Neurology 12e, Ch. 38
-[^49]: Gorno-Tempini et al., 2011; NICE NG97, rec 1.5.15
+[^23]: Alzheimer's Society UK prevalence estimates
+[^24]: Harrison's 20e, Ch. 423
+[^25]: Harrison's 20e, Ch. 423; Farrer et al., JAMA 1997; review of autosomal dominant AD, https://pmc.ncbi.nlm.nih.gov/articles/PMC4857183
+[^26]: Petersen et al., AAN MCI guideline, Neurology 2018 (since retired by AAN), https://doi.org/10.1212/WNL.0000000000004826
+[^27]: Jack et al., Alzheimer's Dement 2024, https://doi.org/10.1002/alz.13859
+[^28]: Harrison's 20e, Ch. 423; Beach et al., J Neuropathol Exp Neurol 2012, https://doi.org/10.1097/NEN.0b013e31824b211b
+[^29]: Harrison's 20e, Ch. 423; WHO 2026 dementia risk-reduction guideline
+[^30]: Harrison's 20e, Ch. 423; NICE NG97, recs 1.5.2–1.5.4
+[^31]: Harrison's 20e, Ch. 423; NICE NG97, rec 1.7.3
+[^32]: FDA press release, https://www.fda.gov/news-events/press-announcements/fda-converts-novel-alzheimers-disease-treatment-traditional-approval; MHRA press releases, https://gov.uk/government/news/lecanemab-licensed-for-adult-patients-in-the-early-stages-of-alzheimers-disease and https://gov.uk/government/news/donanemab-licensed-for-early-stages-of-alzheimers-disease-in-adult-patients-who-have-one-or-no-copies-of-apolipoprotein-e4-gene; Alzheimer Europe, https://www.alzheimer-europe.org/news/nice-reconsider-lecanemab-and-donanemab-following-successful-appeals
+[^33]: Harrison's 20e, Ch. 424; NICE NG97, rec 1.5.15
+[^34]: Harrison's 20e, Ch. 425; NICE NG97, rec 1.5.14
+[^35]: Harrison's 20e, Ch. 426
+[^36]: Harrison's 20e, Ch. 426; McKeith et al., Neurology 2017, https://doi.org/10.1212/WNL.0000000000004058
+[^37]: Harrison's 20e, Ch. 426; McKeith et al., Neurology 2017
+[^38]: Harrison's 20e, Ch. 426; NICE NG97, recs 1.2.20–1.2.22
+[^39]: Harrison's 20e, Ch. 426; NICE NG97, recs 1.5.10, 1.7.4
+[^40]: Harrison's 20e, Ch. 423; Salih et al., eClinicalMedicine 2024, https://pmc.ncbi.nlm.nih.gov/articles/PMC11558045
+[^41]: Harrison's 20e, Ch. 423; Heaton et al., Neurology 2010, https://doi.org/10.1212/WNL.0b013e318200d727
+[^42]: Harrison's 20e, Ch. 423; NHS BNSSG protocol v5.2
+[^43]: Adams & Victor's Neurology 12e, Ch. 38
+[^44]: Adams & Victor's Neurology 12e, Ch. 38; Jack et al., Alzheimer's Dement 2024; Beach et al., 2012
+[^45]: Adams & Victor's Neurology 12e, Ch. 38; Kane et al., Alzheimer's Res Ther 2018, https://doaj.org/article/1a25d6ae02c7481ca1be6c6136d9bcd1
+[^46]: Gorno-Tempini et al., Neurology 2011, https://pubmed.ncbi.nlm.nih.gov/21325651/; Adams & Victor's Neurology 12e, Ch. 38
+[^47]: Gorno-Tempini et al., 2011; NICE NG97, rec 1.5.15
+[^48]: NHS BNSSG protocol v5.2; Davidson's 21e, Ch. 26
+[^49]: Davidson's 21e, Ch. 26; McKeith et al., Neurology 2017
 [^50]: Gorno-Tempini et al., Neurology 2011
 [^51]: Adams & Victor's Neurology 12e, Ch. 38; Jack et al., 2024

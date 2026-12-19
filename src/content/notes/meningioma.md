@@ -3,6 +3,7 @@ title: Meningioma
 specialty: Neurosurgery
 summary: "The most common primary intracranial tumour: origin, epidemiology, the 2021 WHO grading criteria and molecular markers, typical locations and their syndromes, imaging, Simpson grading of resection, radiosurgery and radiotherapy, and recurrence."
 checked: 2026-12
+aliases: ["Meningiomas", "Meningothelial Tumour", "Atypical Meningioma", "Anaplastic Meningioma", "Malignant Meningioma", "Meningioma en plaque", "Parasagittal Meningioma", "Convexity Meningioma", "Sphenoid Wing Meningioma", "Olfactory Groove Meningioma", "Tuberculum Sellae Meningioma", "Foramen Magnum Meningioma", "Simpson Grade", "Meningothelial Tumor"]
 sources:
   - Greenberg MS. Handbook of Neurosurgery. Thieme.
   - "Textbook of Focused Neurosurgery, 1st ed. 2017"
@@ -23,6 +24,7 @@ draft: true
 The most common primary intracranial tumor: a **usually slow-growing, extra-axial, mostly benign** neoplasm arising from **arachnoid cap (meningothelial) cells**. This note covers origin, the **2021 WHO (CNS5) grading criteria (grades 1–3) and molecular markers**, the classic locations and the syndromes they produce, imaging (dural tail, hyperostosis, homogeneous enhancement), the **Simpson resection grading system**, the role of radiosurgery/radiotherapy and observation, and recurrence. For the broad classification of intracranial neoplasms see the sibling overview Intracranial Tumors: Classification and Approach and Brain Tumors; for spinal meningiomas see [Spinal Tumors](/notes/spinal-tumors/); for the imaging principles see Neuroimaging in Neurosurgery; operative principles are in Principles of Neurosurgical Operations.
 
 </aside>
+
 
 ## Snapshot
 - **Usually slow-growing, extra-axial and benign**, arising from **arachnoid cap cells (not the dura itself)**; commonest along the **convexity, parasagittal region/falx and sphenoid ridge**.[^1][^2]
@@ -46,6 +48,7 @@ Many meningiomas never cause symptoms. In a Japanese population survey, **38.9% 
 
 </aside>
 
+
 ## WHO grading (CNS5, 2021) and histological subtypes
 Grade is assigned on **mitotic activity, brain invasion, specific histological features and — since 2021 — molecular markers**, and the grade-2/grade-3 criteria **apply whatever the histological subtype**.[^10][^6] Grades are now written in Arabic numerals (CNS WHO grade 1, 2, 3).[^10]
 
@@ -66,6 +69,7 @@ Grade is assigned on **mitotic activity, brain invasion, specific histological f
 Most grade 1 skull-base and convexity tumors are driven by **NF2** loss or by non-NF2 mutations (e.g. **TRAF7, KLF4, AKT1, SMO**). Subtype-linked alterations: **SMARCE1** (clear cell), **BAP1** (rhabdoid and papillary), **KLF4/TRAF7** (secretory). **TERT promoter mutation and CDKN2A/B homozygous deletion define grade 3**; **loss of H3K27me3** suggests a worse prognosis; **DNA methylation profiling** adds prognostic subgrouping.[^10][^6]
 
 </aside>
+
 
 ### Proliferation index and brain invasion
 - **Ki-67/MIB-1** labelling correlates with recurrence risk but **is not a WHO grading criterion** because of inter-laboratory variability.[^5]
@@ -88,6 +92,7 @@ Distribution in a series of 225 surgically treated meningiomas (Mirimanoff 1985)
 | **Intraventricular** | — | Usually in the trigone of the lateral ventricle [^5] |
 
 ## Imaging
+
 <aside class="callout callout-info">
 <p class="callout-title">Key radiological signs</p>
 
@@ -98,6 +103,7 @@ Distribution in a series of 225 surgically treated meningiomas (Mirimanoff 1985)
 - **Somatostatin-receptor PET** (e.g. ⁶⁸Ga-DOTATATE) can help define tumor extent and distinguish residual meningioma from post-treatment change.[^6]
 
 </aside>
+
 
 - **Prostate cancer and other dural metastases can mimic meningioma** (prostate cancer frequently involves skull and dura and can produce hyperostosis).[^5] [^1]
 - Differential also includes **solitary fibrous tumor**, dural lymphoma, granulomatous disease (sarcoid, Rosai–Dorfman), and pleomorphic xanthoastrocytoma (superficial, may have a dural tail). **Multiple meningiomas should prompt consideration of NF2.**[^5]
@@ -116,6 +122,7 @@ Distribution in a series of 225 surgically treated meningiomas (Mirimanoff 1985)
 Where a tumor invades the **patent middle or posterior superior sagittal sinus**, sacrificing or reconstructing the sinus risks **venous infarction**; it is usually safer to **leave residual tumor and treat it with radiosurgery or radiotherapy if it grows**. The same applies to **medial sphenoid-wing and cavernous-sinus tumors** that encase the ICA/MCA or cranial nerves.[^5][^6]
 
 </aside>
+
 
 ### Simpson grading system (extent of removal)
 **Extent of resection is a major determinant of recurrence.**[^16][^5] [^1]
@@ -137,6 +144,7 @@ In a modern series of WHO grade 1 meningiomas, 5-year recurrence/progression-fre
 
 </aside>
 
+
 ### Radiosurgery / radiotherapy
 - **Radiosurgery (SRS)** is an established option for **small meningiomas (≤ about 3 cm)** — as primary treatment where surgery is risky (e.g. cavernous sinus, elderly patients) or for residual/recurrent tumor. ISRS reports **10-year local control of 71–100%** with typical single-fraction doses of **12–15 Gy**; **hypofractionated SRS (2–5 fractions)** is used for larger tumors or those near the optic apparatus.[^19][^6]
 - **Fractionated radiotherapy** is used for larger inoperable, residual or recurrent tumors. Classic evidence for its value after subtotal resection comes from a UCSF series: recurrence was **4% after total resection, 60% after subtotal resection without radiotherapy, and 32% after subtotal resection with radiotherapy**, with longer time to recurrence after irradiation (median 125 vs 66 months).[^20][^5] [^1]
@@ -149,54 +157,88 @@ In a modern series of WHO grade 1 meningiomas, 5-year recurrence/progression-fre
 - **Grade strongly predicts outcome:** in a cohort cited by EANO, 5-year overall survival was **75.9% for grade 2 and 55.4% for grade 3** meningioma; grade 2 tumors recur sooner than grade 1, though some grade 1 tumors also recur early.[^6]
 - **Higher-grade (atypical/anaplastic) meningiomas recur more often and earlier** than grade 1 tumors.[^5]
 
-## Flashcards
-#flashcards/neurosurgery
-What cell of origin gives rise to a meningioma?::**Arachnoid cap cells** (meningothelial cells) — not the dura itself.[^1] [^21]
-
-What defines a CNS WHO grade 2 (atypical) versus grade 3 (anaplastic) meningioma under the 2021 classification?::**Grade 2:** 4–19 mitoses/10 HPF (≥ 2.5/mm²), **or brain invasion**, or ≥ 3 of 5 histological features (hypercellularity, small cells, prominent nucleoli, sheeting, spontaneous necrosis); chordoid and clear-cell subtypes. **Grade 3:** ≥ 20 mitoses/10 HPF (≥ 12.5/mm²), frank anaplasia, **or TERT promoter mutation / CDKN2A/B homozygous deletion**.[^10][^6]
-
-State the **Simpson grades I–V** for meningioma removal.::I = complete removal with excision of the dural attachment and abnormal bone; II = complete removal with **coagulation** of the dural attachment; III = complete removal **without** resection/coagulation of the dural attachment; IV = **subtotal** removal; V = **decompression ± biopsy**.[^17]
-
-What determines meningioma recurrence?::**Extent of resection** (Simpson grade) and **WHO grade**. After total resection, recurrence-free rates were 93%/80%/68% at 5/10/15 years vs progression-free 63%/45%/9% after subtotal resection (Mirimanoff); modern series suggest Simpson I–III differ little for grade 1 tumors.[^14][^22]
-
-Which meningioma location classically causes **bitemporal field loss with primary optic atrophy (chiasmal syndrome)**?::**Tuberculum sellae** meningioma.[^5]
-
-What is the classic **angiographic** behavior of a meningioma?::"**Comes early, stays late**" — a prolonged homogeneous tumor blush appearing in the arterial phase and persisting into the venous phase, usually fed by **external carotid (meningeal)** branches (anterior-fossa tumors: ethmoidal branches of the ophthalmic artery).[^5] [^1]
-
-Name two classic CT features of meningioma.::**Hyperostosis** of the adjacent skull and a **broad-based, dural-attached, densely and homogeneously enhancing mass**, often hyperdense or calcified (psammomatous) on non-contrast CT.[^5] [^1]
-
 ## Sources
 - Greenberg MS. Handbook of Neurosurgery. Thieme. (§21.1 WHO classification of meningeal tumours; §21.2 meningiomas — epidemiology, location, pathology, imaging, treatment, Simpson grading, outcome.)
 - Textbook of Focused Neurosurgery, 1st ed. 2017. (Ch. 17 Primary Brain Tumors — Meningiomas.)
 - Louis DN et al. WHO CNS5 summary (2021); Goldbrunner R et al. EANO meningioma guideline (2021); Marchetti M et al. ISRS meningioma guideline (2020).
 - Simpson D 1957; Mirimanoff RO et al. 1985; Sughrue ME et al. 2010; Kuratsu J et al. 2000; Barbaro NM et al. 1987; Vernooij MW et al. 2007.
 
+## Test yourself
+
+<details class="callout callout-question"><summary>What cell of origin gives rise to a meningioma?</summary>
+
+**Arachnoid cap cells** (meningothelial cells) — not the dura itself.[^1] [^21]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What defines a CNS WHO grade 2 (atypical) versus grade 3 (anaplastic) meningioma under the 2021 classification?</summary>
+
+**Grade 2:** 4–19 mitoses/10 HPF (≥ 2.5/mm²), **or brain invasion**, or ≥ 3 of 5 histological features (hypercellularity, small cells, prominent nucleoli, sheeting, spontaneous necrosis); chordoid and clear-cell subtypes. **Grade 3:** ≥ 20 mitoses/10 HPF (≥ 12.5/mm²), frank anaplasia, **or TERT promoter mutation / CDKN2A/B homozygous deletion**.[^10][^6]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What determines meningioma recurrence?</summary>
+
+**Extent of resection** (Simpson grade) and **WHO grade**. After total resection, recurrence-free rates were 93%/80%/68% at 5/10/15 years vs progression-free 63%/45%/9% after subtotal resection (Mirimanoff); modern series suggest Simpson I–III differ little for grade 1 tumors.[^14][^22]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Which meningioma location classically causes bitemporal field loss with primary optic atrophy (chiasmal syndrome)?</summary>
+
+**Tuberculum sellae** meningioma.[^5]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What is the classic angiographic behavior of a meningioma?</summary>
+
+"**Comes early, stays late**" — a prolonged homogeneous tumor blush appearing in the arterial phase and persisting into the venous phase, usually fed by **external carotid (meningeal)** branches (anterior-fossa tumors: ethmoidal branches of the ophthalmic artery).[^5] [^1]
+
+</details>
+
+
+### Facts to remember
+
+State the **Simpson grades I–V** for meningioma removal.::I = complete removal with excision of the dural attachment and abnormal bone; II = complete removal with **coagulation** of the dural attachment; III = complete removal **without** resection/coagulation of the dural attachment; IV = **subtotal** removal; V = **decompression ± biopsy**.[^17]
+
+
+
+
+
+
+
+
+
+
+Name two classic CT features of meningioma.::**Hyperostosis** of the adjacent skull and a **broad-based, dural-attached, densely and homogeneously enhancing mass**, often hyperdense or calcified (psammomatous) on non-contrast CT.[^5] [^1]
+
 ## See also
-- **Differential:** [Pituitary Adenomas and Sellar Region Tumors](/notes/pituitary-adenomas-and-sellar-region-tumors/) — tuberculum-sellae meningioma vs pituitary macroadenoma; Gliomas — pleomorphic xanthoastrocytoma with a dural tail.
-- **Causes & risk factors:** Neurocutaneous Syndromes — NF2 and multiple meningiomas.
-- **Investigations:** Neuroimaging in Neurosurgery — dural tail, hyperostosis, angiographic blush.
-- **Management & procedures:** Principles of Neurosurgical Operations — Simpson-graded resection principles; [Radiation Neurosurgery: Radiotherapy and Stereotactic Radiosurgery](/notes/radiation-neurosurgery/) — SRS/XRT for residual or aggressive lesions.
-- **Related & same-system:** Intracranial Tumors: Classification and Approach — meningeal-tumor category in the WHO scheme; [Spinal Tumors](/notes/spinal-tumors/) — spinal (intradural-extramedullary) meningiomas; Vestibular Schwannoma and Cerebellopontine Angle Tumors — meningioma as a CPA-lesion differential; Neurosurgical Examination and Clinical Localization — lobar/skull-base syndromes produced; Brain Tumors — Neurology overview.
+- **Differential:** [Pituitary Adenomas and Sellar Region Tumors](/notes/pituitary-adenomas-and-sellar-region-tumors/) — tuberculum-sellae meningioma vs pituitary macroadenoma.
+- **Management & procedures:** [Radiation Neurosurgery: Radiotherapy and Stereotactic Radiosurgery](/notes/radiation-neurosurgery/) — SRS/XRT for residual or aggressive lesions.
+- **Related & same-system:** [Spinal Tumors](/notes/spinal-tumors/) — spinal (intradural-extramedullary) meningiomas.
 
 [^1]: Focused Neurosurgery, Ch. 17
-[^2]: Mirimanoff RO et al. J Neurosurg 1985;62:18–24. doi:10.3171/jns.1985.62.1.0018
-[^3]: Louis DN et al. The 2021 WHO Classification of Tumors of the CNS: a summary. Neuro Oncol 2021;23:1231–51. doi:10.1093/neuonc/noab106
-[^4]: Goldbrunner R et al. EANO guideline. Neuro Oncol 2021;23:1821–34. doi:10.1093/neuonc/noab150
+[^2]: Mirimanoff RO et al. J Neurosurg 1985;62:18–24. [doi:10.3171/jns.1985.62.1.0018](<https://doi.org/10.3171/jns.1985.62.1.0018>)
+[^3]: Louis DN et al. The 2021 WHO Classification of Tumors of the CNS: a summary. Neuro Oncol 2021;23:1231–51. [doi:10.1093/neuonc/noab106](<https://doi.org/10.1093/neuonc/noab106>)
+[^4]: Goldbrunner R et al. EANO guideline. Neuro Oncol 2021;23:1821–34. [doi:10.1093/neuonc/noab150](<https://doi.org/10.1093/neuonc/noab150>)
 [^5]: Greenberg Handbook of Neurosurgery, §21.2
 [^6]: Goldbrunner R et al. EANO 2021
-[^7]: Vernooij MW et al. N Engl J Med 2007;357:1821–8. doi:10.1056/NEJMoa070972
+[^7]: Vernooij MW et al. N Engl J Med 2007;357:1821–8. [doi:10.1056/NEJMoa070972](<https://doi.org/10.1056/NEJMoa070972>)
 [^8]: Paediatric meningiomas: multi-centre case series of 27 patients. PMC11607018
-[^9]: Kuratsu J et al. J Neurosurg 2000;92:766–70. doi:10.3171/jns.2000.92.5.0766
+[^9]: Kuratsu J et al. J Neurosurg 2000;92:766–70. [doi:10.3171/jns.2000.92.5.0766](<https://doi.org/10.3171/jns.2000.92.5.0766>)
 [^10]: Louis DN et al. 2021
 [^11]: Review of meningioma grading criteria, PMC10251969
 [^12]: PMC10251969
 [^13]: Mirimanoff RO et al. J Neurosurg 1985
 [^14]: Mirimanoff RO et al. 1985
 [^15]: Kuratsu J et al. 2000
-[^16]: Simpson D. J Neurol Neurosurg Psychiatry 1957;20:22–39. doi:10.1136/jnnp.20.1.22
+[^16]: Simpson D. J Neurol Neurosurg Psychiatry 1957;20:22–39. [doi:10.1136/jnnp.20.1.22](<https://doi.org/10.1136/jnnp.20.1.22>)
 [^17]: Simpson D 1957
-[^18]: Sughrue ME et al. J Neurosurg 2010;113:1029–35. doi:10.3171/2010.3.JNS091971
-[^19]: Marchetti M et al. ISRS guideline. Neurosurgery 2020;87:879–90. doi:10.1093/neuros/nyaa169
-[^20]: Barbaro NM et al. Neurosurgery 1987;20:525–8. doi:10.1227/00006123-198704000-00003
+[^18]: Sughrue ME et al. J Neurosurg 2010;113:1029–35. [doi:10.3171/2010.3.JNS091971](<https://doi.org/10.3171/2010.3.JNS091971>)
+[^19]: Marchetti M et al. ISRS guideline. Neurosurgery 2020;87:879–90. [doi:10.1093/neuros/nyaa169](<https://doi.org/10.1093/neuros/nyaa169>)
+[^20]: Barbaro NM et al. Neurosurgery 1987;20:525–8. [doi:10.1227/00006123-198704000-00003](<https://doi.org/10.1227/00006123-198704000-00003>)
 [^21]: Greenberg Handbook of Neurosurgery, §21.1
 [^22]: Sughrue ME et al. 2010

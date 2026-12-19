@@ -3,6 +3,7 @@ title: Functional Neurosurgery
 specialty: Neurosurgery
 summary: "An overview of functional neurosurgery: deep brain stimulation and lesioning for Parkinson's disease, dystonia and tremor, surgical options for trigeminal neuralgia and hemifacial spasm, and neurosurgical management of spasticity with intrathecal baclofen and selective dorsal rhizotomy."
 checked: 2026-12
+aliases: ["Functional Neurosurgery", "Deep Brain Stimulation", "DBS", "Pallidotomy", "Thalamotomy", "Subthalamotomy", "Microvascular Decompression", "Jannetta Procedure", "Percutaneous Trigeminal Rhizotomy", "Trigeminal Neuralgia Surgery", "Hemifacial Spasm Surgery", "Intrathecal Baclofen", "Selective Dorsal Rhizotomy", "Spasticity Surgery", "VIM Thalamus", "Movement Disorder Surgery"]
 sources:
   - "Greenberg, Handbook of Neurosurgery (Thieme)"
   - "Textbook of Focused Neurosurgery, 1st ed (2017)"
@@ -27,6 +28,7 @@ The **surgical modulation of disordered neural circuits** — deep brain stimula
 
 </aside>
 
+
 ## Snapshot
 **Deep brain stimulation (DBS)** has largely replaced radiofrequency lesioning for movement disorders: an electrode placed in a deep target (GPi, STN or VIM thalamus) delivers high-frequency stimulation from an implanted, externally programmable pulse generator, relieving motor signs **without permanently destroying tissue** — and it can be adjusted or switched off.[^1][^2] DBS is used for **movement disorders** (Parkinson's disease, dystonia, tremor) and **epilepsy**, and has been studied for **pain**, Tourette syndrome, OCD, depression and other indications with variable results.[^3] **In the USA, DBS is approved for essential tremor (VIM, 1997), Parkinson's disease (STN/GPi, 2002), dystonia (humanitarian device exemption, 2003), and as adjunctive therapy for refractory focal epilepsy (anterior nucleus of the thalamus, 2018).**[^4][^5] **MR-guided focused ultrasound** now offers an incisionless lesioning alternative (see below).
 
@@ -36,6 +38,7 @@ The **surgical modulation of disordered neural circuits** — deep brain stimula
 **Intracerebral hemorrhage** is the most serious surgical risk; it is uncommon but never zero, and fatal hemorrhages occurred in the landmark trials.[^2][^6] **Hardware-related complications** are the most frequent problems overall — in a systematic review of 96 studies: **infection 5.1%**, lead migration 1.6%, lead fracture/failure 1.5%, IPG malfunction 1.1%.[^7] Antiplatelet agents, anticoagulants and other drugs affecting hemostasis (Focused lists vitamin E and aspirin) are **stopped before surgery** in advance, according to local protocol, to reduce bleeding risk.[^2]
 
 </aside>
+
 
 ---
 
@@ -55,6 +58,7 @@ The **surgical modulation of disordered neural circuits** — deep brain stimula
 Although dopamine loss in PD is most marked in the **putamen**, surgery targets the **sensorimotor territories of the STN and GPi** (dorsolateral STN; posteroventral GPi), where the motor circuit is concentrated in a small volume.[^2]
 
 </aside>
+
 
 ### DBS indications by disorder (Focused Table 14.4)
 | Category | Disorders |
@@ -78,12 +82,14 @@ Although dopamine loss in PD is most marked in the **putamen**, surgery targets 
 ---
 
 ## Ablative (lesioning) procedures for movement disorders
+
 <aside class="callout callout-tip">
 <p class="callout-title">Ablation vs stimulation</p>
 
 Lesioning has largely given way to DBS because stimulation is adjustable and reversible: in the randomized thalamotomy-vs-DBS trial, tremor control was similar but **DBS had fewer adverse effects and better function**.[^24][^1] Classic lesions are made with **radiofrequency** (historically also cryoprobe) after physiological confirmation of the target (stimulation in the awake patient). **MR-guided focused ultrasound (MRgFUS)** makes a lesion without an incision, with the target refined by sub-lesional test sonications: it reduced hand tremor in a sham-controlled trial of unilateral thalamotomy for essential tremor (gait disturbance 36% and paresthesia/numbness 38% early, persisting at 12 months in 9% and 14%), and unilateral subthalamotomy improved asymmetric PD in another sham-controlled trial. In the USA it is approved for unilateral VIM thalamotomy (ET 2016; tremor-dominant PD 2018) and unilateral pallidotomy in PD (2021).[^25][^26][^27] **Stereotactic radiosurgery** can also create a lesion when an electrode is contraindicated, at the cost of being unable to confirm the target physiologically before the lesion forms.[^1]
 
 </aside>
+
 
 | Lesion (ablation) | Target | Effect / role |
 |---|---|---|
@@ -98,18 +104,21 @@ Lesioning has largely given way to DBS because stimulation is adjustable and rev
 
 </aside>
 
+
 ---
 
 ## Neurovascular compression syndromes
 Syndromes attributed to **vascular compression of a cranial nerve at its root entry/exit zone (REZ)** — the **Obersteiner–Redlich zone**, where central (oligodendroglial) myelin gives way to peripheral (Schwann-cell) myelin. They include **trigeminal neuralgia, hemifacial spasm, glossopharyngeal neuralgia, and (more controversially) disabling positional vertigo**.[^29][^2]
 
 ### Trigeminal neuralgia (tic douloureux) — the surgical menu
+
 <aside class="callout callout-info">
 <p class="callout-title">Key concepts</p>
 
 Brief, electric-shock-like paroxysms of pain in one or more trigeminal divisions on one side, often with remissions and an **initial response to carbamazepine**; the **neurological examination is normal** (a mild sensory deficit should prompt a search for a secondary cause). Current classification divides primary TN into **classical** (neurovascular compression with morphological change of the root) and **idiopathic**, and separates **secondary TN** (e.g. MS, tumor). **Neurovascular compression at the root entry zone is found in most classical cases; the superior cerebellar artery (SCA) is the commonest offending vessel** (roughly half to two-thirds of cases in surgical series), and MS-related TN responds less well to procedures.[^30][^31] **Carbamazepine or oxcarbazepine** are first-line drugs; **surgery is offered when pain is not controlled or medication is poorly tolerated**, and **MVD is the recommended first-line operation for classical TN**.[^32]
 
 </aside>
+
 
 *(Epidemiology, divisions involved, and the **carbamazepine / oxcarbazepine** medical ladder are detailed in [Brain-stem Syndromes and Cranial Nerve Disorders](/notes/brain-stem-syndromes-and-cranial-nerve-disorders/).)*
 
@@ -128,13 +137,16 @@ Brief, electric-shock-like paroxysms of pain in one or more trigeminal divisions
 
 </aside>
 
+
 ### Hemifacial spasm (HFS)
+
 <aside class="callout callout-info">
 <p class="callout-title">Key concepts</p>
 
 Involuntary, **unilateral, painless** contractions of muscles supplied by the facial nerve, usually due to **vascular compression of the facial nerve at its root exit zone** (most often the **AICA**); unusually for a movement disorder, **HFS can persist during sleep**. **Microvascular decompression** is the only treatment that offers cure, and its complications are usually transient.[^29][^40]
 
 </aside>
+
 
 - **Pathology:** compression of the facial nerve at the **root exit zone** — **AICA in about half of surgical cases**, followed by PICA and the vertebral artery (alone or in combination). HFS is **more common in women and on the left side**.[^29][^2][^41][^42]
 - **Medical treatment:** anticonvulsants (carbamazepine, phenytoin) are **generally ineffective**, unlike in TN. **Botulinum toxin injections are the usual first-line, effective symptomatic treatment** but must be repeated every few months (detailed in [Brain-stem Syndromes and Cranial Nerve Disorders](/notes/brain-stem-syndromes-and-cranial-nerve-disorders/)).[^29][^43]
@@ -153,6 +165,7 @@ Involuntary, **unilateral, painless** contractions of muscles supplied by the fa
 Some spasticity is useful — it **maintains muscle bulk and tone** (helping wheelchair posture and pressure-area care), may help prevent **venous thrombosis**, and can aid standing and transfers. Treat when tone causes **pain, functional disability, impaired care or deformity**, and consider neurosurgery only when physiotherapy, orthoses, oral drugs and botulinum toxin have failed.[^46][^2]
 
 </aside>
+
 
 Oral agents (**baclofen, tizanidine, diazepam, dantrolene**) are covered under medical management. Surgical treatment, reserved for spasticity refractory to these measures, is either **orthopedic** (tenotomies, tendon lengthening and transfers) or **neurosurgical**:[^46][^2]
 
@@ -173,42 +186,9 @@ Oral agents (**baclofen, tizanidine, diazepam, dantrolene**) are covered under m
 
 </aside>
 
+
 ### Selective dorsal rhizotomy (SDR)
 Through a lumbar laminectomy/laminotomy, dorsal (sensory) rootlets are stimulated with intra-operative EMG and a proportion — particularly those producing abnormal responses — are divided, **interrupting the afferent limb of the hyperactive stretch-reflex arc** while preserving sensation and useful tone.[^46] Benefit is durable. It is best suited to **children with spastic diplegic cerebral palsy who can walk (GMFCS II–III)**, in whom it improves gait; NICE advises that SDR be considered to improve walking in these children, and that families be told the procedure is irreversible and may worsen walking or bladder function.[^50][^51][^46] (See Cerebral Palsy for the pediatric context.)
-
----
-
-## Flashcards
-
-#flashcards/neurosurgery
-Match the three principal DBS targets to their main movement-disorder indication.::**STN** → Parkinson's disease; **GPi** → Parkinson's disease and **primary dystonia**; **VIM nucleus of the thalamus** → **tremor** (essential tremor; tremor-only benefit in PD).[^1][^20][^2]
-
-Which vessel most often compresses the trigeminal nerve in classical trigeminal neuralgia, and what is the most feared complication of DBS?::The **superior cerebellar artery (SCA)**, compressing the nerve at the root entry zone (in roughly half to two-thirds of surgical cases). (Separately, the most feared surgical complication of DBS is **intracerebral hemorrhage**.)[^31][^2]
-
-What is the surgical menu for medically refractory trigeminal neuralgia?::**Microvascular decompression (Jannetta)** — first-line surgery for classical TN; **percutaneous Gasserian procedures** (radiofrequency, glycerol, balloon microcompression); and **stereotactic radiosurgery** (single isocenter, maximum ~70–90 Gy; delayed relief).[^52][^31][^37]
-
-In hemifacial spasm, what vessel usually compresses which nerve, what is the surgery of choice, and what are its results?::Usually the **AICA compressing the facial (VII) nerve** at the root exit zone; **microvascular decompression** gives complete resolution in **~91%**, recurrence ~2.4%; permanent hearing loss ~2.3%, permanent facial palsy ~0.9%.[^44][^29]
-
-Which two neurosurgical procedures treat refractory spasticity, and which is especially used in ambulatory children with cerebral palsy?::**Intrathecal baclofen (ITB) pump** (non-ablative) and **selective dorsal rhizotomy (SDR)** (ablative; interrupts the afferent limb of the stretch-reflex arc). **SDR improves walking in ambulant children with spastic diplegic CP (GMFCS II–III).**[^53][^46]
-
-Why is DBS preferred over ablation, and which Parkinson's symptom is least improved by pallidotomy?::In a randomized trial DBS gave **tremor control similar to thalamotomy with fewer adverse effects and better function**, and stimulation is **adjustable and reversible**. After pallidotomy, **dyskinesias improve most and tremor least**.[^24][^1]
-
-Which movement disorders respond poorly to DBS, and what predicts a good result in dystonia?::**MSA, PSP, corticobasal degeneration and vascular parkinsonism respond poorly**, and most acquired dystonias respond less well than isolated dystonia. In dystonia, **primary (isolated) generalized/segmental disease, shorter disease duration and younger age** predict a better response; operate before fixed contractures.[^2][^54]
-
----
-
-## Test yourself
-<details class="callout callout-question"><summary>A 63-year-old has lancinating right V2/V3 pain, normal sensation, and an initial response to carbamazepine that is now failing. MRI shows an SCA loop indenting the root entry zone. What durable surgical option is recommended and what are its long-term results?</summary>
-
-**Microvascular decompression (MVD, the Jannetta procedure)** — recommended by the EAN as first-line surgery for classical TN. In 1185 patients, **70% were pain-free off medication at 10 years**; operative mortality was 0.2% and ipsilateral hearing loss 1%, and (unlike ablative procedures) it does not cause anesthesia dolorosa. It suits patients fit for a small craniectomy with a reasonable life expectancy.[^39][^52][^31]
-
-</details>
-
-<details class="callout callout-question"><summary>Why must DBS candidates with Parkinson&#x27;s disease have a good response to levodopa and an established diagnosis of several years&#x27; standing?</summary>
-
-A **good levodopa response predicts the motor benefit of DBS**, and waiting until the diagnosis is secure (Focused suggests about 5 years) helps exclude **atypical parkinsonism (MSA/PSP)**, which responds poorly. Disabling motor fluctuations are the key indication; EARLYSTIM showed benefit even with early motor complications (mean disease duration 7.5 years).[^2][^55]
-
-</details>
 
 ---
 
@@ -218,34 +198,110 @@ A **good levodopa response predicts the motor benefit of DBS**, and waiting unti
 - Trials and reviews: Deuschl 2006; Follett 2010; Schuepbach 2013 (EARLYSTIM); Schuurman 2000; Vidailhet 2005; Kupsch 2006; Elias 2016; Martinez-Fernandez 2020; Jitkritsadakul 2017; Barker 1996; Miller & Miller 2012; Tuleasca 2019 (ISRS); Pollock 2001.
 - Guidelines/labels: EAN trigeminal neuralgia guideline 2019; baclofen intrathecal SmPC (UK); US intrathecal baclofen boxed warning; NICE CG145 and IPG373; NINDS DBS page; FDA PMA records (DBS for epilepsy; Exablate Neuro).
 
+## Test yourself
+
+<details class="callout callout-question"><summary>Which vessel most often compresses the trigeminal nerve in classical trigeminal neuralgia, and what is the most feared complication of DBS?</summary>
+
+The **superior cerebellar artery (SCA)**, compressing the nerve at the root entry zone (in roughly half to two-thirds of surgical cases). (Separately, the most feared surgical complication of DBS is **intracerebral hemorrhage**.)[^31][^2]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What is the surgical menu for medically refractory trigeminal neuralgia?</summary>
+
+**Microvascular decompression (Jannetta)** — first-line surgery for classical TN; **percutaneous Gasserian procedures** (radiofrequency, glycerol, balloon microcompression); and **stereotactic radiosurgery** (single isocenter, maximum ~70–90 Gy; delayed relief).[^52][^31][^37]
+
+</details>
+
+
+<details class="callout callout-question"><summary>In hemifacial spasm, what vessel usually compresses which nerve, what is the surgery of choice, and what are its results?</summary>
+
+Usually the **AICA compressing the facial (VII) nerve** at the root exit zone; **microvascular decompression** gives complete resolution in **~91%**, recurrence ~2.4%; permanent hearing loss ~2.3%, permanent facial palsy ~0.9%.[^44][^29]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Which two neurosurgical procedures treat refractory spasticity, and which is especially used in ambulatory children with cerebral palsy?</summary>
+
+**Intrathecal baclofen (ITB) pump** (non-ablative) and **selective dorsal rhizotomy (SDR)** (ablative; interrupts the afferent limb of the stretch-reflex arc). **SDR improves walking in ambulant children with spastic diplegic CP (GMFCS II–III).**[^53][^46]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Why is DBS preferred over ablation, and which Parkinson&#x27;s symptom is least improved by pallidotomy?</summary>
+
+In a randomized trial DBS gave **tremor control similar to thalamotomy with fewer adverse effects and better function**, and stimulation is **adjustable and reversible**. After pallidotomy, **dyskinesias improve most and tremor least**.[^24][^1]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Which movement disorders respond poorly to DBS, and what predicts a good result in dystonia?</summary>
+
+**MSA, PSP, corticobasal degeneration and vascular parkinsonism respond poorly**, and most acquired dystonias respond less well than isolated dystonia. In dystonia, **primary (isolated) generalized/segmental disease, shorter disease duration and younger age** predict a better response; operate before fixed contractures.[^2][^54]
+
+</details>
+
+
+<details class="callout callout-question"><summary>A 63-year-old has lancinating right V2/V3 pain, normal sensation, and an initial response to carbamazepine that is now failing. MRI shows an SCA loop indenting the root entry zone. What durable surgical option is recommended and what are its long-term results?</summary>
+
+**Microvascular decompression (MVD, the Jannetta procedure)** — recommended by the EAN as first-line surgery for classical TN. In 1185 patients, **70% were pain-free off medication at 10 years**; operative mortality was 0.2% and ipsilateral hearing loss 1%, and (unlike ablative procedures) it does not cause anesthesia dolorosa. It suits patients fit for a small craniectomy with a reasonable life expectancy.[^39][^52][^31]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Why must DBS candidates with Parkinson&#x27;s disease have a good response to levodopa and an established diagnosis of several years&#x27; standing?</summary>
+
+A **good levodopa response predicts the motor benefit of DBS**, and waiting until the diagnosis is secure (Focused suggests about 5 years) helps exclude **atypical parkinsonism (MSA/PSP)**, which responds poorly. Disabling motor fluctuations are the key indication; EARLYSTIM showed benefit even with early motor complications (mean disease duration 7.5 years).[^2][^55]
+
+</details>
+
+
+### Facts to remember
+
+Match the three principal DBS targets to their main movement-disorder indication.::**STN** → Parkinson's disease; **GPi** → Parkinson's disease and **primary dystonia**; **VIM nucleus of the thalamus** → **tremor** (essential tremor; tremor-only benefit in PD).[^1][^20][^2]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
 ## See also
-- **Causes & risk factors:** Parkinson's Disease and Movement Disorders — movement disorders treated by DBS, plus levodopa management not duplicated here.
 - **Causes & risk factors:** [Brain-stem Syndromes and Cranial Nerve Disorders](/notes/brain-stem-syndromes-and-cranial-nerve-disorders/) — trigeminal neuralgia and hemifacial spasm clinical features and drug therapy.
-- **Causes & risk factors:** Cerebral Palsy — pediatric spasticity treated by SDR and intrathecal baclofen.
 - **Management & procedures:** [Radiation Neurosurgery: Radiotherapy and Stereotactic Radiosurgery](/notes/radiation-neurosurgery/) — radiosurgical lesioning for trigeminal neuralgia and functional targets.
 - **Management & procedures:** [Epilepsy Surgery](/notes/epilepsy-surgery/) — neuromodulation (VNS, anterior-thalamic DBS, RNS) for epilepsy.
-- **Underlying anatomy / physiology / pathology:** Surgical Neuroanatomy — basal ganglia, thalamus and CPA anatomy targeted by these procedures.
-- **Related & same-system:** Pain Neurosurgery — companion note on neuroablative and neuromodulatory pain procedures.
-- **Related & same-system:** Spinal Cord Disorders — spasticity following spinal cord injury or myelopathy.
-- **Related & same-system:** Vestibular Schwannoma and Cerebellopontine Angle Tumors — CPA microvascular-decompression neighborhood and VIII-nerve monitoring.
 
 [^1]: Greenberg Handbook of Neurosurgery, §19.2
 [^2]: Focused Neurosurgery, Ch. 14
 [^3]: Greenberg Handbook of Neurosurgery, §19.1
 [^4]: NINDS: Deep brain stimulation for Parkinson's disease and other movement disorders
 [^5]: US FDA PMA database, Medtronic DBS for epilepsy (P960009), 2018
-[^6]: Deuschl G et al. N Engl J Med 2006;355:896–908. doi:10.1056/NEJMoa060281
-[^7]: Jitkritsadakul O et al. Brain Stimul 2017;10:967–76. doi:10.1016/j.brs.2017.07.003
+[^6]: Deuschl G et al. N Engl J Med 2006;355:896–908. [doi:10.1056/NEJMoa060281](<https://doi.org/10.1056/NEJMoa060281>)
+[^7]: Jitkritsadakul O et al. Brain Stimul 2017;10:967–76. [doi:10.1016/j.brs.2017.07.003](<https://doi.org/10.1016/j.brs.2017.07.003>)
 [^8]: Deuschl G et al. NEJM 2006
-[^9]: Schuepbach WMM et al. EARLYSTIM. NEJM 2013;368:610–22. doi:10.1056/NEJMoa1205158
-[^10]: Follett KA et al. NEJM 2010;362:2077–91. doi:10.1056/NEJMoa0907083
+[^9]: Schuepbach WMM et al. EARLYSTIM. NEJM 2013;368:610–22. [doi:10.1056/NEJMoa1205158](<https://doi.org/10.1056/NEJMoa1205158>)
+[^10]: Follett KA et al. NEJM 2010;362:2077–91. [doi:10.1056/NEJMoa0907083](<https://doi.org/10.1056/NEJMoa0907083>)
 [^11]: Follett KA et al. 2010
 [^12]: Greenberg Handbook of Neurosurgery, §19.3
 [^13]: Greenberg Handbook of Neurosurgery, §19.8
-[^14]: Schuurman PR et al. NEJM 2000;342:461–8. doi:10.1056/NEJM200002173420703
+[^14]: Schuurman PR et al. NEJM 2000;342:461–8. [doi:10.1056/NEJM200002173420703](<https://doi.org/10.1056/NEJM200002173420703>)
 [^15]: US FDA PMA P960009, 2018
-[^16]: Vidailhet M et al. NEJM 2005;352:459–67. doi:10.1056/NEJMoa042187
-[^17]: Kupsch A et al. NEJM 2006;355:1978–90. doi:10.1056/NEJMoa063618
+[^16]: Vidailhet M et al. NEJM 2005;352:459–67. [doi:10.1056/NEJMoa042187](<https://doi.org/10.1056/NEJMoa042187>)
+[^17]: Kupsch A et al. NEJM 2006;355:1978–90. [doi:10.1056/NEJMoa063618](<https://doi.org/10.1056/NEJMoa063618>)
 [^18]: Deuschl G et al. 2006
 [^19]: Schuepbach WMM et al. 2013
 [^20]: Follett KA et al. NEJM 2010
@@ -253,22 +309,22 @@ A **good levodopa response predicts the motor benefit of DBS**, and waiting unti
 [^22]: Vidailhet M et al. NEJM 2005
 [^23]: Kupsch A et al. NEJM 2006
 [^24]: Schuurman PR et al. NEJM 2000
-[^25]: Elias WJ et al. NEJM 2016;375:730–9. doi:10.1056/NEJMoa1600159
-[^26]: Martinez-Fernandez R et al. NEJM 2020;383:2501–13. doi:10.1056/NEJMoa2016311
+[^25]: Elias WJ et al. NEJM 2016;375:730–9. [doi:10.1056/NEJMoa1600159](<https://doi.org/10.1056/NEJMoa1600159>)
+[^26]: Martinez-Fernandez R et al. NEJM 2020;383:2501–13. [doi:10.1056/NEJMoa2016311](<https://doi.org/10.1056/NEJMoa2016311>)
 [^27]: US FDA PMA P150038 and supplements
 [^28]: Martinez-Fernandez R et al. 2020
 [^29]: Greenberg Handbook of Neurosurgery, §19.6
-[^30]: European Academy of Neurology guideline on trigeminal neuralgia. Bendtsen L et al. Eur J Neurol 2019;26:831–49. doi:10.1111/ene.13950
+[^30]: European Academy of Neurology guideline on trigeminal neuralgia. Bendtsen L et al. Eur J Neurol 2019;26:831–49. [doi:10.1111/ene.13950](<https://doi.org/10.1111/ene.13950>)
 [^31]: Greenberg Handbook of Neurosurgery, §20.2
 [^32]: Bendtsen L et al. 2019
-[^33]: Barker FG et al. NEJM 1996;334:1077–83. doi:10.1056/NEJM199604253341701
+[^33]: Barker FG et al. NEJM 1996;334:1077–83. [doi:10.1056/NEJM199604253341701](<https://doi.org/10.1056/NEJM199604253341701>)
 [^34]: Sweet WH, Wepsic JG. J Neurosurg 1974;40:143. PMID 4587949
 [^35]: Mullan S, Lichtor T. J Neurosurg 1983;59:1007. PMID 6631493
-[^36]: Tuleasca C et al. ISRS. J Neurosurg 2019;130:733–57. doi:10.3171/2017.9.JNS17545
+[^36]: Tuleasca C et al. ISRS. J Neurosurg 2019;130:733–57. [doi:10.3171/2017.9.JNS17545](<https://doi.org/10.3171/2017.9.JNS17545>)
 [^37]: Tuleasca C et al. 2019
-[^38]: Pollock BE et al. Neurosurgery 2001;49:58–64. doi:10.1097/00006123-200107000-00008
+[^38]: Pollock BE et al. Neurosurgery 2001;49:58–64. [doi:10.1097/00006123-200107000-00008](<https://doi.org/10.1097/00006123-200107000-00008>)
 [^39]: Barker FG et al. NEJM 1996
-[^40]: Miller LE, Miller VM. Br J Neurosurg 2012;26:438–44. doi:10.3109/02688697.2011.641613
+[^40]: Miller LE, Miller VM. Br J Neurosurg 2012;26:438–44. [doi:10.3109/02688697.2011.641613](<https://doi.org/10.3109/02688697.2011.641613>)
 [^41]: Clinical analysis of MVD in 540 patients with HFS (AICA 54.6%, PICA 24.1%). Ann Palliat Med, https://apm.amegroups.org/article/view/36824/html
 [^42]: Vertebral artery involvement in 1771 MVD patients (15.3%). PMC7595092
 [^43]: Botulinum toxin for hemifacial spasm: update on clinical studies. PMC8706367

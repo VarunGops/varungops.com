@@ -3,6 +3,7 @@ title: Idiopathic Intracranial Hypertension
 specialty: Neurology
 summary: "A study note on idiopathic intracranial hypertension: who gets it, how it is diagnosed (including the opening-pressure threshold), the risk to vision, and current medical and surgical management."
 checked: 2026-12
+aliases: ["Idiopathic intracranial hypertension", "IIH", "Benign intracranial hypertension", "Pseudotumour cerebri", "Pseudotumor cerebri"]
 sources:
   - "Davidson's Principles and Practice of Medicine, 21e"
   - "Adams and Victor's Principles of Neurology, 12e"
@@ -39,12 +40,14 @@ The cause is uncertain; one proposed mechanism is a **diffuse defect in CSF reab
 - In patients with transverse venous sinus stenosis and a pressure gradient, **venous sinus stenting** may help; its place is still being defined.[^2]
 
 ## Clinical Pearls
+
 <aside class="callout callout-danger">
 <p class="callout-title">Vision is the stake</p>
 
 Chronic papilledema threatens vision. If vision is deteriorating, management is surgical (CSF diversion or optic nerve sheath fenestration).[^2]
 
 </aside>
+
 
 <aside class="callout callout-tip">
 <p class="callout-title">Image before LP</p>
@@ -53,21 +56,10 @@ LP confirms the diagnosis (raised pressure, normal contents), but neuroimaging w
 
 </aside>
 
-## Test Yourself
-<details class="callout callout-question"><summary>Who is the typical patient with idiopathic intracranial hypertension, and which drugs can precipitate it?</summary>
-
-A woman of childbearing age with obesity; precipitants include tetracyclines and vitamin A derivatives (retinoids).[^2]
-
-</details>
-
-#flashcards/neurology
-What is the first-line drug for idiopathic intracranial hypertension?::The carbonic anhydrase inhibitor acetazolamide, alongside weight loss and withdrawal of precipitating drugs. The evidence for it is modest (IIHTT: small benefit in visual fields when added to diet in mild visual loss).[^2]
-
-What CSF opening pressure is required to diagnose IIH in an adult?::Above 250 mm CSF (25 cm H₂O), measured in the lateral decubitus position, with normal CSF contents.[^5]
 
 ## Adams & Victor's perspective
 
-Adams & Victor's treats **pseudotumor cerebri** as a *syndrome*: headache, papilledema (on one or both sides), few or no focal neurological signs, and **CSF of normal composition, with no ventricular enlargement and no intracranial mass**. Its commonest form has no identified cause and is called **idiopathic intracranial hypertension**. Quincke described the condition in the 1890s as "serous meningitis", and Nonne introduced the term pseudotumor cerebri in 1904.[^6]
+Adams & Victor's treats **pseudotumor cerebri** as a *syndrome*: headache, papilledema (on one or both sides), few or no focal neurological signs, and **CSF of normal composition, with no ventricular enlargement and no intracranial mass**. Its commonest form has no identified cause and is called **idiopathic intracranial hypertension**. Quincke described the condition in the 1890s as "serous meningitis", and Nonne introduced the term pseudotumor cerebri in 1904.[^5]
 
 ### Diagnostic syndrome (modified Dandy criteria)
 | Criterion | Detail (Adams & Victor's) |
@@ -78,69 +70,110 @@ Adams & Victor's treats **pseudotumor cerebri** as a *syndrome*: headache, papil
 | Neuroimaging (CT/MRI) | **No mass, no ventricular enlargement, no venous thrombosis**; ventricles normal-sized or small |
 | Opening pressure | **Elevated** — above 250 mm CSF in adults (Friedman 2013 criteria) |
 | Awake/alert | Patient is awake and alert; mentation preserved |
-[^7]
 
-The first diagnostic step is to exclude a tumor and the non-tumorous causes of raised ICP — chiefly dural venous sinus occlusion and meningeal inflammation — with CT/MRI and venography. Chronic meningeal processes (sarcoidosis, tuberculous or carcinomatous meningitis) can be missed on imaging, which is one reason **lumbar puncture with CSF analysis is needed**.[^8]
+Source:[^6]
+
+The first diagnostic step is to exclude a tumor and the non-tumorous causes of raised ICP — chiefly dural venous sinus occlusion and meningeal inflammation — with CT/MRI and venography. Chronic meningeal processes (sarcoidosis, tuberculous or carcinomatous meningitis) can be missed on imaging, which is one reason **lumbar puncture with CSF analysis is needed**.[^7]
 
 ### Epidemiology and opening pressure
-- It is **particularly common in women of childbearing age who are overweight**. In the classic Iowa/Louisiana population study, annual incidence was **about 1 per 100,000** in the general population but **13–19 per 100,000 in women aged 20–44 who were overweight** (19.3 per 100,000 in those 20% or more above ideal weight).[^9] Incidence has been rising with obesity; a more recent population estimate is about 2.4 per 100,000 per year.[^4]
-- The **CSF pressure is elevated, usually in the range of 250 to 450 mm H₂O**; on prolonged monitoring, pressure can fluctuate, with periods of further elevation (plateau waves).[^8]
-- The cardinal symptom is a **persistent but fluctuating headache** (dull or pressure-like). Other features include **transient visual obscurations** (often at the peak of the headache), horizontal diplopia, and **pulsatile tinnitus** (a self-audible bruit from turbulent venous flow).[^10] Because vision can be lost and the headache can be disabling, the old label **"benign" intracranial hypertension is inappropriate**.[^8]
+- It is **particularly common in women of childbearing age who are overweight**. In the classic Iowa/Louisiana population study, annual incidence was **about 1 per 100,000** in the general population but **13–19 per 100,000 in women aged 20–44 who were overweight** (19.3 per 100,000 in those 20% or more above ideal weight).[^8] Incidence has been rising with obesity; a more recent population estimate is about 2.4 per 100,000 per year.[^4]
+- The **CSF pressure is elevated, usually in the range of 250 to 450 mm H₂O**; on prolonged monitoring, pressure can fluctuate, with periods of further elevation (plateau waves).[^7]
+- The cardinal symptom is a **persistent but fluctuating headache** (dull or pressure-like). Other features include **transient visual obscurations** (often at the peak of the headache), horizontal diplopia, and **pulsatile tinnitus** (a self-audible bruit from turbulent venous flow).[^9] Because vision can be lost and the headache can be disabling, the old label **"benign" intracranial hypertension is inappropriate**.[^7]
 
 ### Weight and venous associations
-- Most patients are **women with obesity, often with menstrual irregularities**; familial cases have been reported.[^8]
-- One leading mechanism is **impaired venous outflow**. On contrast MR venography, substantial bilateral transverse–sigmoid sinus stenoses were seen in **27 of 29 patients with IIH versus 4 of 59 controls**. Whether the stenosis causes the raised pressure or results from it is debated, since lowering CSF pressure can reverse it.[^11]
-- **Vitamin A:** one study found raised serum retinol in IIH independent of body weight, but later studies (including an IIH Treatment Trial substudy) did not confirm higher serum retinol, so its role is uncertain.[^12]
-- **Secondary causes** of the pseudotumor syndrome include **dural venous sinus thrombosis** (hypercoagulable states, trauma, after surgery, mastoiditis), arteriovenous fistula, carcinomatous or granulomatous meningitis, drugs and toxins (**vitamin A derivatives such as isotretinoin; tetracyclines such as minocycline and doxycycline; lead**), corticosteroid withdrawal, and conditions with very high CSF protein (e.g. Guillain–Barré syndrome, spinal cord tumors).[^13]
+- Most patients are **women with obesity, often with menstrual irregularities**; familial cases have been reported.[^7]
+- One leading mechanism is **impaired venous outflow**. On contrast MR venography, substantial bilateral transverse–sigmoid sinus stenoses were seen in **27 of 29 patients with IIH versus 4 of 59 controls**. Whether the stenosis causes the raised pressure or results from it is debated, since lowering CSF pressure can reverse it.[^10]
+- **Vitamin A:** one study found raised serum retinol in IIH independent of body weight, but later studies (including an IIH Treatment Trial substudy) did not confirm higher serum retinol, so its role is uncertain.[^11]
+- **Secondary causes** of the pseudotumor syndrome include **dural venous sinus thrombosis** (hypercoagulable states, trauma, after surgery, mastoiditis), arteriovenous fistula, carcinomatous or granulomatous meningitis, drugs and toxins (**vitamin A derivatives such as isotretinoin; tetracyclines such as minocycline and doxycycline; lead**), corticosteroid withdrawal, and conditions with very high CSF protein (e.g. Guillain–Barré syndrome, spinal cord tumors).[^12]
 
 ### Visual-loss risk
+
 <aside class="callout callout-danger">
 <p class="callout-title">Vision is the stake</p>
 
-If raised pressure and papilledema are untreated or do not respond, **permanent visual loss** can result from compression of optic nerve fibers. In a classic series of 57 patients followed for 5–41 years, **14 developed blinding or severe visual loss** in one or both eyes, sometimes months or years after onset; systemic hypertension was a risk factor. Visual loss can occasionally be abrupt. Course is tracked with **formal perimetry and OCT**; falling acuity, an enlarging blind spot, or field defects (often inferonasal) call for prompt treatment. Bedside confrontation fields and acuity are *insensitive*: by the time they are abnormal, the optic nerve is already damaged.[^14]
+If raised pressure and papilledema are untreated or do not respond, **permanent visual loss** can result from compression of optic nerve fibers. In a classic series of 57 patients followed for 5–41 years, **14 developed blinding or severe visual loss** in one or both eyes, sometimes months or years after onset; systemic hypertension was a risk factor. Visual loss can occasionally be abrupt. Course is tracked with **formal perimetry and OCT**; falling acuity, an enlarging blind spot, or field defects (often inferonasal) call for prompt treatment. Bedside confrontation fields and acuity are *insensitive*: by the time they are abnormal, the optic nerve is already damaged.[^13]
 
 </aside>
+
 
 <aside class="callout callout-warning">
 <p class="callout-title">Overdiagnosis</p>
 
-In one tertiary neuro-ophthalmology service, **39.5% of patients referred with an existing IIH diagnosis did not have IIH**; the commonest errors were inaccurate fundus examination in people with headache and attributing common primary headaches in obese young women to IIH.[^15]
+In one tertiary neuro-ophthalmology service, **39.5% of patients referred with an existing IIH diagnosis did not have IIH**; the commonest errors were inaccurate fundus examination in people with headache and attributing common primary headaches in obese young women to IIH.[^14]
 
 </aside>
 
+
 ### Treatment (escalating)
-- **Weight loss** is the disease-modifying treatment. A low-energy diet producing a mean loss of **15.7 kg** lowered ICP and improved papilledema and headache, and in a UK randomized trial **bariatric surgery lowered ICP more than a community weight-management programme** at 12 and 24 months.[^16]
-- **Acetazolamide:** a common starting dose is 250–500 mg twice daily, titrated up; the IIH Treatment Trial allowed up to 4 g/day, though most patients tolerate about 1 g/day. Adverse effects include paresthesias, nausea, altered taste, fatigue and, rarely, renal stones. Evidence of benefit is modest. Furosemide has only a short-lived effect and its role is uncertain.[^13]
-- **Optic nerve sheath fenestration** (cutting a window in the optic nerve sheath behind the globe) protects vision in the short term and can benefit both eyes even when done on one side, but in case series vision worsened again after initial stabilization in about a third of patients by 1 year and nearly half by 3 years, and headache failed to improve in one-third to one-half. Rare serious complications include central or branch retinal artery occlusion.[^13]
-- **CSF diversion** — **ventriculoperitoneal shunting is preferred in the UK** because it needs fewer revisions than **lumbo-peritoneal shunting**; shunts carry risks of obstruction, migration, infection, low-pressure headache and subdural hematoma.[^13]
-- **Venous sinus stenting** for a stenosis with a pressure gradient: a 2019 meta-analysis of case series (474 patients) reported improvement in papilledema in about 94% and in headache in about 80%. The evidence is observational, and UK consensus regards its role as not yet established.[^17]
-- **Corticosteroids are not recommended** (no high-quality evidence, and prolonged use causes weight gain).[^13]
-- Headache often persists after the pressure is controlled and frequently has a migraine-like or tension-type pattern; once pressure is shown to be normal, treat it as a chronic headache disorder, avoiding medication overuse. **Topiramate** is one option (it also helps weight loss), but in the UK it is **contraindicated in pregnancy and in women of childbearing potential unless a Pregnancy Prevention Programme is in place**.[^18]
+- **Weight loss** is the disease-modifying treatment. A low-energy diet producing a mean loss of **15.7 kg** lowered ICP and improved papilledema and headache, and in a UK randomized trial **bariatric surgery lowered ICP more than a community weight-management programme** at 12 and 24 months.[^15]
+- **Acetazolamide:** a common starting dose is 250–500 mg twice daily, titrated up; the IIH Treatment Trial allowed up to 4 g/day, though most patients tolerate about 1 g/day. Adverse effects include paresthesias, nausea, altered taste, fatigue and, rarely, renal stones. Evidence of benefit is modest. Furosemide has only a short-lived effect and its role is uncertain.[^12]
+- **Optic nerve sheath fenestration** (cutting a window in the optic nerve sheath behind the globe) protects vision in the short term and can benefit both eyes even when done on one side, but in case series vision worsened again after initial stabilization in about a third of patients by 1 year and nearly half by 3 years, and headache failed to improve in one-third to one-half. Rare serious complications include central or branch retinal artery occlusion.[^12]
+- **CSF diversion** — **ventriculoperitoneal shunting is preferred in the UK** because it needs fewer revisions than **lumbo-peritoneal shunting**; shunts carry risks of obstruction, migration, infection, low-pressure headache and subdural hematoma.[^12]
+- **Venous sinus stenting** for a stenosis with a pressure gradient: a 2019 meta-analysis of case series (474 patients) reported improvement in papilledema in about 94% and in headache in about 80%. The evidence is observational, and UK consensus regards its role as not yet established.[^16]
+- **Corticosteroids are not recommended** (no high-quality evidence, and prolonged use causes weight gain).[^12]
+- Headache often persists after the pressure is controlled and frequently has a migraine-like or tension-type pattern; once pressure is shown to be normal, treat it as a chronic headache disorder, avoiding medication overuse. **Topiramate** is one option (it also helps weight loss), but in the UK it is **contraindicated in pregnancy and in women of childbearing potential unless a Pregnancy Prevention Programme is in place**.[^17]
 
 ### Pregnancy
-IIH can present in pregnancy or pre-date it. No definite link to the hormonal changes of pregnancy has been shown, and there is **no evidence that early delivery or termination improves IIH**; the mode of delivery should not be chosen on the basis of IIH alone. If vision is under imminent threat, specialist-centre care is needed, and serial LPs may be used as a temporizing measure until CSF diversion or optic nerve sheath fenestration is possible.[^13]
+IIH can present in pregnancy or pre-date it. No definite link to the hormonal changes of pregnancy has been shown, and there is **no evidence that early delivery or termination improves IIH**; the mode of delivery should not be chosen on the basis of IIH alone. If vision is under imminent threat, specialist-centre care is needed, and serial LPs may be used as a temporizing measure until CSF diversion or optic nerve sheath fenestration is possible.[^12]
 
-#flashcards/neurology
-What CSF opening-pressure range does Adams & Victor's give for pseudotumor cerebri / IIH?::Usually 250 to 450 mm H₂O; the diagnostic threshold in adults is above 250 mm CSF.[^7]
 
-By the modified-Dandy concept, which CSF and imaging findings must be present to diagnose idiopathic intracranial hypertension?::Normal CSF composition and normal neuroimaging (no mass, normal-sized or small ventricles, no venous thrombosis) with an elevated opening pressure and no focal signs other than a 6th-nerve palsy; the diagnosis is rejected if CSF content is abnormal.[^8]
 
-Which surgical procedure does UK consensus prefer for threatened vision in IIH?::Neurosurgical CSF diversion, preferably a ventriculoperitoneal shunt; optic nerve sheath fenestration is an alternative used more often in Europe and the USA.[^4]
+
+
+
+
+
+
+
+## Test yourself
+
+<details class="callout callout-question"><summary>Who is the typical patient with idiopathic intracranial hypertension, and which drugs can precipitate it?</summary>
+
+A woman of childbearing age with obesity; precipitants include tetracyclines and vitamin A derivatives (retinoids).[^2]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What is the first-line drug for idiopathic intracranial hypertension?</summary>
+
+The carbonic anhydrase inhibitor acetazolamide, alongside weight loss and withdrawal of precipitating drugs. The evidence for it is modest (IIHTT: small benefit in visual fields when added to diet in mild visual loss).[^2]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What CSF opening pressure is required to diagnose IIH in an adult?</summary>
+
+Above 250 mm CSF (25 cm H₂O), measured in the lateral decubitus position, with normal CSF contents.[^18]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What CSF opening-pressure range does Adams &amp; Victor&#x27;s give for pseudotumor cerebri / IIH?</summary>
+
+Usually 250 to 450 mm H₂O; the diagnostic threshold in adults is above 250 mm CSF.[^6]
+
+</details>
+
+
+<details class="callout callout-question"><summary>By the modified-Dandy concept, which CSF and imaging findings must be present to diagnose idiopathic intracranial hypertension?</summary>
+
+Normal CSF composition and normal neuroimaging (no mass, normal-sized or small ventricles, no venous thrombosis) with an elevated opening pressure and no focal signs other than a 6th-nerve palsy; the diagnosis is rejected if CSF content is abnormal.[^7]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Which surgical procedure does UK consensus prefer for threatened vision in IIH?</summary>
+
+Neurosurgical CSF diversion, preferably a ventriculoperitoneal shunt; optic nerve sheath fenestration is an alternative used more often in Europe and the USA.[^4]
+
+</details>
+
 
 ## See also
 - **Differential:**
-  - Brain Tumors — the mass lesion (pseudotumor) that must be excluded first.
-  - Hydrocephalus — raised ICP with ventricular dilatation, unlike IIH.
   - [Headache and Migraine](/notes/headache-and-migraine/) — chronic headache that may persist after pressure normalizes.
-- **Causes & risk factors:**
-  - Cerebral Venous Thrombosis — venous-outflow obstruction to exclude before calling it idiopathic.
-- **Investigations:**
-  - CSF Interpretation — the raised opening pressure with normal CSF composition.
 - **Management & procedures:**
   - [Hydrocephalus and CSF Shunts](/notes/hydrocephalus-and-csf-shunts/) — lumbo-/ventriculo-peritoneal shunting for failing vision.
-- **Underlying anatomy / physiology / pathology:**
-  - Raised Intracranial Pressure and Coma — the raised-ICP physiology underlying it.
-
 ## Sources
 - Davidson's Principles and Practice of Medicine. 21st ed. Edinburgh: Elsevier; 2010. Ch. 26 — Neurological disease.
 - Ropper AH, Samuels MA, Klein JP, Prasad S. Adams and Victor's Principles of Neurology. 12th ed. McGraw-Hill. Ch. 29 — Disturbances of Cerebrospinal Fluid, Including Hydrocephalus, Pseudotumor Cerebri, and Low-Pressure Syndromes.
@@ -161,17 +194,17 @@ Which surgical procedure does UK consensus prefer for threatened vision in IIH?:
 [^2]: Davidson's 21e, Ch. 26; Mollan et al., JNNP 2018
 [^3]: Friedman et al., Neurology 2013; ICHD-3 7.1.1; Mollan et al., JNNP 2018
 [^4]: Mollan et al., JNNP 2018
-[^5]: Friedman et al., Neurology 2013; ICHD-3 7.1.1
-[^6]: Adams & Victor's Neurology 12e, Ch. 29; Thieme J Pediatr Neurol 2015 (history review)
-[^7]: Adams & Victor's Neurology 12e, Ch. 29; Friedman et al., Neurology 2013
-[^8]: Adams & Victor's Neurology 12e, Ch. 29
-[^9]: Adams & Victor's Neurology 12e, Ch. 29; Durcan et al., Arch Neurol 1988
-[^10]: Adams & Victor's Neurology 12e, Ch. 29; ICHD-3 7.1.1
-[^11]: Adams & Victor's Neurology 12e, Ch. 29; Farb et al., Neurology 2003; Mollan et al., JNNP 2018
-[^12]: Adams & Victor's Neurology 12e, Ch. 29; Jacobson et al., Neurology 1999; Libien et al., J Neurol Sci 2017
-[^13]: Adams & Victor's Neurology 12e, Ch. 29; Mollan et al., JNNP 2018
-[^14]: Adams & Victor's Neurology 12e, Ch. 29; Corbett et al., Arch Neurol 1982; Mollan et al., JNNP 2018
-[^15]: Adams & Victor's Neurology 12e, Ch. 29; Fisayo et al., Neurology 2016
-[^16]: Adams & Victor's Neurology 12e, Ch. 29; Sinclair et al., BMJ 2010; Mollan et al., JAMA Neurol 2021
-[^17]: Adams & Victor's Neurology 12e, Ch. 29; Nicholson et al., J Neurointerv Surg 2019; Mollan et al., JNNP 2018
-[^18]: Adams & Victor's Neurology 12e, Ch. 29; Mollan et al., JNNP 2018; MHRA Drug Safety Update 2024
+[^5]: Adams & Victor's Neurology 12e, Ch. 29; Thieme J Pediatr Neurol 2015 (history review)
+[^6]: Adams & Victor's Neurology 12e, Ch. 29; Friedman et al., Neurology 2013
+[^7]: Adams & Victor's Neurology 12e, Ch. 29
+[^8]: Adams & Victor's Neurology 12e, Ch. 29; Durcan et al., Arch Neurol 1988
+[^9]: Adams & Victor's Neurology 12e, Ch. 29; ICHD-3 7.1.1
+[^10]: Adams & Victor's Neurology 12e, Ch. 29; Farb et al., Neurology 2003; Mollan et al., JNNP 2018
+[^11]: Adams & Victor's Neurology 12e, Ch. 29; Jacobson et al., Neurology 1999; Libien et al., J Neurol Sci 2017
+[^12]: Adams & Victor's Neurology 12e, Ch. 29; Mollan et al., JNNP 2018
+[^13]: Adams & Victor's Neurology 12e, Ch. 29; Corbett et al., Arch Neurol 1982; Mollan et al., JNNP 2018
+[^14]: Adams & Victor's Neurology 12e, Ch. 29; Fisayo et al., Neurology 2016
+[^15]: Adams & Victor's Neurology 12e, Ch. 29; Sinclair et al., BMJ 2010; Mollan et al., JAMA Neurol 2021
+[^16]: Adams & Victor's Neurology 12e, Ch. 29; Nicholson et al., J Neurointerv Surg 2019; Mollan et al., JNNP 2018
+[^17]: Adams & Victor's Neurology 12e, Ch. 29; Mollan et al., JNNP 2018; MHRA Drug Safety Update 2024
+[^18]: Friedman et al., Neurology 2013; ICHD-3 7.1.1

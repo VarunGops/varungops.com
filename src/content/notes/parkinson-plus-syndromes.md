@@ -3,6 +3,7 @@ title: Parkinson-Plus Syndromes
 specialty: Neurology
 summary: "How to recognise the atypical parkinsonian syndromes — multiple system atrophy, progressive supranuclear palsy, corticobasal degeneration and dementia with Lewy bodies — in a patient labelled as Parkinson's disease, with their pathology, imaging signs and symptomatic management."
 checked: 2026-12
+aliases: ["Parkinson-plus syndromes", "Parkinson plus syndrome", "Atypical parkinsonism", "Multiple system atrophy", "MSA", "Shy-Drager syndrome", "PSP", "Steele-Richardson-Olszewski syndrome", "Corticobasal degeneration", "CBD", "Dementia with Lewy bodies", "DLB", "Lewy body dementia"]
 sources:
   - AMBOSS — Parkinson-plus syndromes (last updated 2022-06-09)
   - Wenning et al. — Movement Disorder Society criteria for MSA (2022)
@@ -25,6 +26,7 @@ draft: true
 **Common pitfall.** Escalating the levodopa dose because "the patient is not responding." A poor response to levodopa is a diagnostic finding, not an under-dosing problem — chasing it wastes months and worsens orthostatic hypotension. The other classic error is giving haloperidol to a hallucinating patient with dementia and parkinsonism, which can provoke a severe, potentially fatal sensitivity reaction.
 
 </aside>
+
 
 ## Snapshot
 Parkinson-plus syndromes — also called atypical parkinsonism — are neurodegenerative diseases that produce parkinsonism **plus** features that Parkinson disease does not show, at least not early. The parkinsonism comes from the same place (the basal ganglia), but the disease does not stop there: it spreads into cerebral cortex, cerebellum, midbrain, brainstem, or the central autonomic pathways, and the extra territory it takes is what names the syndrome. Four are covered here: **multiple system atrophy (MSA)**, **progressive supranuclear palsy (PSP)**, **corticobasal degeneration (CBD)** and **dementia with Lewy bodies (DLB)**.
@@ -107,6 +109,7 @@ The underlying Lewy pathology overlaps heavily (DLB more often carries coexistin
 
 </aside>
 
+
 Features, in a sequence that is more variable than in most other dementias. The 2017 consensus **core** clinical features are fluctuating cognition, recurrent visual hallucinations, REM sleep behavior disorder and parkinsonism; antipsychotic sensitivity is a **supportive** feature.[^8]
 - **Dementia** — see [Dementia](/notes/dementia/).
 - **Extrapyramidal motor symptoms** (parkinsonism).
@@ -121,6 +124,7 @@ Features, in a sequence that is more variable than in most other dementias. The 
 Antipsychotics can worsen motor features and trigger **severe sensitivity reactions** in DLB — profound rigidity and immobility — on top of the increased mortality that antipsychotics carry in any dementia. Treat hallucinations with an antipsychotic only if they are severely distressing or dangerous, never reflexively.[^9]
 
 </aside>
+
 
 ## Differential Diagnosis
 - Parkinson's Disease and Movement Disorders — asymmetric onset, resting pill-rolling tremor, **good and sustained levodopa response**, late falls, late dementia. The comparison that defines this whole note.
@@ -159,6 +163,7 @@ Diagnosis is **clinical** in all four. Imaging and other tests support; they do 
 
 </aside>
 
+
 ```mermaid
 flowchart TD
   A[Parkinsonism] --> B{Levodopa response?}
@@ -190,6 +195,7 @@ In the US, **midodrine** is licensed for symptomatic orthostatic hypotension and
 
 </aside>
 
+
 Also treat the bladder (urinary incontinence, retention) and erectile dysfunction on their own merits; see Autonomic Nervous System Disorders.
 
 ### DLB — three problems, treated separately
@@ -204,6 +210,7 @@ Also treat the bladder (urinary incontinence, retention) and erectile dysfunctio
 
 </aside>
 
+
 ### PSP and CBD
 Symptomatic only, and the yield is low. Levodopa occasionally helps PSP bradykinesia transiently. The high-value interventions are falls prevention, swallow assessment (aspiration pneumonia is the usual cause of death), and early conversations about goals of care.
 
@@ -216,6 +223,7 @@ Symptomatic only, and the yield is low. Levodopa occasionally helps PSP bradykin
 - Immobility, contractures, pressure injury and carer breakdown in all four.
 
 ## Clinical Pearls
+
 <aside class="callout callout-tip">
 <p class="callout-title">Tip</p>
 
@@ -228,22 +236,43 @@ Symptomatic only, and the yield is low. Levodopa occasionally helps PSP bradykin
 
 </aside>
 
-## Test Yourself
-#flashcards/neurology
 
-Why does levodopa work in Parkinson disease but fail in the Parkinson-plus syndromes?::Parkinson disease is a **presynaptic** lesion — nigral neurons die but the striatal target neurons and postsynaptic dopamine receptors are intact, so replacing the transmitter still produces an effect. In atypical parkinsonism the degeneration extends into the striatal and downstream network itself, so there is progressively less intact machinery for the dopamine to act on. A poor response is therefore diagnostic information, not an under-dosing problem.
+## Test yourself
 
-Alpha-synuclein aggregates cause Parkinson disease, DLB *and* MSA. What determines which of the three a patient gets?::The **address**, not the protein. Neuronal aggregates mainly in the substantia nigra and brainstem give Parkinson disease; widespread limbic and cortical neuronal aggregates (Lewy bodies) give DLB; aggregates in **oligodendrocytes** (glial cytoplasmic inclusions) give MSA — which is why MSA takes out whole systems (striatonigral, olivopontocerebellar, autonomic) at once rather than one nucleus.
+<details class="callout callout-question"><summary>Why does levodopa work in Parkinson disease but fail in the Parkinson-plus syndromes?</summary>
 
-Why is the gaze palsy of PSP called "supranuclear", and how do you demonstrate it at the bedside?::Because the oculomotor and trochlear nuclei and the extraocular muscles are intact — the lesion sits in the midbrain centers that command them. Passive head movement (oculocephalic/doll's-eye maneuver) still produces a fuller range of vertical eye movement even though voluntary downgaze is restricted (until late disease).
+Parkinson disease is a **presynaptic** lesion — nigral neurons die but the striatal target neurons and postsynaptic dopamine receptors are intact, so replacing the transmitter still produces an effect. In atypical parkinsonism the degeneration extends into the striatal and downstream network itself, so there is progressively less intact machinery for the dopamine to act on. A poor response is therefore diagnostic information, not an under-dosing problem.
 
-Hot cross bun sign:::A cruciform T2 hyperintensity in the pons seen in **multiple system atrophy** (mainly MSA-C; not specific), produced when pontine neurons and transverse pontocerebellar fibers degenerate while the vertically running corticospinal tracts are spared — the surviving tracts outline the cross.
+</details>
 
-Alien limb phenomenon:::Involuntary, seemingly purposeful movement of a limb (more than simple levitation) that may feel foreign to the patient — a **cortical** sign of **corticobasal syndrome**, accompanied by asymmetric rigidity, apraxia and cortical sensory loss.
 
-A patient develops parkinsonism, then dementia 18 months later. A second patient develops dementia and parkinsonism within the same six months. Similar pathology — different diagnosis. Why?::By the arbitrary but widely used **one-year rule**: dementia before or within one year of parkinsonism is **dementia with Lewy bodies**; dementia arising in established Parkinson disease is **Parkinson disease dementia**. The underlying Lewy pathology overlaps heavily; the rule exists to keep the two clinical populations separable.
+<details class="callout callout-question"><summary>Alpha-synuclein aggregates cause Parkinson disease, DLB and MSA. What determines which of the three a patient gets?</summary>
 
-Why is haloperidol dangerous in a hallucinating patient with dementia and parkinsonism?::Marked **antipsychotic sensitivity** in DLB means antipsychotics can provoke a severe reaction with profound rigidity and immobility — on top of the class-wide increased mortality in elderly patients with dementia-related psychosis. Treat hallucinations with an antipsychotic only when severely distressing or dangerous, and start with a cholinesterase inhibitor.
+The **address**, not the protein. Neuronal aggregates mainly in the substantia nigra and brainstem give Parkinson disease; widespread limbic and cortical neuronal aggregates (Lewy bodies) give DLB; aggregates in **oligodendrocytes** (glial cytoplasmic inclusions) give MSA — which is why MSA takes out whole systems (striatonigral, olivopontocerebellar, autonomic) at once rather than one nucleus.
+
+</details>
+
+
+<details class="callout callout-question"><summary>Why is the gaze palsy of PSP called &quot;supranuclear&quot;, and how do you demonstrate it at the bedside?</summary>
+
+Because the oculomotor and trochlear nuclei and the extraocular muscles are intact — the lesion sits in the midbrain centers that command them. Passive head movement (oculocephalic/doll's-eye maneuver) still produces a fuller range of vertical eye movement even though voluntary downgaze is restricted (until late disease).
+
+</details>
+
+
+<details class="callout callout-question"><summary>A patient develops parkinsonism, then dementia 18 months later. A second patient develops dementia and parkinsonism within the same six months. Similar pathology — different diagnosis. Why?</summary>
+
+By the arbitrary but widely used **one-year rule**: dementia before or within one year of parkinsonism is **dementia with Lewy bodies**; dementia arising in established Parkinson disease is **Parkinson disease dementia**. The underlying Lewy pathology overlaps heavily; the rule exists to keep the two clinical populations separable.
+
+</details>
+
+
+<details class="callout callout-question"><summary>Why is haloperidol dangerous in a hallucinating patient with dementia and parkinsonism?</summary>
+
+Marked **antipsychotic sensitivity** in DLB means antipsychotics can provoke a severe reaction with profound rigidity and immobility — on top of the class-wide increased mortality in elderly patients with dementia-related psychosis. Treat hallucinations with an antipsychotic only when severely distressing or dangerous, and start with a cholinesterase inhibitor.
+
+</details>
+
 
 <details class="callout callout-question"><summary>A 68-year-old is referred with a two-year history of &quot;Parkinson&#x27;s disease that isn&#x27;t responding to treatment.&quot; He has fallen backward six times in the past year, twice fracturing a wrist. His wife says he no longer looks at his food. Tremor is minimal; the neck is rigid and held erect. What is the diagnosis and what does the MRI show?</summary>
 
@@ -251,11 +280,13 @@ Why is haloperidol dangerous in a hallucinating patient with dementia and parkin
 
 </details>
 
+
 <details class="callout callout-question"><summary>A 61-year-old woman has 18 months of slowness and stiffness with almost no benefit from levodopa. She has fainted twice on standing, has urinary incontinence she is embarrassed about, and her speech has become slurred and scanning. Which single examination finding would most change your management today?</summary>
 
 A **lying-and-standing blood pressure**. The clinical picture is **multiple system atrophy** (parkinsonism plus autonomic failure plus cerebellar signs; MRI may show the hot cross bun sign and putaminal or pontocerebellar atrophy), and the autonomic failure is the part you can meaningfully treat. Confirming orthostatic hypotension starts a concrete ladder — compression stockings, salt and fluid, head-up tilt, then fludrocortisone or midodrine — while also warning you that pushing levodopa will make the hypotension worse.
 
 </details>
+
 
 <details class="callout callout-question"><summary>Two patients have parkinsonism plus dementia. One has fluctuating attention, vivid visual hallucinations of people in the room and acts out his dreams. The other has an asymmetric, stiff, clumsy right hand that he says &quot;isn&#x27;t mine.&quot; What separates them pathologically?</summary>
 
@@ -263,39 +294,28 @@ The first is **dementia with Lewy bodies** — an alpha-synucleinopathy with lim
 
 </details>
 
+
 <details class="callout callout-question"><summary>Why does the presence of early autonomic failure carry more diagnostic weight than the presence of autonomic failure at all?</summary>
 
 Because autonomic dysfunction eventually occurs in ordinary Parkinson disease too — constipation, urinary urgency and orthostatic drops are common late, and are worsened by dopaminergic drugs. What distinguishes the Parkinson-plus syndromes is that these features arrive **early**, alongside or before the motor disorder, because the disease attacks several systems simultaneously rather than spreading out from one nucleus. Across this whole group, timing is the information.
 
 </details>
 
+
+### Facts to remember
+
+Hot cross bun sign:::A cruciform T2 hyperintensity in the pons seen in **multiple system atrophy** (mainly MSA-C; not specific), produced when pontine neurons and transverse pontocerebellar fibers degenerate while the vertically running corticospinal tracts are spared — the surviving tracts outline the cross.
+
+Alien limb phenomenon:::Involuntary, seemingly purposeful movement of a limb (more than simple levitation) that may feel foreign to the patient — a **cortical** sign of **corticobasal syndrome**, accompanied by asymmetric rigidity, apraxia and cortical sensory loss.
+
 ## See also
 - **Differential:**
-  - Parkinson's Disease and Movement Disorders — the levodopa-responsive disease these are defined against.
   - [Dementia](/notes/dementia/) — DLB sits inside the dementia differential as well as this one.
-  - Hydrocephalus — normal-pressure hydrocephalus, the treatable gait-and-cognition mimic.
-  - Prion Diseases — when the decline is measured in weeks.
   - [Huntington's Disease](/notes/huntingtons-disease/) — akinetic-rigid Westphal variant in the young.
-  - Hereditary Ataxia — for cerebellar-predominant MSA.
-  - Stroke and TIA — vascular parkinsonism.
-  - Motor Neurone Disease — the overlapping frontotemporal spectrum.
-- **Clinical features & syndromes:**
-  - Autonomic Nervous System Disorders — the dysautonomia of MSA in detail.
-  - Neuro-ophthalmology and Eye Movement Disorders — supranuclear versus nuclear gaze palsy.
-  - Sleep Disorders — REM sleep behavior disorder as an early DLB marker.
-  - Approach to Gait Disorders Imbalance and Falls — the falls that open PSP.
-  - Approach to Syncope — orthostatic syncope in MSA.
 - **Investigations & examination:**
-  - Neurological Examination and Localization — where each "plus" feature localizes.
   - [Brain-stem Syndromes and Cranial Nerve Disorders](/notes/brain-stem-syndromes-and-cranial-nerve-disorders/) — midbrain and pontine anatomy behind the imaging signs.
 - **Management & procedures:**
   - [Functional Neurosurgery](/notes/functional-neurosurgery/) — why deep brain stimulation is offered in Parkinson disease but not here.
-  - Adverse Drug Reactions and Interactions — drug-induced parkinsonism, and the antipsychotic hazard in DLB.
-- **Underlying anatomy / physiology / pathology:**
-  - Autonomic Nervous System - Physiology — the pathways that fail in MSA.
-  - Neurotransmitters and Neuromodulators — nigrostriatal dopamine and the limits of replacement.
-  - Nervous Tissue (Histology) — neurons versus oligodendrocytes, the distinction that separates DLB from MSA.
-
 ## Updates
 - **2026-09-06** — note created from AMBOSS "Parkinson-plus syndromes" (source last updated 2022-06-09).
 - **2026-12** — Checked against the 2022 MDS MSA criteria, 2017 MDS PSP criteria, 2013 CBD criteria, the 2017 DLB consensus criteria, NICE NG97/NG71 and US/UK drug labelling. Biomarker tier, PSP phenotypes, MSA-P/MSA-C subtyping, corticobasal syndrome versus CBD, DLB frequency, orthostatic-hypotension drug licensing, and DLB drug sequencing updated.

@@ -1,18 +1,32 @@
 ---
-import { getCollection } from 'astro:content';
+import { getCollection, render } from 'astro:content';
 import { publishedNotes } from '../../lib/content.js';
+import { finderFor, minutes, plain } from '../../lib/notes.js';
+import finder from '../../content/finder.json';
 const posts = (await getCollection('writing', e => !e.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
 const notes = await publishedNotes();
 const bySpecialty = Object.entries(notes.reduce((m, n) => ((m[n.data.specialty] ??= []).push(n), m), {} as Record<string, typeof notes>)).sort(([a], [b]) => a.localeCompare(b));
+const seeing = finderFor(finder, await Promise.all(notes.map(async n => ({ id: n.id, headings: (await render(n)).headings }))));
 ---
 {posts.length > 0 && <ul class="items">
   {posts.map(p => <li><span class="when">{p.data.date.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' })}</span><strong><a class="entry" href={`/writing/${p.id}/`}>{p.data.title}</a></strong><p>{p.data.summary}</p></li>)}
 </ul>}
-{notes.length > 0 && <>
+{notes.length > 0 && <section class="notes-list" data-notes-list>
   <h2 class="part">Notes from my study vault</h2>
   <p>Neuroscience notes I keep while learning, each checked against current guidance before it is published here.</p>
-  {bySpecialty.map(([spec, list]) => <>
+  <div class="note-search" hidden>
+    <label for="note-search">Find a note</label>
+    <input id="note-search" type="search" autocomplete="off" spellcheck="false" placeholder="A condition or a symptom" />
+    <p class="note-count" role="status"></p>
+  </div>
+  {seeing.length > 0 && <div data-group>
+    <h3 class="notes-spec">What are you seeing?</h3>
+    <ul class="seeing">{seeing.map(s => <li data-find={plain([s.symptom, ...s.to.map(t => t.label)].join(' '))}><span>{s.symptom}</span><span class="seeing-to">{s.to.map(t => <a href={t.href}>{t.label}</a>)}</span></li>)}</ul>
+    <p class="small seeing-note">These lead to my notes on possible causes. They are not a full differential.</p>
+  </div>}
+  {bySpecialty.map(([spec, list]) => <div data-group>
     <h3 class="notes-spec">{spec}</h3>
-    <ul class="items">{list.map(n => <li><strong><a class="entry" href={`/notes/${n.id}/`}>{n.data.title}</a></strong><p>{n.data.summary}</p></li>)}</ul>
-  </>)}
-</>}
+    <ul class="items">{list.map(n => <li data-find={plain([n.data.title, ...n.data.aliases].join(' '))}><strong><a class="entry" href={`/notes/${n.id}/`}>{n.data.title}</a></strong><p>{n.data.summary}</p><p class="read-time">{minutes(n.body ?? '')} min read</p></li>)}</ul>
+  </div>)}
+</section>}
+<script>import { noteSearch } from '../../client/notes.js'; noteSearch();</script>

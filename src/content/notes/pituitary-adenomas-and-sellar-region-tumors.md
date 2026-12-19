@@ -3,6 +3,7 @@ title: Pituitary Adenomas and Sellar Region Tumors
 specialty: Neurosurgery
 summary: "A neurosurgical overview of pituitary adenomas (now termed pituitary neuroendocrine tumors) and other sellar lesions: classification, mass effect, pituitary apoplexy, transsphenoidal surgery and its complications, craniopharyngioma and Rathke's cleft cyst."
 checked: 2026-12
+aliases: ["Pituitary Adenoma", "Pituitary Adenomas", "Pituitary Tumour", "Pituitary Tumours", "Pituitary Macroadenoma", "Pituitary Microadenoma", "Sellar Tumours", "Sellar Region Tumours", "Pituitary Apoplexy", "Craniopharyngioma", "Rathke Cleft Cyst", "Rathke's Cleft Cyst", "Transsphenoidal Surgery", "Non-functioning Pituitary Adenoma", "Functioning Pituitary Adenoma", "Invasive Pituitary Adenoma", "Pituitary Adenomas and Sellar Region Tumours", "Pituitary Tumor", "Pituitary Tumors", "Sellar Tumors", "Sellar Region Tumors", "PitNET", "Pituitary Neuroendocrine Tumor"]
 sources:
   - Greenberg MS. Handbook of Neurosurgery. Thieme.
   - "Textbook of Focused Neurosurgery, 1st ed. 2017"
@@ -29,6 +30,7 @@ The neurosurgical approach to **pituitary adenomas** (micro- vs macroadenoma; fu
 
 </aside>
 
+
 ## Key concepts
 - **Most pituitary tumors are benign adenomas arising from the anterior pituitary (adenohypophysis).** Neurohypophyseal tumors are rare.[^1] [^2]
 - Present most commonly due to **hormonal effects** (hyperprolactinemia, Cushing's syndrome, acromegaly), **mass effect** (most commonly **bitemporal hemianopsia** from compression of the optic chiasm), as an **incidental finding**, or infrequently with **pituitary apoplexy**.[^1]
@@ -41,6 +43,7 @@ The neurosurgical approach to **pituitary adenomas** (micro- vs macroadenoma; fu
 The 5th-edition WHO classification of endocrine tumors names these lesions **pituitary neuroendocrine tumors (PitNETs)**, listed as "PitNET/pituitary adenoma", and classifies them by **transcription-factor lineage** on immunohistochemistry: **PIT1** (somatotroph, lactotroph, mammosomatotroph, thyrotroph and related plurihormonal types), **TPIT** (corticotroph) and **SF1** (gonadotroph), plus tumors without a distinct lineage (null cell and plurihormonal). **"Pituitary carcinoma" is replaced by "metastatic PitNET."**[^4] [^5] The older "adenoma" vocabulary is kept below because it remains in clinical and textbook use.
 
 </aside>
+
 
 ## Classification by size
 | Term | Definition |
@@ -61,6 +64,7 @@ In community prevalence studies, **prolactinomas are the most common subtype (57
 
 </aside>
 
+
 | Functioning subtype | Hormone | Clinical syndrome | First-line management (see Endocrinology note) |
 |---|---|---|---|
 | **Prolactinoma** (most common secretory adenoma) | PRL | **Amenorrhea–galactorrhea (Forbes–Albright)** syndrome in women; impotence/↓ libido in men; infertility, bone loss | **Dopamine agonist (cabergoline preferred; bromocriptine an alternative)**; surgery is an option in selected patients [^1] [^14] · Prolactinoma and Hyperprolactinemia |
@@ -77,6 +81,7 @@ Underproduction from compression of the normal pituitary is **more common with n
 
 </aside>
 
+
 ## Mass effect
 - **Optic chiasm**: classically produces **bitemporal hemianopsia**; may also reduce visual acuity. (Compression where the optic nerve joins the chiasm gives a junctional scotoma — a central scotoma in one eye with a superotemporal defect in the other; with a pre-fixed chiasm, optic-tract compression gives a homonymous hemianopia.)[^1] [^2]
 - **Third ventricle** involvement may produce **obstructive hydrocephalus**.[^1]
@@ -86,6 +91,7 @@ Underproduction from compression of the normal pituitary is **more common with n
 - **Diabetes insipidus is almost never seen pre-operatively** with pituitary adenomas (except possibly with apoplexy); if present, seek another cause (e.g. craniopharyngioma, autoimmune hypophysitis, hypothalamic glioma, suprasellar germ cell tumor).[^1] [^2] [^19]
 
 ## Pituitary apoplexy (emergency)
+
 <aside class="callout callout-danger">
 <p class="callout-title">Pituitary apoplexy</p>
 
@@ -98,6 +104,7 @@ A clinical syndrome in which **hemorrhage and/or infarction** of a pituitary tum
 **Epidemiology**: apoplexy complicates **2–12% of pituitary adenomas**, especially non-functioning tumors, with a UK prevalence of 6.2 per 100,000. About **80% of patients have no previously known pituitary disease**, so apoplexy is often the first presentation.[^24] [^8] [^22] Follow-up: endocrine and visual reassessment at 4–6 weeks, then 6–12-monthly review for hormone replacement and tumor regrowth.[^22]
 
 </aside>
+
 
 ## Invasive and aggressive pituitary tumors
 - **Invasion of the cavernous sinus or skull base is common in macroadenomas and does not by itself make a tumor aggressive.** A small subset of tumors fail standard treatment and recur repeatedly (**aggressive pituitary tumors**), and rarely metastasize; these need a multidisciplinary expert team.[^12]
@@ -113,6 +120,7 @@ A clinical syndrome in which **hemorrhage and/or infarction** of a pituitary tum
 - **PRL levels**: a serum prolactin **above 250 µg/L (ng/mL) strongly suggests a prolactinoma**, but some drugs (e.g. risperidone, metoclopramide) can raise prolactin above 200 µg/L without a tumor.[^26] [^14] With a **non-functioning macroadenoma**, stalk compression ("disconnection hyperprolactinemia") rarely pushes prolactin above **2,000 mU/L (about 94 µg/L)**, so a large tumor with only a modest rise favors a non-functioning tumor.[^27] (Beware the **"hook effect"** — a giant prolactinoma with a very high PRL may give a falsely low result; ask the laboratory to repeat the assay on **diluted serum**.[^1] [^28])
 
 ## Transsphenoidal surgery
+
 <aside class="callout callout-tip">
 <p class="callout-title">Surgical indications for hormonally inactive macroadenomas</p>
 
@@ -122,6 +130,7 @@ A clinical syndrome in which **hemorrhage and/or infarction** of a pituitary tum
 4. Obtaining tissue for diagnosis.[^1]
 
 </aside>
+
 
 - **Approach**: the **transsphenoidal** route (endonasal submucosal transseptal, sublabial transseptal, or **endoscopic endonasal transsphenoidal**) is the **procedure of choice** — an extra-arachnoid approach with no brain retraction, suited to **tumors without significant lateral extension beyond the confines of the sella**.[^2]
 - **Transcranial** (pterional/subfrontal/subtemporal) approaches are kept for: a large suprasellar mass above a barely enlarged sella and pinched by the diaphragma sellae (a "cottage loaf" tumor); extension into the middle fossa that is bigger than the intrasellar part; additional pathology that makes the transsphenoidal route unsafe (e.g. a parasellar aneurysm); or recurrence of a fibrous tumor.[^2]
@@ -138,6 +147,7 @@ A clinical syndrome in which **hemorrhage and/or infarction** of a pituitary tum
 **Water balance**: **delayed hyponatremia** (usually SIADH-type) is common, classically around **days 5–7** after surgery and affecting 18% of patients in one series of 344; the full **"triphasic response"** (DI → SIADH → permanent DI) is uncommon (about 1–2% in that series).[^30] See Diabetes Insipidus. Because an SIADH-like phase can follow early DI, antidiuretic therapy should be given cautiously (short-acting, as needed) to avoid iatrogenic water overload, with close sodium monitoring.[^1] [^30]
 
 </aside>
+
 
 - **Hormone replacement**: patients with known adrenal insufficiency need stress-dose glucocorticoid before surgery and tapering doses afterwards until the axis can be retested; all pituitary axes should be retested from about **6 weeks** after surgery. The first-line test is an 8–9 am serum cortisol (< 3 µg/dL [≈ 83 nmol/L] indicates adrenal insufficiency; > 15 µg/dL [≈ 414 nmol/L] makes it unlikely), with an ACTH (cosyntropin) stimulation test for values in between. Maintenance hydrocortisone is usually 15–20 mg/day. ⚠️ **Assess for, or empirically cover, adrenal insufficiency before starting thyroid hormone** — levothyroxine given first can precipitate adrenal crisis. Glucocorticoid replacement can also unmask partial DI.[^31] [^1] See Adrenal Insufficiency (Addison's Disease).
 
@@ -173,24 +183,9 @@ A clinical syndrome in which **hemorrhage and/or infarction** of a pituitary tum
 
 </aside>
 
+
 ## Differential diagnosis of a sellar mass
 Beyond pituitary adenoma/metastatic PitNET: **craniopharyngioma**, germ-cell tumor, hypothalamic/optic-nerve glioma, **meningioma** (tuberculum sellae — see [Meningioma](/notes/meningioma/)), chordoma; **Rathke's cleft cyst**, arachnoid/dermoid/epidermoid cyst, empty sella; metastases; inflammatory (abscess, **lymphocytic hypophysitis**, sarcoidosis, Langerhans histiocytosis); and **vascular lesions — a saccular aneurysm** (ICA, Acom or basilar tip) must be excluded.[^2]
-
-## Flashcards
-#flashcards/neurosurgery
-How are pituitary adenomas classified by size?::**Microadenoma < 1 cm**; **macroadenoma ≥ 1 cm** diameter.[^1] [^6]
-
-What visual field defect classically results from a pituitary macroadenoma compressing the optic chiasm?::**Bitemporal hemianopsia**.[^1] [^2]
-
-What is the first-line treatment of a **prolactinoma**, and why is it unique among pituitary tumors?::A **dopamine agonist (cabergoline preferred)** — the prolactinoma is the **one pituitary tumor for which medical therapy is the usual first-line treatment**; surgery is an alternative first-line option in selected well-circumscribed tumors.[^1] [^14]
-
-Define **pituitary apoplexy** and its emergency management.::Sudden expansion of a sellar tumor from hemorrhage/infarction causing headache ± visual loss, ocular palsy or reduced consciousness; give **hydrocortisone** (e.g. 100–200 mg IV then 2–4 mg/h), urgent MRI, joint neurosurgical/endocrine care; **surgery for severely reduced acuity, severe persistent/deteriorating field defects or falling consciousness**, otherwise conservative with close monitoring.[^22] [^23]
-
-List the key complications of transsphenoidal pituitary surgery.::**CSF rhinorrhea/fistula (CSF leak), diabetes insipidus, delayed hyponatremia (SIADH)**, hypopituitarism (Addisonian crisis, hypothyroidism), secondary empty sella, meningitis, and (rare) ICA injury.[^2] [^1] [^30]
-
-Which sellar tumor is bimodal (peds + adult), calcifies, and arises from Rathke's pouch remnants?::**Adamantinomatous craniopharyngioma** — 30–50% diagnosed in childhood (peaks 5–15 and 45–60 years), calcified in ~90% of children / ~40% of adults, with solid + cystic (cholesterol-crystal) components.[^19] [^34]
-
-Which pituitary adenoma subtype is most common in the community, and which are rare?::**Prolactinoma** (57–66%), then non-functioning (15–28%), GH (11–13%) and ACTH (2–6%); **TSH-secreting tumors are rare (0.5–3%)**.[^8] [^9] [^41]
 
 ## Sources
 - Greenberg MS. Handbook of Neurosurgery. Thieme. (§21.1 Tumours of the sellar region; §21.2.9 Pituitary tumours — micro/macroadenoma, functional vs non-functional, mass effect, pituitary apoplexy [Table 21-37 Hardy/Wilson invasion grades], imaging, surgical indications & management, prolactin levels, transsphenoidal route, hormone replacement; §21.2.10 Craniopharyngioma; §21.2.11 Rathke's cleft cyst [Table 21-49 CP vs RCC].)
@@ -202,13 +197,52 @@ Which pituitary adenoma subtype is most common in the community, and which are r
 - Ezzat S et al. Cancer 2004;101:613–9. Daly AF et al. JCEM 2006;91:4769–75. Fernandez A et al. Clin Endocrinol 2010;72:377–82. CBTRUS Statistical Report 2015–2019.
 - Müller HL et al. Craniopharyngioma. Nat Rev Dis Primers 2019;5:75. Brastianos PK et al. NEJM 2023. Larkin S et al. Rathke's cleft cyst. Handb Clin Neurol 2014;124:255–69. Barber SM et al. J Clin Med 2014;3:1199–219. Micko ASG et al. J Neurosurg 2015;122:803–11.
 
+## Test yourself
+
+<details class="callout callout-question"><summary>How are pituitary adenomas classified by size?</summary>
+
+**Microadenoma < 1 cm**; **macroadenoma ≥ 1 cm** diameter.[^1] [^6]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What visual field defect classically results from a pituitary macroadenoma compressing the optic chiasm?</summary>
+
+**Bitemporal hemianopsia**.[^1] [^2]
+
+</details>
+
+
+<details class="callout callout-question"><summary>What is the first-line treatment of a prolactinoma, and why is it unique among pituitary tumors?</summary>
+
+A **dopamine agonist (cabergoline preferred)** — the prolactinoma is the **one pituitary tumor for which medical therapy is the usual first-line treatment**; surgery is an alternative first-line option in selected well-circumscribed tumors.[^1] [^14]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Which sellar tumor is bimodal (peds + adult), calcifies, and arises from Rathke&#x27;s pouch remnants?</summary>
+
+**Adamantinomatous craniopharyngioma** — 30–50% diagnosed in childhood (peaks 5–15 and 45–60 years), calcified in ~90% of children / ~40% of adults, with solid + cystic (cholesterol-crystal) components.[^19] [^34]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Which pituitary adenoma subtype is most common in the community, and which are rare?</summary>
+
+**Prolactinoma** (57–66%), then non-functioning (15–28%), GH (11–13%) and ACTH (2–6%); **TSH-secreting tumors are rare (0.5–3%)**.[^8] [^9] [^41]
+
+</details>
+
+
+### Facts to remember
+
+Define **pituitary apoplexy** and its emergency management.::Sudden expansion of a sellar tumor from hemorrhage/infarction causing headache ± visual loss, ocular palsy or reduced consciousness; give **hydrocortisone** (e.g. 100–200 mg IV then 2–4 mg/h), urgent MRI, joint neurosurgical/endocrine care; **surgery for severely reduced acuity, severe persistent/deteriorating field defects or falling consciousness**, otherwise conservative with close monitoring.[^22] [^23]
+
+List the key complications of transsphenoidal pituitary surgery.::**CSF rhinorrhea/fistula (CSF leak), diabetes insipidus, delayed hyponatremia (SIADH)**, hypopituitarism (Addisonian crisis, hypothyroidism), secondary empty sella, meningitis, and (rare) ICA injury.[^2] [^1] [^30]
+
 ## See also
 - **Differential:** [Meningioma](/notes/meningioma/) — tuberculum-sellae meningioma as a sellar mimic.
-- **Complications & sequelae:** Diabetes Insipidus — post-operative DI / triphasic response; Adrenal Insufficiency (Addison's Disease) — post-op hypoadrenalism and replacement order; Pituitary Tumor and Hypopituitarism — mass-effect hypopituitarism.
-- **Causes & risk factors:** Multiple Endocrine Neoplasia (MEN) Syndromes — MEN-associated pituitary tumors.
-- **Investigations:** Neuroimaging in Neurosurgery — sellar MRI and the posterior-pituitary bright spot.
-- **Management & procedures:** Prolactinoma and Hyperprolactinemia — dopamine-agonist first-line therapy; Acromegaly — GH-excess medical/surgical management; Cushing's Syndrome — ACTH-dependent hypercortisolism work-up; Principles of Neurosurgical Operations — transsphenoidal/transcranial operative principles; [Radiation Neurosurgery: Radiotherapy and Stereotactic Radiosurgery](/notes/radiation-neurosurgery/) — fractionated SRT for adenomas.
-- **Related & same-system:** Intracranial Tumors: Classification and Approach — sellar-region tumor category; Posterior Fossa and Pediatric Brain Tumors — craniopharyngioma in the pediatric context; Brain Tumors — Neurology overview.
+- **Management & procedures:** [Radiation Neurosurgery: Radiotherapy and Stereotactic Radiosurgery](/notes/radiation-neurosurgery/) — fractionated SRT for adenomas.
 
 [^1]: Greenberg Handbook of Neurosurgery, §21.2
 [^2]: Focused Neurosurgery, Ch. 17

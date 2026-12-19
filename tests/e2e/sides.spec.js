@@ -1,3 +1,4 @@
+import { readdirSync, readFileSync } from 'node:fs';
 import { test, expect } from '@playwright/test';
 import { credited } from './credited.js';
 
@@ -64,6 +65,7 @@ test('a research entry opens from the Research page and leads back to it', async
 
 test('Writing has no page while there is nothing written', async ({ page, request }) => {
   test.skip(drafts, 'a drafts preview shows the empty page, to see its art');
+  test.skip(readdirSync('src/content/notes').some(f => /^draft: false$/m.test(readFileSync(`src/content/notes/${f}`, 'utf8'))), 'a note is published, so Writing is open');
   expect((await request.get('/writing/')).status()).toBe(404);
   await page.goto('/');
   await expect(page.locator('[data-label="Writing"] a')).toHaveCount(0);
