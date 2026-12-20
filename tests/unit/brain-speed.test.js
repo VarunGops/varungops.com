@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { FIBRE_CORNERS } from '../../src/stage/gl.js';
 import { GLOW_CUT } from '../../src/stage/clock.js';
 import { createPacer } from '../../src/stage/pacer.js';
-import { glowBox } from '../../src/stage/brain.js';
+import { glowBox, stageFrame, smoothField } from '../../src/stage/brain.js';
 
 // The home page dropped most of its frames on a large Retina screen. Two things did it: a fragment shader that wrote
 // gl_FragDepth (which switches off the GPU's early depth rejection for half a million overlapping fibre strips), and
@@ -15,10 +15,6 @@ describe('the brain stays fast', () => {
 
   // Without the gl_FragDepth write, multisampling resolves fibre overlaps per sample and the strands blur into each
   // other. With multisampling off, each pixel goes to one fibre whole, which is how the strands looked before.
-  it('the stage draws without multisampling, so overlapping strands stay crisp', () => {
-    expect(src).toMatch(/getContext\('webgl2', \{[^}]*antialias: false/);
-  });
-
   it('cuts each fibre strip into a core with a halo band either side, in strip order', () => {
     expect(FIBRE_CORNERS.length).toBe(16);
     const ys = []; for (let i = 1; i < 16; i += 2) ys.push(FIBRE_CORNERS[i]);
@@ -46,6 +42,32 @@ describe('the glow buffer', () => {
   it('never reaches past the stage', () => {
     const b = glowBox({ ...G, box: [-50, -20, 1600, 2000] });
     expect(b.x).toBe(0); expect(b.y).toBe(0); expect(b.bw).toBe(1440); expect(b.bh).toBe(1800);
+  });
+});
+
+// The brain's edges were drawn as bare stair-steps: it was the one piece of anatomy without multisampling, and its canvas
+// spread a capped number of pixels over the whole width of the window, most of it empty.
+describe('the brain is drawn sharply', () => {
+  it('asks for smoothed edges', () => { expect(readFileSync('src/stage/brain.js', 'utf8')).toMatch(/getContext\('webgl2', \{[^}]*antialias: true/); });
+  it('reaches full Retina detail on a laptop, and well past the old 1.04 on a large window', () => {
+    expect(stageFrame({ W: 1440, H: 900, fieldH: 1827, k: 3.62, cx: 720, dpr: 2 }).sc).toBe(2);
+    expect(stageFrame({ W: 2560, H: 1300, fieldH: 2539, k: 4.6, cx: 1280, dpr: 2 }).sc).toBeGreaterThan(1.18);
+  });
+  it('draws a plain screen a little larger than it is shown', () => { expect(stageFrame({ W: 1920, H: 1080, fieldH: 2147, k: 4.35, cx: 960, dpr: 1 }).sc).toBe(1.5); });
+  it('evens out a field over the mesh without moving its level', () => {
+    const idx = [0, 1, 2, 1, 3, 2], flat = smoothField(new Int8Array([4, 4, 4, 4]), idx, 5), v = smoothField(new Int8Array([0, 9, 0, 0]), idx, 4);
+    expect([...flat]).toEqual([4, 4, 4, 4]);
+    expect(Math.max(...v) - Math.min(...v)).toBeLessThan(2); expect(Math.min(...v)).toBeGreaterThanOrEqual(0); expect(Math.max(...v)).toBeLessThan(9);
+  });
+  it('keeps the same pixel budget', () => {
+    for (const [W, fieldH, k] of [[1440, 1827, 3.62], [2560, 2539, 4.6], [3840, 3600, 4.6], [390, 1673, 2.01]]) {
+      const f = stageFrame({ W, H: W / 1.6, fieldH, k, cx: W / 2, dpr: 3 }); expect(f.w * fieldH * f.sc * f.sc).toBeLessThanOrEqual(7.01e6);
+    }
+  });
+  it('holds the whole brain, centred, and stays on the page', () => {
+    const f = stageFrame({ W: 2560, H: 1300, fieldH: 2539, k: 4.6, cx: 1280, dpr: 2 });
+    expect(f.x).toBeLessThan(1280 - 112 * 4.6); expect(f.x + f.w).toBeGreaterThan(1280 + 112 * 4.6);
+    const s = stageFrame({ W: 390, H: 844, fieldH: 1673, k: 2.01, cx: 195, dpr: 3 }); expect(s.x).toBe(0); expect(s.w).toBe(390);
   });
 });
 

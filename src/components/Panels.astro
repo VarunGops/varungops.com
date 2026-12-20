@@ -1,0 +1,55 @@
+---
+/* The panels that open from the brain on the home page (src/stage/explore.js). Each stands for one page: the region that
+   opens it and what that region does, the page's own anatomy, and a small readout worked out from the page's content. */
+import { readFileSync } from 'node:fs';
+import { ordered, publishedNotes } from '../lib/content.js';
+import { render } from 'astro:content';
+import { finderFor } from '../lib/notes.js';
+import finder from '../content/finder.json';
+import { STOPS } from '../lib/stops.js';
+import { timeline, tally, course, referenceCount } from '../lib/panels.js';
+interface Props { open: string[] }
+const posts = await ordered('experience'), t = timeline(posts.map(p => p.data)), research = tally((await ordered('research')).map(r => r.data));
+const notes = await publishedNotes(), heads = await Promise.all(notes.map(async n => ({ id: n.id, headings: (await render(n)).headings })));
+const figures = [['notes', notes.length], ['symptoms', finderFor(finder, heads).length], ['references', referenceCount(notes.map(n => n.rendered?.html || ''))]];
+const mres = course(readFileSync('src/content/now.md', 'utf8'));
+const month = (m: string) => new Date(m + '-01').toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+const pc = (v: number) => +(v * 100).toFixed(2) + '%';
+const P = [
+  { id: 'clinical-experience', side: 'right', c: '#4d9dff', region: 'Frontal lobe', does: 'Planning and movement', say: 'Wards, theatres and intensive care.' },
+  { id: 'research', side: 'left', c: '#ffcc38', region: 'Parietal lobe', does: 'Bringing the senses together', say: 'Clinical questions, and better ways of doing things.' },
+  { id: 'writing', side: 'right', c: '#38ff85', region: 'Temporal lobe', does: 'Memory and language', say: 'Neuroscience notes, each checked against its sources.' },
+  { id: 'now', side: 'left', c: '#ff5c74', region: 'Occipital lobe', does: 'Vision', say: 'What I’m looking at this year: an MRes at the University of Liverpool.' },
+  { id: 'teaching', side: 'left', c: '#b873ff', region: 'Cerebellum', does: 'Learning a skill', say: 'From peer mentoring to simulation.' },
+  { id: 'life', side: 'right', c: '#ff9438', region: 'Brainstem', does: 'Breathing', say: 'Football, skating, music and cooking.' },
+  { id: 'collaborate', side: 'right', c: '#eaeaf5', region: 'Spinal cord', does: 'Carrying messages out', say: 'Tell me what you’re working on.' },
+].filter(p => Astro.props.open.includes(p.id)).map(p => ({ ...p, stop: STOPS.find(s => s.id === p.id)! }));
+---
+<div class="explore" data-explore>
+  <div class="explore-glow" aria-hidden="true"></div>
+  <canvas class="explore-fx" aria-hidden="true" hidden></canvas>
+  <svg class="explore-lead" aria-hidden="true"><path pathLength="1" /><circle r="3.5" /></svg>
+  {P.map(p => (
+    <section class="panel" data-page={p.id} data-side={p.side} style={`--c:${p.c}`} aria-labelledby={`panel-${p.id}`}>
+      <img class="panel-art" data-src={`/still/${p.stop.art}.webp`} alt="" />
+      <span class="panel-sheen" aria-hidden="true"></span>
+      <button class="panel-shut" type="button" aria-label="Close"></button>
+      <p class="panel-region">{p.region} · {p.does}</p>
+      <h2 id={`panel-${p.id}`}>{p.stop.label}</h2>
+      <p class="panel-say">{p.say}</p>
+      {p.id === 'clinical-experience' && <div class="r-line" role="img" aria-label={`Posts from ${t.from} to ${t.to}: ${t.bars.map(b => b.label).join(', ')}, and ${t.marks.length} observerships`}>
+        {t.bars.map(b => <div class="r-row"><span style={b.a > .55 ? `right:${pc(1 - b.b)}` : `left:${pc(b.a)}`}>{b.label}</span><i style={`left:${pc(b.a)};width:${pc(b.b - b.a)}`}></i></div>)}
+        {t.marks.length > 0 && <div class="r-row"><span style={`right:${pc(1 - t.marks.at(-1)!.b)}`}>Observerships</span>{t.marks.map(b => <i class="mark" style={`left:${pc(b.a)};width:${pc(b.b - b.a)}`}></i>)}</div>}
+        <div class="r-ends"><span>{t.from}</span><span>{t.to}</span></div>
+      </div>}
+      {p.id === 'writing' && <dl class="r-count">{figures.map(([k, n]) => <div><dd data-count={n}>{n}</dd><dt>{k}</dt></div>)}</dl>}
+      {p.id === 'research' && <ul class="r-dots">{research.map(([k, n]) => <li><span>{k}</span><b>{n}</b>{Array.from({ length: n as number }, () => <i class:list={{ ring: k === 'In progress' }}></i>)}</li>)}</ul>}
+      {p.id === 'now' && mres && <div class="r-course" data-start={mres.start} data-end={mres.end}><div><i></i></div><div class="r-ends"><span>{month(mres.start)}</span><span>{month(mres.end)}</span></div></div>}
+      {p.id === 'teaching' && <ul class="r-tags">{['Medical students', 'Interns', 'Junior doctors', 'Nurses', 'Allied health'].map(x => <li>{x}</li>)}</ul>}
+      {p.id === 'life' && <svg class="r-wave" viewBox="0 0 274 44" aria-hidden="true"><path pathLength="1" d="M0 22C22-6 46-6 68 22S114 50 137 22 183-6 205 22 251 50 274 22" /></svg>}
+      {p.id === 'collaborate' && <svg class="r-wave" viewBox="0 0 274 44" aria-hidden="true"><path pathLength="1" d="M0 24H96l9-14 14 28 9-14H274" /></svg>}
+      <a class="panel-go" href={p.stop.path}>Read more <span aria-hidden="true">→</span><span class="sr"> about {p.stop.label}</span></a>
+    </section>
+  ))}
+  <p class="explore-hint" aria-hidden="true"><span class="hint-point">Point at a part of the brain</span><span class="hint-tap">Tap a part of the brain</span></p>
+</div>

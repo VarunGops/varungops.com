@@ -1,9 +1,10 @@
 /* The home stage: lays the brain, the smoke and the heart onto the page and runs the one heartbeat clock they share. */
 import { loadAll, loadPart } from './data.js';
-import { prepareBrain, prepareTracts, createBrain, SDF_W, SDF_H } from './brain.js';
+import { prepareBrain, prepareTracts, createBrain, stageFrame, SDF_W, SDF_H } from './brain.js';
 import { createPacer } from './pacer.js';
 import { createSmoke } from './smoke.js';
 import { createHeart } from './heart.js';
+import { createExplorer } from './explore.js';
 import { T, SPEED, BURST_DELAY, beat, glow } from './clock.js';
 import { straightFrom, ZC } from './cord.js';
 
@@ -29,7 +30,7 @@ const home = $('#home'), nameEl = $('.name'), mainEl = $('main'), stageC = $('#s
 const heartEl = $('#heart'), track = $('.track'), spine = $('.spine');
 
 let brain = null, smoke = null, heart = null, geom = null, arrive = 5 / SPEED, stageDrawn = false, heartDrawn = false;
-let prep = null, data = null, pacer = null, lastFrame = 0;
+let explorer = null, prep = null, data = null, pacer = null, lastFrame = 0;
 const lost = new Set();                 // canvases whose WebGL context the browser has taken away
 
 function layout() {
@@ -37,14 +38,15 @@ function layout() {
   const W = mainEl.offsetWidth, H = home.offsetHeight;
   const k = Math.min(H * 0.62 / 154, W * 0.94 / 182, 4.6), cx = W / 2, yAnchor = Math.round(H * 0.47);
   const hr = heartEl.getBoundingClientRect(), fieldH = Math.round(hr.top - bodyTop + hr.height * 0.45);
-  const sc = Math.min(window.devicePixelRatio || 1, 2, Math.sqrt(7e6 / (W * fieldH)));
+  const frame = stageFrame({ W, H, fieldH, k, cx, dpr: window.devicePixelRatio });
   const box = [cx - (SDF_W / 2 + 0.5) * k, yAnchor - (SDF_H / 2 - 11) * k, SDF_W * k, SDF_H * k];   // the page rectangle the outline field covers
-  geom = { W, H, k, cx, yAnchor, fieldH, box, px: cx - 0.5 * k, py: yAnchor + (ZC - 4) * k, sc };
+  geom = { W, H, k, cx, yAnchor, fieldH, box, px: cx - 0.5 * k, py: yAnchor + (ZC - 4) * k, frame };
   nameEl.style.top = yAnchor + 'px';
   stageDrawn = heartDrawn = false;
   const { shape, sEnd } = brain.layout(geom);
   arrive = sEnd / SPEED;                                    // seconds from a beat to its impulse reaching the heart
   if (smoke) smoke.size(geom);
+  if (explorer) explorer.layout(geom, brain);
   if (heart) heart.size();
   const lr = $('#last').getBoundingClientRect(), endY = lr.top - bodyTop + lr.height / 2 + 70;
   // the dot rides the line only where the line is straight: from the point the cord has settled onto the page's centre
@@ -66,9 +68,10 @@ function frame(now) {
   if (!geom || lost.size) return;
   const t = reduce ? T * 0.03 : FROZEN != null ? 40 * T + BURST_DELAY + FROZEN : now / 1000;
   const sy = scrollY, vh = innerHeight, { n } = beat(t);
-  if (sy < geom.fieldH + 80 && !(STILL_STAGE && stageDrawn)) {
-    stageDrawn = true;
+  if (sy < geom.fieldH + 80 && !(STILL_STAGE && stageDrawn && !(explorer && explorer.busy))) {
+    stageDrawn = !(explorer && explorer.busy);      // one more frame once the last panel has gone
     if (pacer && !reduce && !preserve) { if (lastFrame && pacer.tick(now - lastFrame)) lighten(); lastFrame = now; }
+    if (explorer) explorer.frame(now, yawAt(t));
     brain.draw(t, reduce ? -1 : n, reduce ? 0.3 : glow(t), yawAt(t), { noMesh: NO_MESH, noTracts: NO_TRACTS });
     if (smoke && !reduce && !NO_SMOKE && sy <= smoke.height) smoke.draw(t, geom, at => Object.assign(brain.outline(yawAt(at)), { w: SDF_W, h: SDF_H }));
     drawn();
@@ -106,6 +109,7 @@ async function start() {
   } catch (err) { console.warn('the stage could not be built:', err.message); setStage('failed'); return; }
   pacer = createPacer({ lite: prep.lite });
   if (!heart) html.dataset.heart = 'still';             // no heart context: its still image stays, the rest stays live
+  explorer = createExplorer({ home, reduce, redraw: still });
   watchContext(stageC, () => (brain = createBrain(stageC, prep, { preserve })));
   watchContext(smokeC, () => (smoke = createSmoke(smokeC, { preserve })) || true);
   watchContext(heartEl, () => (heart = createHeart(heartEl, data.heart, { preserve })) || true);
