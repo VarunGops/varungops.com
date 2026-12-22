@@ -61,7 +61,7 @@ export function createBackdrop(canvas, { lite = false, preserve = false } = {}) 
       gl.uniform1f(pr.u.uDist, 3.4); gl.uniform1f(pr.u.uDrift, -0.25 + Math.min(0.5, scroll * 0.00012));
       const px = 0.9 / W * 2;                                                        // the colour split: about a pixel
       for (const [mask, dx, tint] of [[[true, false, false], -px, [1, 0, 0]], [[false, true, false], 0, [0, 1, 0]], [[false, false, true], px, [0, 0, 1]]]) {
-        gl.colorMask(mask[0], mask[1], mask[2], true); gl.uniform2f(pr.u.uShift, dx, 0); gl.uniform3fv(pr.u.uTint, tint.map((v, k) => v * [0.78, 0.82, 0.86][k] * (lite ? 0.63 : 0.42)));   // cool silver, faint (half as strong again on a phone, where less of it shows)
+        gl.colorMask(mask[0], mask[1], mask[2], true); gl.uniform2f(pr.u.uShift, dx, 0); gl.uniform3fv(pr.u.uTint, tint.map((v, k) => v * [0.88, 0.91, 0.95][k] * (lite ? 0.8 : 0.62)));   // cool silver (brighter still on a phone, where less of it shows)
         gl.drawArrays(gl.LINES, 0, segs * 2);
       }
       gl.colorMask(true, true, true, true); gl.bindVertexArray(null);
@@ -79,7 +79,7 @@ export function startBackdrop() {
   const webgl2 = (() => { try { return !!document.createElement('canvas').getContext('webgl2'); } catch { return false; } })();
   if (!webgl2) return;
   let bd = null, last = -1, lost = false, dirty = true;
-  const START = 0.9, PEAK = 0.42, credits = document.querySelector('.credits');     // in screens of the home section; at most 42%
+  const START = 0.9, PEAK = 0.72, credits = document.querySelector('.credits');     // in screens of the home section; at most 72%
   const shown = () => { const h = home.offsetHeight; return Math.max(0, Math.min(1, (scrollY - START * h) / (0.6 * h))); };   // once the shockwave has gone
   const below = () => Math.max(0, scrollY - START * home.offsetHeight);
   const paint = t => { if (!bd || lost) return; bd.draw(frozen || reduce ? 0 : t, below()); dirty = false; };

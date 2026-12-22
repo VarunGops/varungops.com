@@ -1,11 +1,13 @@
 ---
 import Base from './Base.astro';
-interface Props { title: string; description: string }
-const { title, description } = Astro.props;
+import World from '../components/World.astro';
+interface Props { title: string; description: string; world?: string }   // world: whose headlines run beside it
+const { title, description, world } = Astro.props;
 ---
 <Base title={`${title} · Varun Gopal Rajan`} description={description}>
   <div class="detail gutter">
     <a class="home-link" href="/">Varun Gopal Rajan</a>
     <article><slot /></article>
+    {world && <World page={world} />}
   </div>
 </Base>

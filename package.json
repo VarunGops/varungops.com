@@ -14,7 +14,8 @@
     "test:e2e": "playwright test",
     "serve": "node scripts/serve-dist.mjs",
     "check": "npm test && npm run build && node scripts/check-dist.mjs",
-    "stills": "node scripts/make-stills.mjs"
+    "stills": "node scripts/make-stills.mjs",
+    "world": "node scripts/save-world.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.19",

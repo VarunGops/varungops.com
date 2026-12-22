@@ -7,7 +7,7 @@ export async function getStaticPaths() {
 const { e } = Astro.props;
 const { Content } = await render(e);
 ---
-<Detail title={e.data.title} description={e.data.summary}>
+<Detail world="writing" title={e.data.title} description={e.data.summary}>
   <p class="label">Writing · {e.data.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}</p>
   <h1>{e.data.title}</h1>
   <div class="prose"><Content /></div>

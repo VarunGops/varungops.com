@@ -1,0 +1,34 @@
+---
+// Real human neurons reaching in from the edges, each ending in headlines from the world of medicine (never Dr Rajan's
+// own work, and it says so). The headlines are in the page from the build; the script swaps in fresher ones.
+// shape "gap" fills the space between two sections; "flow" closes a study note; "rails" runs down both sides of an article where there is room.
+import cells from '../data/edges.json';
+import saved from '../data/world.json';
+interface Props { page: string; gap?: number; shape?: 'gap' | 'rails' | 'flow'; first?: boolean }
+const { page, gap = 0, shape = 'rails', first = true } = Astro.props;
+const data = (saved as any)[page];
+const at = [...page].reduce((n, c) => n + c.charCodeAt(0), 0) + gap * 2;   // which two of the cells this one shows
+const arms = data ? (['left', 'right'] as const).map((side, i) => ({ side, list: data[side][gap], cell: (at + i) % cells.length })).filter(a => a.list) : [];
+const json = (x: unknown) => JSON.stringify(x).replace(/</g, '\\u003c');
+---
+{arms.length > 0 && <aside class:list={['world', shape]} data-page={page} data-gap={gap} aria-label="Headlines from the world of medicine">
+  {first && <svg class="world-defs" width="0" height="0" aria-hidden="true"><defs>{cells.map((c, i) => <g id={`cell-${i}`}>{c.paths.map((d, n) => <path class={`w${n}`} d={d} />)}</g>)}</defs></svg>}
+  <div class="world-in">
+    {arms.map(({ side, list, cell }) => <div class={`arm ${side}`} data-side={side}>
+      <div class="reach">
+        <svg viewBox="0 -500 1000 1000" aria-hidden="true"><use href={`#cell-${cell}`} />
+          {cells[cell].tips.map(t => <g class="way"><path class="rest" d={t.d} /><path class="halo" d={t.d} pathLength="1" /><path class="lit" d={t.d} pathLength="1" /><path class="pulse" d={t.d} pathLength="1" /></g>)}</svg>
+        {cells[cell].tips.map((t, i) => <button type="button" class="tip" style={`--x:${t.x / 1000};--y:${t.y / 1000}`} aria-label={`Show: ${list.items[i % list.items.length].t}`}></button>)}
+      </div>
+      <div class="say" style={`--y:${cells[cell].tips[0].y / 1000}`}>
+        <p class="say-kind">{list.name}</p>
+        <a class="say-title" href={list.items[0].u} target="_blank" rel="noopener">{list.items[0].t}</a>
+        <p class="say-more" hidden={!list.items[0].more}>{list.items[0].more}</p>
+        <p class="say-meta">{list.items[0].meta}</p>
+      </div>
+      <script type="application/json" class="arm-data" is:inline set:html={json(list)} />
+    </div>)}
+    <div class="world-note"><p>World of medicine<br /><span>Other people’s work, chosen automatically</span></p><button type="button" class="world-pause" aria-pressed="false">Pause</button></div>
+  </div>
+</aside>}
+{arms.length > 0 && <script>import { world } from '../stage/world.js'; world();</script>}

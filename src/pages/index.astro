@@ -4,6 +4,7 @@ import Home from '../components/Home.astro';
 import About from '../components/About.astro';
 import Stop from '../components/Stop.astro';
 import Contact from '../components/Contact.astro';
+import World from '../components/World.astro';
 import Line from '../components/Line.astro';
 import Credits from '../components/Credits.astro';
 import { STOPS } from '../lib/stops.js';
@@ -18,7 +19,10 @@ const menu = STOPS.filter(s => data[s.id].open).map(s => ({ label: s.label, path
   <Home menu={menu} />
   <About d={data.about} />
   <div class="stops gutter">
-    {STOPS.slice(1).map(s => { const d = data[s.id]; return <Stop id={s.id} label={s.label} side={s.side} heading={d.heading} kicker={d.kicker} intro={d.intro} href={d.open ? s.path : null} />; })}
+    {STOPS.slice(1).map((s, i) => { const d = data[s.id]; return <>
+      {i > 0 && i % 2 === 0 && i < 7 && <World page="home" gap={i / 2 - 1} shape="gap" first={i === 2} />}
+      <Stop id={s.id} label={s.label} side={s.side} heading={d.heading} kicker={d.kicker} intro={d.intro} href={d.open ? s.path : null} />
+    </>; })}
     <Contact />
   </div>
   <Credits slot="after" />

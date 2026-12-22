@@ -3,10 +3,11 @@
 import Detail from '../layouts/Detail.astro';
 import { STOPS } from '../lib/stops.js';
 import { stopData } from '../lib/content.js';
-import { HOME, ART, shareAlike } from '../lib/credits.js';
+import { HOME, WORLD, ART, shareAlike } from '../lib/credits.js';
 const data = await stopData();
 const entries = [
   { id: 'home', title: 'Home page', lines: HOME, note: shareAlike(null) },
+  { id: 'world', title: 'World of medicine, on every page', lines: WORLD, note: null },
   ...STOPS.filter(s => s.art && data[s.id].open).map(s => ({ id: s.id, title: s.label, lines: ART[s.art], note: shareAlike(s.art) })),
 ];
 ---

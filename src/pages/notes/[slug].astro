@@ -1,6 +1,7 @@
 ---
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import World from '../../components/World.astro';
 import { publishedNotes } from '../../lib/content.js';
 import { monthYear } from '../../lib/dates.js';
 import { cite, contents, foldSources, minutes } from '../../lib/notes.js';
@@ -34,5 +35,6 @@ const parts = contents(headings);
     </article>
     <aside class="source" role="dialog" aria-labelledby="source-title" tabindex="-1" hidden><p id="source-title"></p><div class="source-text"></div><button type="button" class="source-close">Close</button></aside>
   </div>
+  <World page={`notes/${e.id}`} shape="flow" />
   <script>import { notePage } from '../../client/notes.js'; notePage();</script>
 </Base>

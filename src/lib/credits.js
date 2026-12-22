@@ -9,6 +9,12 @@ export const HOME = [
   'The scribbles behind the page follow Jaume Sánchez’s Curl Scribbles (Codevember 2017), written afresh.',
 ];
 
+// The neurons at the edges of every page, and where their headlines come from.
+export const WORLD = [
+  'Neurons adapted from the H01 dataset (Shapson-Coe et al., Science 2024; Lichtman Lab, Harvard, and Google), CC BY 4.0: proofread cells 1930502394, 4582188328, 4188575291 and 3955003482, seen flat, turned, with the shortest twigs left off.',
+  'Headlines: papers from Europe PMC, trials from ClinicalTrials.gov, laureates from the Nobel Prize API. They are chosen automatically by journal, citations and date, link to their publishers, and are not endorsements.',
+];
+
 export const ART = {
   heart: ['Heart adapted from BodyParts3D, (c) The Database Center for Life Science.', 'Pulse rings adapted from Jaume Sánchez’s DOF Tunnel (Codevember 2016), CC BY 4.0.'],
   eyes: ['Eyes adapted from the Human Reference Atlas 3D reference organs (NIH 3D 3DPX-020998 and 3DPX-020999), created from the Visible Human Male, National Library of Medicine. CC BY 4.0.', 'The bonfire is adapted from Jaume Sánchez’s Whirly Bonfire (Codevember 2017), CC BY 4.0; noise by Ashima Arts (MIT).'],
