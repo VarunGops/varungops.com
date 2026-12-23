@@ -228,6 +228,10 @@ New-onset epilepsy affects **about 27–32% of survivors**; routine **primary** 
 - No text, figures or tables are reproduced from any source. The tables here are his own summaries of published criteria.
 - For learning only. This is not medical advice, and it is not a substitute for current national and local guidance, the product's SmPC, or senior advice. Check any dose against the SmPC or your local formulary before use.
 
+## See also
+- **Differential:**
+  - [Encephalitis](/notes/encephalitis/) — parenchymal CNS infection without a loculated capsule.
+
 [^1]: Sonneville R, et al. Clin Microbiol Infect 2017;23:614–20, [doi:10.1016/j.cmi.2017.05.004](<https://doi.org/10.1016/j.cmi.2017.05.004>); Brouwer MC, et al. Neurology 2014;82:806–13, [doi:10.1212/WNL.0000000000000172](<https://doi.org/10.1212/WNL.0000000000000172>)
 [^2]: Helweg-Larsen J, et al. BMC Infect Dis 2012;12:332, [doi:10.1186/1471-2334-12-332](<https://doi.org/10.1186/1471-2334-12-332>)
 [^3]: Britt RH, et al. J Neurosurg 1981;55:590–603, [doi:10.3171/jns.1981.55.4.0590](<https://doi.org/10.3171/jns.1981.55.4.0590>); Sonneville R, et al. Clin Microbiol Infect 2017;23:614–20, [doi:10.1016/j.cmi.2017.05.004](<https://doi.org/10.1016/j.cmi.2017.05.004>)

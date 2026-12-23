@@ -400,6 +400,10 @@ Intravenous thiamine 300–500 mg three times daily for 3–5 days with daily re
 - No text, figures or tables are reproduced from any source. The tables here are his own summaries of published criteria.
 - For learning only. This is not medical advice, and it is not a substitute for current national and local guidance, the product's SmPC, or senior advice. Check any dose against the SmPC or your local formulary before use.
 
+## See also
+- **Related & same-system:**
+  - [Encephalitis](/notes/encephalitis/) — limbic/anti-NMDA encephalitis and post-encephalitic dementia.
+
 [^1]: Davidson's Principles and Practice of Medicine. 21st ed. Churchill Livingstone Elsevier; 2010, ch. 26
 [^2]: Carnall Farrar for Alzheimer's Society. The annual costs of dementia. May 2024, https://www.alzheimers.org.uk/sites/default/files/2024-05/the-annual-costs-of-dementia.pdf
 [^3]: Hermann P, et al. Lancet Neurol 2021;20:235–46, [doi:10.1016/S1474-4422(20)30477-4](<https://doi.org/10.1016/S1474-4422(20)30477-4>)

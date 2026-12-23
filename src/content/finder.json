@@ -16,6 +16,11 @@
     "note": "brain-abscess-and-cns-suppuration",
     "label": "Brain abscess",
     "section": "Clinical features"
+   },
+   {
+    "note": "encephalitis",
+    "label": "Encephalitis",
+    "section": "Clinical Features"
    }
   ]
  },
@@ -41,6 +46,31 @@
     "note": "brain-abscess-and-cns-suppuration",
     "label": "Brain abscess",
     "section": "Clinical features"
+   },
+   {
+    "note": "encephalitis",
+    "label": "Encephalitis",
+    "section": "Clinical Features"
+   }
+  ]
+ },
+ {
+  "symptom": "Seizures that continue despite two medicines",
+  "to": [
+   {
+    "note": "epilepsy-surgery",
+    "label": "Epilepsy surgery",
+    "section": "Surgically remediable epilepsies / candidates"
+   }
+  ]
+ },
+ {
+  "symptom": "Fever with confusion or odd behavior",
+  "to": [
+   {
+    "note": "encephalitis",
+    "label": "Encephalitis",
+    "section": "Clinical Features"
    }
   ]
  },
@@ -166,6 +196,11 @@
     "note": "dementia",
     "label": "Frontotemporal dementia",
     "section": "Fronto-temporal dementia"
+   },
+   {
+    "note": "encephalitis",
+    "label": "Autoimmune encephalitis",
+    "section": "Autoimmune (antibody-mediated) encephalitis"
    }
   ]
  },
