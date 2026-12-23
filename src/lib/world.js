@@ -81,7 +81,9 @@ const NOTES = {
   'subarachnoid': ['subarachnoid hemorrhage', 'subarachnoid haemorrhage', 'intracranial aneurysm*'],
   'encephalitis': ['encephalitis'],
   'epilepsy-surg': ['epilepsy surgery', 'temporal lobectomy', 'drug-resistant epilepsy'],
-  'traumatic': ['traumatic brain injury', 'concussion', 'subdural hematoma'],
+  'functional-neuro': ['deep brain stimulation', 'focused ultrasound thalamotomy', 'microvascular decompression', 'intrathecal baclofen'],
+  'guillain': ['guillain-barre', 'miller fisher syndrome'],
+  'traumatic': ['traumatic brain injury','concussion', 'subdural hematoma'],
 };
 export const termsFor = slug => { const k = Object.keys(NOTES).find(k => slug.startsWith(k)); return k ? NOTES[k] : null; };
 

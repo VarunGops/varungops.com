@@ -136,6 +136,41 @@
     "note": "brain-stem-syndromes-and-cranial-nerve-disorders",
     "label": "Trigeminal neuralgia",
     "section": "Trigeminal neuralgia (tic douloureux)"
+   },
+   {
+    "note": "functional-neurosurgery",
+    "label": "Surgery for trigeminal neuralgia",
+    "section": "Trigeminal neuralgia (tic douloureux): the surgical menu"
+   }
+  ]
+ },
+ {
+  "symptom": "Twitching of one side of the face",
+  "to": [
+   {
+    "note": "functional-neurosurgery",
+    "label": "Hemifacial spasm",
+    "section": "Hemifacial spasm (HFS)"
+   }
+  ]
+ },
+ {
+  "symptom": "Weakness spreading up from the legs over days",
+  "to": [
+   {
+    "note": "guillain-barre-syndrome",
+    "label": "Guillain-Barré syndrome",
+    "section": "Clinical Features"
+   }
+  ]
+ },
+ {
+  "symptom": "Tremor that medicines no longer control",
+  "to": [
+   {
+    "note": "functional-neurosurgery",
+    "label": "Surgery for tremor",
+    "section": "DBS / surgery for tremor"
    }
   ]
  },

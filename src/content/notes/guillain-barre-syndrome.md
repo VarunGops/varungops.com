@@ -1,178 +1,211 @@
 ---
 title: Guillain-Barré Syndrome
 specialty: Neurology
-summary: "An overview of Guillain-Barré syndrome — triggers, clinical variants, CSF and nerve-conduction findings, respiratory monitoring, and treatment with IVIg or plasma exchange — checked against the 2023 EAN/PNS guideline."
+summary: "How Guillain-Barré syndrome presents, how it varies around the world, and how it is confirmed, monitored and treated with immunoglobulin or plasma exchange. It also covers breathing thresholds, prognostic scores, vaccine risk and the common mimics."
 checked: 2026-12
 aliases: ["GBS", "Acute inflammatory demyelinating polyradiculoneuropathy", "AIDP", "Miller Fisher syndrome"]
 sources:
-  - "Davidson's Principles and Practice of Medicine, 21e"
-  - "Harrison's Principles of Internal Medicine, 20e"
-  - "Adams and Victor's Principles of Neurology, 12e"
-  - "EAN/PNS Guideline on diagnosis and treatment of Guillain-Barré syndrome (van Doorn et al., 2023)"
-  - Leonhard et al. — Diagnosis and management of GBS in ten steps (2019)
-  - Lawn et al. — Anticipating mechanical ventilation in GBS (2001)
-  - Sejvar et al. — Population incidence of GBS (2011)
-draft: true
+  - "van Doorn PA, et al. European Academy of Neurology/Peripheral Nerve Society guideline on diagnosis and treatment of Guillain-Barré syndrome. J Peripher Nerv Syst 2023;28:535–63"
+  - "Sommer C, et al. Treatment of immune-mediated neuropathies: S2e guideline of the German, Austrian and Swiss neurological societies. Neurol Res Pract 2026;8"
+  - "Leonhard SE, et al. Diagnosis and management of Guillain-Barré syndrome in ten steps. Nat Rev Neurol 2019;15:671–83"
+  - "Doets AY, et al. Regional variation of Guillain-Barré syndrome (IGOS-1000). Brain 2018;141:2866–77"
+  - "Lawn ND, et al. Anticipating mechanical ventilation in Guillain-Barré syndrome. Arch Neurol 2001;58:893–8"
+  - "Walgaard C, et al. Second intravenous immunoglobulin dose in Guillain-Barré syndrome (SID-GBS). Lancet Neurol 2021;20:275–83"
+  - "Papri N, et al. Guillain-Barré syndrome in low-income and middle-income countries. Nat Rev Neurol 2021;17:285–96"
+  - "World Health Organization. Zika virus fact sheet, 2025"
+  - "Privigen 100 mg/ml summary of product characteristics (UK), 2025"
+  - "Adams and Victor's Principles of Neurology, 12th ed, 2023"
+draft: false
 ---
 
-> Referenced from Orthopedics by Poliomyelitis and Cerebral Palsy and Other Neuromuscular Disorders as a differential of acute flaccid paralysis / neuromuscular weakness.
-
 ## Snapshot
-Guillain–Barré syndrome (GBS) is an acute, immune-mediated polyradiculoneuropathy and the commonest cause of acute flaccid paralysis worldwide, with an incidence of about 1–2 per 100,000 per year that rises with age.[^1] Most patients report an infection — usually respiratory or diarrhoeal (particularly *Campylobacter jejuni*) — in the **6 weeks** before onset (about 60–70% in textbook series, typically 1–4 weeks before).[^2]
+Guillain–Barré syndrome (GBS) is an acute, immune-mediated polyradiculoneuropathy. It is the commonest cause of acute flaccid paralysis worldwide, and its incidence of about 1–2 per 100,000 per year[^1] rises with age.[^2] Most patients report an infection in the **6 weeks** before onset, usually respiratory or diarrheal (particularly with *Campylobacter jejuni*), but about one third report none.[^1]
 
-In Europe and North America the demyelinating form (acute inflammatory demyelinating polyradiculoneuropathy, **AIDP**) predominates. **Axonal forms** — motor (acute motor axonal neuropathy, **AMAN**) or sensorimotor (acute motor and sensory axonal neuropathy, **AMSAN**) — are more frequent in parts of Asia (e.g. China, Japan, Bangladesh).[^3]
+The demyelinating form, called acute inflammatory demyelinating polyradiculoneuropathy (**AIDP**), is the most frequent subtype in every world region studied. The **axonal forms** are either purely motor (acute motor axonal neuropathy, **AMAN**) or both sensory and motor (acute motor and sensory axonal neuropathy, **AMSAN**). They are more frequent in parts of Asia, especially Bangladesh.[^3]
 
 <aside class="callout callout-danger">
 <p class="callout-title">Monitor respiratory function</p>
 
-A substantial minority of patients — up to about a quarter to a third in older hospital series — develop respiratory failure needing ventilation, and deterioration can happen within hours. During the progressive phase, measure vital capacity repeatedly and watch for bulbar weakness and autonomic instability; tools such as the modified Erasmus GBS Respiratory Insufficiency Score (mEGRIS) estimate the risk.[^4]
+About one in five patients needs mechanical ventilation,[^4] and breathing can fail within hours. While the weakness is still progressing, measure vital capacity repeatedly and watch for bulbar weakness and autonomic instability. The modified Erasmus GBS Respiratory Insufficiency Score (mEGRIS) estimates the risk.[^1]
 
 </aside>
 
 
 ## Pathophysiology
-GBS is thought to follow **molecular mimicry**: antibodies or immune responses raised against a pathogen (classically *C. jejuni* lipo-oligosaccharide) cross-react with gangliosides on peripheral nerve. In **AMAN**, anti-GM1 or anti-GD1a antibodies bind at the nodes of Ranvier or motor nerve terminals, fix complement and disrupt sodium-channel clusters, causing conduction failure that may reverse quickly or progress to axonal degeneration. In **AIDP**, there is segmental demyelination (often with some secondary axonal damage), and recovery depends on remyelination; the immune target in AIDP is less well defined.[^2]
+GBS is thought to follow **molecular mimicry**: antibodies or immune responses raised against a pathogen (classically *C. jejuni*) cross-react with gangliosides on peripheral nerve. In **AMAN**, antibodies against the gangliosides GM1 or GD1a bind at the nodes of Ranvier or at motor nerve terminals. They fix complement and disrupt the clusters of sodium channels, which causes conduction failure that may reverse quickly or progress to axonal degeneration. In **AIDP**, there is segmental demyelination (often with some secondary axonal damage), and recovery depends on remyelination.[^1]
 
 ## Clinical Features
-- **Distal paresthesia and limb or back pain** (often severe) are frequent early, followed by **progressive, relatively symmetric weakness**, usually starting in the legs and involving proximal as well as distal muscles.[^3]
-- **Facial weakness (often bilateral) and bulbar weakness** are common; some patients need ventilatory support (see above).[^5]
-- Weakness reaches its worst point within **2 weeks in most patients and, by definition, within 4 weeks**; continued worsening beyond 4 weeks (or three or more treatment-related fluctuations) should raise the possibility of acute-onset CIDP.[^6]
-- On examination: **weakness with reduced or absent tendon reflexes** in affected limbs — though reflexes can be normal, or even brisk, early in some patients (especially in motor/axonal forms).[^6]
-- **Miller Fisher syndrome** = triad of **ophthalmoplegia, ataxia and areflexia**, usually with anti-GQ1b antibodies.[^3]
-- **Prognosis:** most patients recover substantially over months, but a significant minority are left with residual weakness, pain or fatigue, and about 3–5% die (more in older and ventilated patients); about two-thirds of deaths occur after ICU discharge, during recovery, usually from respiratory or cardiovascular complications. Adverse features: **older age, preceding diarrhoea, severe weakness at nadir, rapid progression to ventilation, and axonal damage on neurophysiology**; the modified Erasmus GBS Outcome Score (mEGOS) estimates the chance of walking unaided at 6 months.[^7]
+- **Distal paresthesia and limb or back pain** (often severe) are frequent early on. They are followed by **progressive, relatively symmetric weakness**, which usually starts in the legs and involves proximal as well as distal muscles.[^5]
+- **Facial weakness (often on both sides) and bulbar weakness** are common, and some patients need ventilatory support (see above).[^1]
+- Weakness reaches its worst point within **2 weeks in most patients and, by definition, within 4 weeks**. Three or more treatment-related fluctuations, or worsening **8 weeks or more after onset**, point to acute-onset chronic inflammatory demyelinating polyneuropathy (CIDP).[^1]
+- On examination there is **weakness with reduced or absent tendon reflexes** in the affected limbs, although reflexes can be normal, or even brisk, early in some patients.[^1]
+- **Young children (under 6 years)** may present with poorly localized pain, irritability, an unsteady gait or refusal to bear weight.[^4]
+- **Miller Fisher syndrome** is the triad of **ophthalmoplegia, ataxia and areflexia**, usually with antibodies against the ganglioside GQ1b.[^1]
+- **Prognosis:** about 80% of patients walk independently at 6 months, but residual weakness, pain and fatigue are common, and an estimated 3–10% die.[^4] In a Dutch cohort, two thirds of deaths came in the recovery phase, mostly from respiratory or cardiovascular complications.[^6] The modified Erasmus GBS Outcome Score (mEGOS) uses **age, preceding diarrhea and severity of weakness** to estimate the chance of being unable to walk unaided at 4 weeks and 6 months. Low motor amplitudes on nerve conduction studies are also a bad sign.[^7]
 
 ## Differential Diagnosis
-Other causes of acute generalized weakness / acute flaccid paralysis: Poliomyelitis, diphtheria, brain-stem stroke, spinal cord compression or myelitis, myasthenia gravis, botulism; acute axonal neuropathy from drugs/toxins; acute porphyria; lead toxicity (motor-only).[^3]
+Other causes of acute generalized weakness or acute flaccid paralysis include Poliomyelitis and other viral infections of the anterior horn, diphtheria, inflammation of the brain stem or spinal cord, spinal cord compression, myasthenia gravis, botulism, tick paralysis, snakebite, organophosphate poisoning and low potassium. They also include acute neuropathy caused by drugs or toxins, including lead, and acute porphyria.[^5]
 
 ## Investigations
-- **CSF protein is raised** at some stage, but **a normal protein is common in the first week** and does not exclude GBS. The CSF white cell count is usually **<5 cells/µL**; 5–50 cells/µL occurs occasionally, and **>50 cells/µL should prompt a search for an alternative diagnosis** (albuminocytological dissociation).[^6]
-- **Electrodiagnostic studies** support the diagnosis and help subtype it, but **may be normal in the first days to week**; abnormalities include conduction block, multifocal slowing, prolonged distal latencies, and prolonged or absent F-waves; **absent H-reflexes** are a sensitive early finding.[^3]
-- Identify an underlying trigger where relevant: stool culture (*Campylobacter*) and serology for recent infections (e.g. cytomegalovirus, mycoplasma; Zika in outbreak settings).[^8]
-- **Antibodies to ganglioside GQ1b** support the **Miller Fisher variant**; routine anti-ganglioside testing adds little in typical sensorimotor GBS.[^6]
-- Exclude **acute porphyria** (urinary porphyrins) and measure **serum lead** if there are only motor signs; consider MRI or nerve ultrasound in atypical cases.[^3]
+- **Protein in the cerebrospinal fluid (CSF)** was raised in about half of patients sampled in the first 3 days and in 84% of those sampled after day 7, so **a normal protein early on** does not exclude GBS. The CSF white cell count is usually **fewer than 5 cells/µL**, and 5–50 cells/µL occurs in a minority. A count of **more than 50 cells/µL should prompt a search for an alternative diagnosis**. Raised protein with a normal cell count is called albuminocytological dissociation.[^1]
+- **Electrodiagnostic studies** support the diagnosis but **may be normal in the first week**, in which case they can be repeated. Useful findings include conduction block, slowed conduction, prolonged distal motor latencies and a sural-sparing pattern. **Absent H (Hoffmann) reflexes** are a sensitive but non-specific early finding. The 2023 guideline advises against routine subtyping, because it does not change treatment.[^1]
+- Tests for the trigger seldom help to make the diagnosis, but they give useful information in outbreaks. They look for *C. jejuni*, cytomegalovirus, Epstein–Barr virus, hepatitis E, *Mycoplasma pneumoniae*, and Zika virus where it circulates.[^5]
+- **Antibodies to ganglioside GQ1b** support the **Miller Fisher variant**, but routine testing for anti-ganglioside antibodies adds little in typical sensorimotor GBS. Test for antibodies against nodal and paranodal proteins if autoimmune nodopathy is suspected, for example when treatment fails.[^1]
+- Exclude **acute porphyria** (which raises urinary **porphobilinogen** and aminolevulinic acid) when a motor neuropathy comes with abdominal pain.[^8] In atypical cases, consider magnetic resonance imaging (MRI) or nerve ultrasound.[^1]
 
 ## Management
 
 <aside class="callout callout-danger">
 <p class="callout-title">Airway and ventilation</p>
 
-Consider elective ventilation when the **forced vital capacity falls to ≤20 mL/kg** (it becomes almost inevitable at ≤10 mL/kg), or when inspiratory/expiratory pressures fall or vital capacity drops by more than 30%. Inability to count to 20 on a single breath is a useful bedside trigger for ICU transfer. Intubation is often driven by **bulbar weakness and inability to protect the airway or cough**, rather than vital capacity alone.[^9]
+Consider elective ventilation when the **forced vital capacity (FVC) falls to 20 mL/kg or less** (ventilation becomes almost inevitable at 10 mL/kg or less). A fall of more than 30% in 24 hours, or an inability to count to 20 on a single breath, should prompt assessment for transfer to an intensive care unit (ICU).[^1] **Impending aspiration (often from bulbar weakness) and exhaustion of the breathing muscles** are reasons to intubate in their own right, whatever the vital capacity.[^9]
 
 </aside>
 
 
-- Regular monitoring of respiratory function (vital capacity, swallowing, cough), heart rhythm and blood pressure during the progressive phase.[^6]
-- General care: protect the airway, prevent pressure sores and venous thrombosis, manage pain (gabapentinoids, tricyclic antidepressants or carbamazepine), and start rehabilitation early.[^3]
-- **Corticosteroids are not recommended**: oral corticosteroids may delay recovery, and IV methylprednisolone (alone or with IVIg) has not been shown to help.[^6]
-- **IVIg (0.4 g/kg/day for 5 days)** within 2 weeks of weakness onset, or **plasma exchange (12–15 L in 4–5 exchanges over 1–2 weeks)** within 4 weeks, in patients unable to walk unaided. They are equally effective; **plasma exchange followed immediately by IVIg is not recommended**, and a **second IVIg course does not help** patients with a poor prognosis and increases adverse events.[^6]
+- While the weakness is progressing, monitor respiratory function (vital capacity, swallowing and cough), heart rhythm and blood pressure regularly. Vital capacity is checked 3–6 times a day, and every 4 hours if it is falling.[^1]
+- General care means protecting the airway, preventing pressure sores and venous thrombosis, and starting rehabilitation early.[^10] For pain, try gabapentinoids or tricyclic antidepressants before carbamazepine, and use tricyclics with care in autonomic failure.[^1]
+- **Corticosteroids are not recommended.** Oral corticosteroids may delay recovery, and intravenous (IV) methylprednisolone (alone or with immunoglobulin) has not been shown to help.[^11]
+- For patients who are unable to walk unaided, the treatments are **intravenous immunoglobulin (IVIg, 0.4 g/kg/day for 5 days)** within 2 weeks of the onset of weakness, or **plasma exchange (12–15 L in 4–5 exchanges over 1–2 weeks)** within 4 weeks. The guideline prefers neither. **Plasma exchange followed immediately by IVIg is not recommended.**[^1]
+- **A second IVIg course does not help** patients with a poor prognosis. In the Second IVIg Dose in GBS (SID-GBS) trial of 93 patients, it did not improve disability, and serious adverse events, including thromboembolism, were more frequent (35% against 16%).[^12]
+- **Guidelines differ on the time window for IVIg.** The European Academy of Neurology and Peripheral Nerve Society guideline (2023) makes a strong recommendation for up to 2 weeks and accepts IVIg at 2–4 weeks as good practice.[^1] The German–Austrian–Swiss guideline (2026) uses 4 weeks for both treatments.[^9] The American Academy of Neurology (2003) said 2, or possibly 4, weeks.[^13]
 
 ## Clinical Pearls
 
 <aside class="callout callout-tip">
 <p class="callout-title">Albuminocytological dissociation</p>
 
-The CSF shows raised protein with a normal (or near-normal) cell count. A CSF white cell count **>50 cells/µL suggests an alternative diagnosis**.[^6]
+The CSF shows raised protein with a normal (or near-normal) cell count. A CSF white cell count of **more than 50 cells/µL suggests an alternative diagnosis**.[^1]
 
 </aside>
 
 
 <aside class="callout callout-danger">
-<p class="callout-title">Steroids do not work</p>
+<p class="callout-title">Steroids do not work in classical GBS</p>
 
-Unlike many inflammatory neuropathies, **corticosteroids are ineffective** in GBS (and oral steroids may slow recovery). Use IVIg within 2 weeks or plasma exchange within 4 weeks.[^6]
+Unlike CIDP, classical GBS **does not respond to corticosteroids** (and oral steroids may slow recovery). Use IVIg or plasma exchange.[^1] **The exception is GBS caused by an immune checkpoint inhibitor**, which is a type of cancer drug. Here, expert guidance puts corticosteroids first, with IVIg as an alternative or an addition, and stops the cancer drug in severe cases.[^9]
 
 </aside>
 
 
-## Harrison's (20e) perspective
+## Subtypes, critical care and outcome
 
-### Subtypes & antiganglioside antibodies (Ch. 439)
-GBS is now understood as a **spectrum** correlated with **antiganglioside antibodies**:[^10]
-- **AIDP** — commonest in North America/Europe (demyelinating).
-- **AMAN** (acute motor axonal neuropathy) & **AMSAN** — axonal, common in China/Japan, **strongly linked to antecedent *Campylobacter jejuni*** and **anti-GM1/anti-GD1a** antibodies; pure-motor AMAN can recover rapidly.
-- **Miller Fisher syndrome** (ophthalmoplegia, ataxia, areflexia) — **>90% have anti-GQ1b antibodies** (which cross-react with GT1a).[^10]
-- **Molecular mimicry:** *C. jejuni* lipo-oligosaccharide shares epitopes with gangliosides → cross-reactive antibodies.[^10]
+### Subtypes & antiganglioside antibodies
+GBS is now understood as a **spectrum**, in which some forms correlate with **antiganglioside antibodies**:[^1]
+- **AIDP**, the demyelinating form, is the most frequent subtype in all regions tested.[^1]
+- **AMAN** and **AMSAN** are the axonal forms, which are more common in parts of Asia. AMAN is linked to a preceding ***Campylobacter jejuni*** infection and to antibodies against **GM1 and GD1a**, and it can recover rapidly.[^1]
+- In **Miller Fisher syndrome** (ophthalmoplegia, ataxia and areflexia), **up to 90% of patients have anti-GQ1b antibodies**,[^4] which cross-react with the ganglioside GT1a.[^14] The pure form is usually mild and mostly recovers within 6 months, so immunotherapy is generally not advised. Patients still need monitoring, because some progress to limb or respiratory weakness.[^4]
+
+### How GBS varies around the world
+The International GBS Outcome Study compared its first 1,000 patients by region. Pure motor GBS made up 69% of cases in Bangladesh, where 36% had an axonal pattern, against 6% in Europe and the Americas. Miller Fisher syndrome and its overlap forms made up 22% of cases in the rest of Asia, against 11% in Europe and the Americas.[^15] A recent *C. jejuni* infection was found in 30% of patients overall, in similar proportions across continents.[^16]
+
+**Outbreaks happen:**
+- ***Campylobacter*:** Peru reported 231 suspected cases by mid-July 2023, after a larger outbreak in 2019.[^17] In Pune, India, there were 230 cases and 12 deaths in early 2025. *C. jejuni* was confirmed in about half of those tested, and norovirus in about a fifth.[^18]
+- **Zika virus** is a recognized trigger.[^19] Nerve studies looked axonal in French Polynesia[^20] but mostly demyelinating in Colombia, where half of the patients had facial palsy on both sides.[^21]
+
+**Access to treatment is unequal.** In Bangladesh, the cost of IVIg or plasma exchange is beyond most families, and only about 10–12% of patients receive either.[^22] In an Ethiopian series of 102 children, 5.9% received IVIg and 12.7% died.[^23] **Small-volume plasma exchange**, a cheaper bedside method, was safe and feasible in 20 adults in Bangladesh,[^24] but it has not been shown to work.[^1]
 
 ### Autonomic involvement & critical care
 
 <aside class="callout callout-danger">
 <p class="callout-title">Dysautonomia is dangerous in GBS</p>
 
-Autonomic involvement (blood-pressure lability, cardiac arrhythmias, ileus, urinary retention) is an indication for **critical-care monitoring** and can be fatal (see Autonomic Nervous System Disorders). Older series report that up to about 30% of patients develop respiratory failure needing ventilation; in a large recent cohort about 10% needed ventilation within the first week of study entry.[^11]
+Autonomic involvement (unstable blood pressure, a fast or slow heart rate, ileus or urinary retention) affected 38% of patients in one United States hospital series and was associated with higher mortality.[^25] Severe cardiovascular instability is an indication for **critical-care monitoring**[^4].
 
 </aside>
 
 
-Worsening-phase management: critical-care monitoring of vital capacity, rhythm and BP; **DVT prophylaxis**; **tracheostomy considered after ~2 weeks of intubation**; chest physiotherapy; daily range-of-motion to prevent contractures.[^10]
+**Who will need a ventilator?** The figure depends on who is counted. It was up to 30% in older hospital series,[^26] and 10% within the first week of joining a large international cohort.[^1] Two scores help:
+- The **Erasmus GBS Respiratory Insufficiency Score (EGRIS)** uses the number of days from onset to admission, facial or bulbar weakness, and limb strength (0–7 points) to predict ventilation in the first week. The risk was about 4% at 0–2 points, 24% at 3–4 and 65% at 5 or more.[^27]
+- The **mEGRIS** uses the number of days from onset to admission, bulbar palsy, and weakness of neck and hip flexion to predict ventilation over the first 2 months.[^1] Patients from Bangladesh and children under 6 were left out of its development.[^28]
+
+While the patient is worsening, management includes critical-care monitoring of vital capacity, heart rhythm and blood pressure, **prophylaxis against deep vein thrombosis (DVT)** for patients with reduced mobility, and prevention of pressure sores and contractures.[^29] **Consider tracheostomy if breathing has not improved after about 1 week of ventilation**,[^9] especially if the patient cannot lift the arms from the bed or has axonal or inexcitable nerves, because most of these patients need ventilation for 2 weeks or longer.[^30]
 
 ### Treatment & prognosis
-- **IVIg 2 g/kg over 5 days** OR **plasma exchange** — equally effective; **no benefit from combining**; start as early as possible. **Glucocorticoids are ineffective** (consistent with Davidson's).[^12]
-- Most patients make a good functional recovery over months to a year; **mortality is below about 5%** in high-income settings, mainly from pulmonary, cardiovascular and autonomic complications; outlook is worse with severe axonal damage, advanced age, fulminant onset and delayed treatment. About **9% have a treatment-related fluctuation** (worsening after initial improvement or stabilisation), and about **5%** are eventually re-diagnosed with **acute-onset CIDP**.[^12]
+- Give **IVIg 2 g/kg in total, over 5 days**, or **plasma exchange**, and start as early as possible. **Glucocorticoids are ineffective**.[^1] The German–Austrian–Swiss guideline also allows 1 g/kg/day for 2 days.[^9] The United Kingdom (UK) product label gives only the 5-day course, and advises checking renal function, hydrating well and taking care in patients at risk of thrombosis.[^31]
+- **Mortality varies widely by setting.** In the International GBS Outcome Study, deaths were 5% in Europe and the Americas and 17% in Bangladesh. The 2% recorded in the rest of Asia rests on only 45 patients.[^15] In Dutch cohorts, mortality was 2.8% at 6 months and 3.9% at 12 months, and age, severe weakness and ventilation raised the risk.[^6]
+- About **9% of patients have a treatment-related fluctuation** (worsening after initial improvement or stabilization), and about **5%** are eventually re-diagnosed with **acute-onset CIDP**. A fluctuation is usually treated again with IVIg or plasma exchange.[^1] In one study, the first fluctuation always came within 8 weeks of onset.[^32]
+
+### New treatments (position in December 2026)
+- **Tanruprubart (ANX005)** blocks the complement protein C1q. A phase 3 placebo-controlled trial enrolled 242 patients in Bangladesh and the Philippines, who were treated without IVIg or plasma exchange.[^33] In this trial, the 30 mg/kg dose improved disability at 8 weeks. This has been reported only as a conference abstract.[^34] According to the company, the drug was under review by the European Medicines Agency and had not yet been submitted to the United States regulator.[^35]
+- **Eculizumab**, which blocks complement C5, was added to IVIg in a Japanese phase 3 trial of 57 patients and did not speed recovery.[^36]
 
 ### Chronic inflammatory demyelinating polyneuropathy (CIDP)
-The **chronic counterpart of AIDP** — same elevated CSF protein and acquired-demyelination electrophysiology, but a **chronic progressive or relapsing-remitting course** (>8 weeks). Key therapeutic contrast: **unlike GBS, CIDP RESPONDS to glucocorticoids** (and to IVIg or plasma exchange); a monoclonal gammopathy should be sought (see [Peripheral Neuropathy](/notes/peripheral-neuropathy/)). Death is uncommon.[^10] (See [Peripheral Neuropathy](/notes/peripheral-neuropathy/) for CIDP/MMN.)
+CIDP is the **chronic counterpart of AIDP**. It is also an acquired demyelinating neuropathy, but it follows a **chronic progressive or relapsing course** (more than 8 weeks). The main difference in treatment is that, **unlike GBS, CIDP responds to glucocorticoids**. IVIg or corticosteroids come first, and plasma exchange is used if they fail.[^37] Look for a monoclonal gammopathy, because an IgM paraprotein points to a different neuropathy[^9].
 
-## Adams & Victor's perspective
+## Epidemiology, variants and mechanisms
 
-GBS (Landry–Guillain–Barré–Strohl syndrome) is **the most common cause of acute or subacute generalized paralysis in practice** — historically exceeded in frequency only by polio.[^13] **Incidence is about 1–2 per 100,000 per year**, rising by about 20% with each decade of age and slightly higher in men; it is generally non-seasonal, although summer epidemics of the axonal form linked to *C. jejuni* occur in northern China.[^14] A respiratory or GI infection precedes symptoms by **1–3 weeks in ~60%**.[^13] The excess risk after vaccination is very small: about **1.6 extra cases per million doses** for the 2009 H1N1 vaccine and about 1 per million for seasonal influenza vaccine (historically higher after the 1976 "swine flu" vaccine), and about **4–7 extra cases per million doses of adenovirus-vector COVID-19 vaccines**, with **no increased risk after mRNA vaccines**; the benefits of vaccination far outweigh this risk.[^15]
+GBS, also called Landry–Guillain–Barré–Strohl syndrome,[^38] has an **incidence of about 1–2 per 100,000 per year**,[^1] which rises by about 20% with each decade of age and is higher in men.[^2] Summer epidemics of the axonal form, mainly in rural children and young adults, have been described in northern China.[^39] In one study there, 66% of patients had evidence of recent *C. jejuni* infection.[^40]
+
+**Vaccines: the extra risk is very small.** These are the approximate extra cases per million doses:
+- **Influenza:** the figure was 1.6 for the 2009 H1N1 vaccine in the United States,[^41] and is about 1 for seasonal vaccine. The risk was historically higher after the 1976 "swine flu" vaccine.[^1]
+- **COVID-19:** the figure is 4–7 for adenovirus-vector vaccines, with **no increased risk after mRNA (messenger RNA) vaccines**.[^1]
+- **Respiratory syncytial virus (RSV) protein vaccines in older adults:** for the Pfizer vaccine (Abrysvo), the figure was 23 in England[^42] and about 7 in the United States (in a study by the manufacturer).[^43] United States labels for both Abrysvo and Arexvy have carried a warning since January 2025.[^44] No raised risk has been found in pregnancy so far.[^45]
+
+The benefits of vaccination outweigh this risk.[^46] A previous episode of GBS is not a strict contraindication to vaccination, but get expert advice if it was within the past year or followed a vaccine.[^4]
 
 <aside class="callout callout-danger">
 <p class="callout-title">Rapid progression to total paralysis is possible</p>
 
-Weakness usually progresses fairly symmetrically over days to about 2 weeks, **proximal as well as distal**, typically legs before arms ("Landry's ascending paralysis"), and can progress to **total motor paralysis with respiratory failure**. **Facial weakness, often bilateral, is common.** The pupils can become unreactive in the most severe cases. Pain in the back, hips and thighs is frequent and may precede the weakness.[^13]
+Weakness usually progresses fairly symmetrically over days to about 2 weeks. It affects **proximal as well as distal** muscles, typically in the legs before the arms, and can progress to **respiratory failure within hours to days**. **Facial weakness, often on both sides, is common.** Pain is frequent and may come before the weakness.[^1] The pupils can be affected as part of dysautonomia.[^4]
 
 </aside>
 
 
-- **Tendon reflexes become reduced and then absent in most patients.** **Urinary retention** can occur early but is usually brief; prominent bladder or bowel dysfunction makes GBS less likely (without excluding it) and should prompt consideration of a spinal cord lesion.[^16]
-- **Historical landmarks** (Adams emphasizes): Landry's 1859 ascending paralysis; the 1916 Guillain–Barré–Strohl description of **albuminocytologic dissociation**; Asbury et al (1969) establishing the essential lesion as **perivascular mononuclear inflammatory infiltration** of roots and nerves; complement deposition on the myelin surface is the **earliest immunologic event**.[^13]
+- **Tendon reflexes become reduced and then absent in most patients.**[^4] Prominent bladder or bowel dysfunction makes GBS less likely (without excluding it), as does a sensory level. Both should prompt consideration of a spinal cord lesion.[^1]
+- **Historical landmarks** include Landry's description in 1859, the 1916 account that added the characteristic **CSF findings**, and the pathology paper by Asbury, Arnason and Adams in 1969.[^38] Later, in three autopsies of early AIDP, activated complement was found coating the **outside of the Schwann cell**, not the myelin itself. Myelin damage began before macrophages invaded.[^47]
 
-### GBS variants (Adams & Victor's Table 43-3)
+### GBS variants
 
-| Category | Variant |
+Variants often overlap with each other and with typical GBS.[^48]
+
+| Where the deficit falls | Variant and clue |
 |---|---|
-| **Regional** | Fisher syndrome (**ophthalmoplegia, ataxia, areflexia**); cervico-brachial-pharyngeal weakness ± ptosis; oculopharyngeal weakness; predominant paraparesis; bilateral facial/abducens weakness with distal paresthesias; ophthalmoplegia with **anti-GQ1b** |
-| **System-specific** | Generalized ataxia without dysarthria/nystagmus; pure sensory; pure motor; pandysautonomia; **axonal (AMAN)** |
-
-Source:[^13]
+| **Eyes and balance** | Miller Fisher syndrome (**ophthalmoplegia, ataxia, areflexia**). Incomplete forms have ophthalmoplegia or ataxia alone |
+| **Eyes, balance and brain stem** | Bickerstaff brain-stem encephalitis, with the features above plus drowsiness and pyramidal signs |
+| **Throat, neck and arms** | Pharyngeal-cervical-brachial weakness, which is easily mistaken for stroke, myasthenia or botulism |
+| **Face** | Weakness of both sides of the face with limb paresthesias but no limb weakness |
+| **Legs** | Paraparetic form |
+| **One fiber type** | Pure motor form, or pure sensory form (rare) |
 
 <aside class="callout callout-tip">
 <p class="callout-title">Antiganglioside antibody–variant correlations</p>
 
-**Anti-GQ1b** is found in almost all patients with **ophthalmoplegia** (Fisher syndrome and ophthalmoplegic variants). **Anti-GM1** appears early in a minority of patients — corresponding to a predominantly **motor presentation and axonal damage**, with highest titers after *Campylobacter* infection. The **pharyngeal-cervical-brachial** variant is associated with **anti-GT1a (or GD1a)**.[^13]
+**Anti-GQ1b** antibodies are found in most patients with **Miller Fisher syndrome** (sensitivity 88–100% across studies). **Anti-GM1** antibodies are associated with a **motor or axonal** picture, but their sensitivity runs from 20% to 69% depending on the region.[^1] About half of patients with the **pharyngeal-cervical-brachial** variant have **anti-GT1a** antibodies.[^14]
 
 </aside>
 
 
 ### Acute axonal GBS (AMAN/AMSAN)
-First highlighted by Feasby et al (1986): clinically similar to typical GBS but with **widespread axonal degeneration, electrically inexcitable motor nerves and early muscle atrophy**.[^13] Largely triggered by ***C. jejuni***; the **same organism can trigger either the demyelinating or the axonal form**. **AMAN = acute motor, AMSAN = acute motor-sensory axonal neuropathy.** Outcome is bimodal: some patients with AMAN recover quickly because the conduction block at the node reverses, whereas those with extensive axonal degeneration have a **prolonged and incomplete** recovery.[^16]
+In 1986, Feasby and colleagues described five patients with **electrically inexcitable motor nerves**. The one autopsy showed **severe axonal degeneration** without inflammation or demyelination.[^49] ***C. jejuni*** is a common trigger, but the **same organism can precede either the demyelinating or the axonal form**.[^50] **AMAN is acute motor axonal neuropathy, and AMSAN is acute motor and sensory axonal neuropathy.** AMAN has two courses. Some patients recover quickly because the conduction failure at the node reverses, whereas those with extensive axonal degeneration have a worse outcome.[^1]
 
-### Laboratory findings (Adams)
-- CSF is **acellular or nearly so in most patients**; a **persistent or marked pleocytosis suggests another process** (neoplastic infiltration, HIV, sarcoidosis, Lyme). CSF protein is often **normal in the first days** and rises over subsequent weeks; it stays normal throughout in a minority (more often in Fisher, restricted and axonal forms).[^16]
-- Nerve conduction shows reduced CMAP amplitude, slowed velocity, **conduction block**, prolonged distal latencies and **prolonged/absent F responses** (proximal/root involvement); the **H reflex is almost always delayed or absent**.[^13]
-- **Gadolinium enhancement of the cauda equina nerve roots on MRI** is common and can help in difficult or atypical cases.[^16] Experimental autoimmune (allergic) neuritis — transferable by myelin-sensitized T cells — implicates the **P2 basic protein** of peripheral-nerve myelin.[^13]
+### Laboratory findings
+- The CSF has **fewer than 5 cells/µL in about 80% of patients**. A **marked pleocytosis suggests another process**, such as leptomeningeal malignancy or infection of the nerve roots or spinal cord. CSF protein is often **normal in the first days** and becomes abnormal more often after the first week. IVIg can itself raise CSF protein and cells.[^1] Protein was still normal in 10–30% of patients in the second week.[^4]
+- Nerve conduction studies may show reduced motor amplitudes, slowed velocity, **conduction block** and prolonged distal latencies. The **H reflex is absent in at least 95% of patients with AIDP**, although this is not specific.[^1]
+- **Gadolinium enhancement of the nerve roots on MRI** supports the diagnosis in atypical cases but is not specific.[^1] In rats, T cells that react to **P2**, a protein in peripheral myelin, can transfer an experimental autoimmune neuritis that resembles GBS.[^51]
 
-### Respiratory monitoring & treatment thresholds (Adams)
+### Respiratory monitoring & treatment thresholds
 
 <aside class="callout callout-danger">
 <p class="callout-title">Bedside respiratory thresholds in neuromuscular failure</p>
 
-Track **vital capacity and maximal inspiratory and expiratory pressures** serially. Respiratory failure becomes likely with **VC <20 mL/kg, maximal inspiratory pressure weaker than 30 cmH₂O, maximal expiratory pressure <40 cmH₂O, or a >30% fall** in any of these (the "20/30/40" rule); at **≤10 mL/kg ventilation is almost inevitable**. **Severe ventilatory weakness can precede breathlessness and CO₂ retention**, so do not wait for blood-gas changes. Tracheostomy is usually considered after about 2 weeks of intubation.[^17]
+Track **vital capacity (VC) and maximal inspiratory and expiratory pressures** serially. Respiratory failure becomes likely with **VC below 20 mL/kg, maximal inspiratory pressure weaker than 30 cmH₂O, maximal expiratory pressure below 40 cmH₂O, or a fall of more than 30%** in any of these (the "20/30/40" rule).[^52] At **10 mL/kg or less, ventilation is almost inevitable**.[^1] (The 2023 guideline prints the two pressure limits the other way round. The values here are those of the original study.) **Not every patient with failing breathing looks or feels breathless**, so keep measuring.[^4]
 
 </aside>
 
 
-- A sizeable minority need mechanical ventilation; **blood-pressure instability from dysautonomia** occurs in some paralysed patients; **hyponatremia** (SIADH, or natriuresis) can be worsened by positive-pressure ventilation.[^13]
-- **IVIg 0.4 g/kg/day for 5 days** OR **plasma exchange (12–15 L, roughly 200–250 mL/kg, in 4–5 exchanges over 1–2 weeks, replaced with albumin)** — randomized trials show faster recovery of walking and shorter ventilation when started early; **the two are equivalent and giving one straight after the other confers no added benefit**.[^16] Treatment is indicated in patients who cannot walk unaided (or with rapidly progressive, bulbar or respiratory weakness), within 2 weeks for IVIg or 4 weeks for plasma exchange.[^6]
-- **Glucocorticoids are ineffective** — trials of oral prednisolone and of high-dose IV methylprednisolone showed no benefit.[^16] The best predictors of a good outcome are **younger age and preserved CMAP amplitudes**.[^13]
+- **Hyponatremia** is common. In the United States, 11.8% of hospital patients with GBS had it, and it was associated with higher mortality.[^53] Inappropriate antidiuretic hormone secretion is one cause, and it is seen more often with dysautonomia.[^25]
+- **Plasma exchange** uses 12–15 L in total (200–250 mL/kg in the North American trial), in 4–5 exchanges over 1–2 weeks. Albumin replacement worked as well as fresh frozen plasma, with fewer adverse events.[^1] In trials, plasma exchange shortened the time to walking with aid (30 days against 44) and roughly halved the need for ventilation.[^54]
+- **IVIg** (0.4 g/kg/day for 5 days) has not been compared with placebo in adults. Its place rests on trials showing that it works as well as plasma exchange.[^55]
+- **Who to treat:** treat patients who cannot walk unaided. Patients who can still walk should also be treated if weakness is progressing fast or if they have swallowing, breathing or autonomic problems. For those who can walk but not run, two plasma exchanges within 2 weeks of onset are a weaker recommendation.[^1]
 
 ### Prognosis & critical-illness mimics
-**About 3–5% die** (early: dysautonomic cardiac arrest, ARDS; later: pulmonary embolism, infection); persistent disability is most likely after axonal damage or prolonged ventilation.[^13] About **9%** have treatment-related fluctuations and about **5%** turn out to have acute-onset CIDP.[^6] Recovery after axonal damage relies on regeneration and takes **many months (often 6–18)**.[^13]
+At 1 year, 83% of patients in Europe and the Americas, 91% in Asia outside Bangladesh (only 34 patients) and 69% in Bangladesh could walk unaided.[^15] Improvement can continue for more than 5 years, and GBS recurs in 2–5% of patients.[^4]
 
 <aside class="callout callout-tip">
 <p class="callout-title">Distinguishing GBS mimics</p>
 
-**Critical illness polyneuropathy** (primary axonal, normal CSF, after sepsis/SIRS and multi-organ failure, often preceded by septic encephalopathy) and **critical illness (acute quadriplegic) myopathy** (associated with high-dose glucocorticoids and neuromuscular blockers; CK may be raised) mimic GBS in the ICU. Versus **myasthenia**: myasthenia causes fatigable weakness **without sensory symptoms and with preserved reflexes**, whereas GBS usually brings paraesthesias and areflexia. Versus **botulism**: botulism causes a **descending** paralysis with **early loss of pupillary reflexes** (pupils are affected only in advanced GBS).[^13]
+**Critical illness polyneuropathy** and **critical illness myopathy** start in patients who are already critically ill, and are often noticed when these patients cannot be weaned from the ventilator. The nerve damage is axonal.[^56] **Myasthenia** causes fatigable weakness **without sensory symptoms and with preserved reflexes**, whereas GBS usually brings paresthesias and areflexia.[^57] **Botulism** starts with cranial nerve palsies and causes a **descending** paralysis. Unreactive pupils support the diagnosis of botulism, but they were recorded in only about 25% of confirmed cases, so normal pupils do not exclude it.[^58]
 
 </aside>
 
@@ -185,99 +218,144 @@ Track **vital capacity and maximal inspiratory and expiratory pressures** serial
 
 
 
-
-## Sources
-- Davidson's Principles and Practice of Medicine. 21st ed. Edinburgh: Elsevier; 2010. Ch. 26 — Neurological disease.
-- Harrison's Principles of Internal Medicine. 20th ed. McGraw-Hill; 2018. Ch. 439 — Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies.
-- Ropper AH, Samuels MA, Klein JP, Prasad S. Adams and Victor's Principles of Neurology. 12th ed. McGraw-Hill. Ch. 43 — Diseases of the Peripheral Nerves.
-- van Doorn PA et al. European Academy of Neurology/Peripheral Nerve Society Guideline on diagnosis and treatment of Guillain-Barré syndrome. J Peripher Nerv Syst 2023;28:535–63 (also Eur J Neurol 2023) — https://doi.org/10.1111/jns.12594
-- Leonhard SE et al. Diagnosis and management of Guillain-Barré syndrome in ten steps. Nat Rev Neurol 2019;15:671–83 — https://doi.org/10.1038/s41582-019-0250-9
-- Lawn ND et al. Anticipating mechanical ventilation in Guillain-Barré syndrome. Arch Neurol 2001;58:893–8 — https://doi.org/10.1001/archneur.58.6.893
-- Sejvar JJ et al. Population incidence of Guillain-Barré syndrome. Neuroepidemiology 2011;36:123–33 — https://doi.org/10.1159/000324710
-- Salmon DA et al. GBS and influenza A (H1N1) 2009 monovalent inactivated vaccines in the USA. Lancet 2013;381:1461–8 — https://doi.org/10.1016/S0140-6736(12)62189-8
 
 ## Test yourself
 
 <details class="callout callout-question"><summary>What is the typical antecedent and time course of Guillain-Barré syndrome?</summary>
 
-Most patients have a respiratory or diarrhoeal infection (particularly Campylobacter) in the preceding 6 weeks, typically 1–4 weeks before; weakness with reduced or absent reflexes reaches its nadir within 2 weeks in most and within 4 weeks by definition.[^2]
+Most patients have a respiratory or diarrheal infection (particularly with *Campylobacter*) in the preceding 6 weeks. Weakness with reduced or absent reflexes reaches its worst point within 2 weeks in most patients, and within 4 weeks by definition.[^1]
 
 </details>
 
 
 <details class="callout callout-question"><summary>What are the two effective treatments and their time windows?</summary>
 
-IVIg 0.4 g/kg/day for 5 days within 2 weeks of weakness onset, or plasma exchange 12–15 L in 4–5 exchanges within 4 weeks — equally effective, not to be combined sequentially, in patients unable to walk unaided. Corticosteroids are ineffective.[^6]
+In patients who are unable to walk unaided, the treatments are IVIg 0.4 g/kg/day for 5 days within 2 weeks of the onset of weakness (2–4 weeks is accepted as good practice), or plasma exchange of 12–15 L in 4–5 exchanges within 4 weeks. Neither is preferred, and plasma exchange should not be followed straight away by IVIg. Corticosteroids are ineffective.[^1]
 
 </details>
 
 
 <details class="callout callout-question"><summary>What respiratory thresholds should prompt consideration of ventilation in Guillain-Barré syndrome?</summary>
 
-FVC ≤20 mL/kg (ventilation almost inevitable at ≤10 mL/kg), falling inspiratory/expiratory pressures or a >30% fall in vital capacity — the "20/30/40" rule — plus bulbar weakness or inability to cough.[^18]
+The "20/30/40" rule uses a vital capacity below 20 mL/kg, a maximal inspiratory pressure weaker than 30 cmH₂O (centimeters of water) or a maximal expiratory pressure below 40 cmH₂O, or a fall of more than 30% in any of them. Bulbar weakness or an inability to cough also counts.[^52]
 
 </details>
 
 
 <details class="callout callout-question"><summary>What triad characterizes the Miller Fisher variant of GBS, and what antibody is associated?</summary>
 
-Ophthalmoplegia, ataxia and areflexia; associated with anti-GQ1b ganglioside antibodies.[^5]
+The triad is ophthalmoplegia, ataxia and areflexia, and it is associated with antibodies against the ganglioside GQ1b.[^1]
 
 </details>
 
 
 <details class="callout callout-question"><summary>What is the classic CSF finding in Guillain-Barré syndrome?</summary>
 
-Raised protein with a normal cell count (albuminocytological dissociation); protein can be normal in the first week, and >50 cells/µL suggests an alternative diagnosis.[^6]
+The classic finding is raised protein with a normal cell count (albuminocytological dissociation). Protein can be normal in the first week, and more than 50 cells/µL suggests an alternative diagnosis.[^1]
 
 </details>
 
 
 <details class="callout callout-question"><summary>What are the incidence of Guillain-Barré syndrome and its usual antecedents?</summary>
 
-About 1–2 per 100,000 per year, rising ~20% per decade of age; most patients report a respiratory or GI infection (especially Campylobacter) within the preceding 6 weeks, usually 1–3 weeks before onset.[^19]
+The incidence is about 1–2 per 100,000 per year, rising by about 20% per decade of age. Most patients report a respiratory or gastrointestinal infection (especially with *Campylobacter*) within the preceding 6 weeks.[^59]
 
 </details>
 
 
-<details class="callout callout-question"><summary>Which antiganglioside antibody is found in almost all patients with the ophthalmoplegic/Fisher variant, and which is linked to the axonal motor form?</summary>
+<details class="callout callout-question"><summary>Which antiganglioside antibody is found in most patients with Miller Fisher syndrome, and which is linked to the axonal motor form?</summary>
 
-Anti-GQ1b is found in almost all patients with ophthalmoplegia (Fisher syndrome); anti-GM1 (and anti-GD1a) mark a motor/axonal presentation, especially after Campylobacter infection.[^20]
+Anti-GQ1b is found in most patients with Miller Fisher syndrome. Anti-GM1 (and anti-GD1a) antibodies are associated with a motor or axonal presentation, which is linked to *Campylobacter* infection.[^1]
 
 </details>
 
 
 <details class="callout callout-question"><summary>At what vital capacity should ventilation be considered in GBS, and what is the IVIg regimen?</summary>
 
-Consider elective ventilation at FVC ≤20 mL/kg (almost inevitable at ≤10 mL/kg), with bulbar weakness and falling respiratory pressures as additional triggers; IVIg 0.4 g/kg/day for 5 days, or plasma exchange 12–15 L over 4–5 exchanges — equivalent, not to be given one straight after the other.[^6]
+Consider elective ventilation at an FVC of 20 mL/kg or less (it is almost inevitable at 10 mL/kg or less), with bulbar weakness and falling respiratory pressures as additional triggers. Treatment is IVIg 0.4 g/kg/day for 5 days, or plasma exchange of 12–15 L over 4–5 exchanges, but not one straight after the other.[^1]
 
 </details>
 
 
-## See also
-- **Differential:**
-  - [Myasthenia Gravis](/notes/myasthenia-gravis/) — myasthenia has no sensory loss and preserved reflexes; GBS has areflexia.
-  - [Peripheral Neuropathy](/notes/peripheral-neuropathy/) — chronic counterpart CIDP responds to steroids (GBS does not).
-- **Complications & sequelae:**
-  - [Brain-stem Syndromes and Cranial Nerve Disorders](/notes/brain-stem-syndromes-and-cranial-nerve-disorders/) — a common cause of bilateral facial palsy.
+## Sources and credits
+- These are Dr Rajan's personal study notes, summarised in his own words from the sources below.
+- Textbooks:
+  - Ropper AH, Samuels MA, Klein JP, Prasad S. *Adams and Victor's Principles of Neurology*. 12th ed. New York: McGraw Hill; 2023, ch. 43 (Diseases of the Peripheral Nerves), used for general clinical description only.
+- Guidelines and official pages:
+  - European Academy of Neurology and Peripheral Nerve Society. van Doorn PA, et al. *Guideline on diagnosis and treatment of Guillain-Barré syndrome*. J Peripher Nerv Syst 2023;28:535–63 (also Eur J Neurol 2023;30:3646–74). https://doi.org/10.1111/jns.12594
+  - German, Austrian and Swiss neurological societies. Sommer C, et al. *Treatment of immune-mediated neuropathies*. Neurol Res Pract 2026;8. https://doi.org/10.1186/s42466-026-00550-z
+  - International expert consensus. Leonhard SE, et al. *Diagnosis and management of Guillain-Barré syndrome in ten steps*. Nat Rev Neurol 2019;15:671–83. https://doi.org/10.1038/s41582-019-0250-9
+  - European Academy of Neurology and Peripheral Nerve Society. Van den Bergh PYK, et al. *Guideline on chronic inflammatory demyelinating polyradiculoneuropathy* (abstract). J Peripher Nerv Syst 2021;26:242–68. https://doi.org/10.1111/jns.12455
+  - American Academy of Neurology. Hughes RAC, et al. *Immunotherapy for Guillain-Barré syndrome* (abstract). Neurology 2003;61:736–40. https://doi.org/10.1212/wnl.61.6.736
+  - Centers for Disease Control and Prevention (US). Rao AK, et al. *Clinical guidelines for diagnosis and treatment of botulism*. MMWR Recomm Rep 2021;70(2):1–30. https://doi.org/10.15585/mmwr.rr7002a1
+  - World Health Organization. *Zika virus* fact sheet, 2025. https://www.who.int/news-room/fact-sheets/detail/zika-virus
+  - World Health Organization. *Guillain-Barré syndrome, Peru*. Disease Outbreak News, 25 July 2023. https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON477
+  - US Food and Drug Administration. Safety communication on RSV vaccines, 7 January 2025. https://www.fda.gov/safety/medical-product-safety-information/fda-requires-guillain-barre-syndrome-gbs-warning-prescribing-information-rsv-vaccines-abrysvo-and
+- Product information (UK SmPC, medicines.org.uk): Privigen 100 mg/ml solution for infusion (CSL Behring).
+- The individual studies are cited in the numbered references.
+- No text, figures or tables are reproduced from any source. The variants table is his own summary of published descriptions.
+- For learning only. This is not medical advice, and it is not a substitute for current national and local guidance, the product's SmPC, or senior advice. Check any dose against the SmPC or your local formulary before use.
 
-[^1]: EAN/PNS GBS guideline 2023, https://doi.org/10.1111/jns.12594; Sejvar et al., Neuroepidemiology 2011, https://doi.org/10.1159/000324710
-[^2]: EAN/PNS GBS guideline 2023; Davidson's 21e, Ch. 26
-[^3]: Davidson's 21e, Ch. 26; EAN/PNS GBS guideline 2023
-[^4]: Lawn et al., Arch Neurol 2001, https://doi.org/10.1001/archneur.58.6.893; Davidson's 21e, Ch. 26; EAN/PNS GBS guideline 2023
-[^5]: Davidson's 21e, Ch. 26
-[^6]: EAN/PNS GBS guideline 2023
-[^7]: EAN/PNS GBS guideline 2023; Davidson's 21e, Ch. 26; Adams & Victor's Neurology 12e, Ch. 43
-[^8]: Davidson's 21e, Ch. 26; Leonhard et al., Nat Rev Neurol 2019, https://doi.org/10.1038/s41582-019-0250-9
-[^9]: EAN/PNS GBS guideline 2023; Lawn et al., Arch Neurol 2001; Davidson's 21e, Ch. 26
-[^10]: Harrison's 20e, Ch. 439
-[^11]: Harrison's 20e, Ch. 439; Lawn et al., 2001; EAN/PNS GBS guideline 2023
-[^12]: Harrison's 20e, Ch. 439; EAN/PNS GBS guideline 2023
-[^13]: Adams & Victor's Neurology 12e, Ch. 43
-[^14]: Sejvar et al., Neuroepidemiology 2011; Adams & Victor's Neurology 12e, Ch. 43
-[^15]: Salmon et al., Lancet 2013, https://doi.org/10.1016/S0140-6736(12)62189-8; EAN/PNS GBS guideline 2023
-[^16]: Adams & Victor's Neurology 12e, Ch. 43; EAN/PNS GBS guideline 2023
-[^17]: Lawn et al., Arch Neurol 2001; EAN/PNS GBS guideline 2023; Adams & Victor's Neurology 12e, Ch. 43
-[^18]: EAN/PNS GBS guideline 2023; Lawn et al., 2001
-[^19]: EAN/PNS GBS guideline 2023; Sejvar et al., 2011; Adams & Victor's Neurology 12e, Ch. 43
-[^20]: Adams & Victor's Neurology 12e, Ch. 43; Harrison's 20e, Ch. 439
+## See also
+- **Complications & sequelae:**
+  - [Brain-stem Syndromes and Cranial Nerve Disorders](/notes/brain-stem-syndromes-and-cranial-nerve-disorders/): GBS is one cause of bilateral facial palsy.
+
+[^1]: van Doorn PA, et al. J Peripher Nerv Syst 2023;28:535–63, [doi:10.1111/jns.12594](<https://doi.org/10.1111/jns.12594>)
+[^2]: Sejvar JJ, et al. Neuroepidemiology 2011;36:123–33, [doi:10.1159/000324710](<https://doi.org/10.1159/000324710>)
+[^3]: van Doorn PA, et al. J Peripher Nerv Syst 2023;28:535–63, [doi:10.1111/jns.12594](<https://doi.org/10.1111/jns.12594>); Doets AY, et al. Brain 2018;141:2866–77, [doi:10.1093/brain/awy232](<https://doi.org/10.1093/brain/awy232>)
+[^4]: Leonhard SE, et al. Nat Rev Neurol 2019;15:671–83, [doi:10.1038/s41582-019-0250-9](<https://doi.org/10.1038/s41582-019-0250-9>)
+[^5]: van Doorn PA, et al. J Peripher Nerv Syst 2023;28:535–63, [doi:10.1111/jns.12594](<https://doi.org/10.1111/jns.12594>); Leonhard SE, et al. Nat Rev Neurol 2019;15:671–83, [doi:10.1038/s41582-019-0250-9](<https://doi.org/10.1038/s41582-019-0250-9>)
+[^6]: van den Berg B, et al. Neurology 2013;80:1650–4, [doi:10.1212/WNL.0b013e3182904fcc](<https://doi.org/10.1212/WNL.0b013e3182904fcc>)
+[^7]: van Doorn PA, et al. J Peripher Nerv Syst 2023;28:535–63, [doi:10.1111/jns.12594](<https://doi.org/10.1111/jns.12594>); Walgaard C, et al. Neurology 2011;76:968–75, [doi:10.1212/WNL.0b013e3182104407](<https://doi.org/10.1212/WNL.0b013e3182104407>)
+[^8]: Pacut P, et al. Ann Clin Transl Neurol 2026;13:639–40, [doi:10.1002/acn3.70289](<https://doi.org/10.1002/acn3.70289>); Theuriet J, et al. J Peripher Nerv Syst 2024;29:567–9, [doi:10.1111/jns.12668](<https://doi.org/10.1111/jns.12668>)
+[^9]: Sommer C, et al. Neurol Res Pract 2026;8, [doi:10.1186/s42466-026-00550-z](<https://doi.org/10.1186/s42466-026-00550-z>)
+[^10]: Leonhard SE, et al. Nat Rev Neurol 2019;15:671–83, [doi:10.1038/s41582-019-0250-9](<https://doi.org/10.1038/s41582-019-0250-9>); Sommer C, et al. Neurol Res Pract 2026;8, [doi:10.1186/s42466-026-00550-z](<https://doi.org/10.1186/s42466-026-00550-z>)
+[^11]: van Doorn PA, et al. J Peripher Nerv Syst 2023;28:535–63, [doi:10.1111/jns.12594](<https://doi.org/10.1111/jns.12594>); Hughes RAC, et al. Cochrane Database Syst Rev 2016;10:CD001446, [doi:10.1002/14651858.CD001446.pub5](<https://doi.org/10.1002/14651858.CD001446.pub5>)
+[^12]: Walgaard C, et al. Lancet Neurol 2021;20:275–83, [doi:10.1016/S1474-4422(20)30494-4](<https://doi.org/10.1016/S1474-4422(20)30494-4>)
+[^13]: Hughes RAC, et al. Neurology 2003;61:736–40, [doi:10.1212/wnl.61.6.736](<https://doi.org/10.1212/wnl.61.6.736>)
+[^14]: Wakerley BR, Yuki N. J Neurol Neurosurg Psychiatry 2014;85:339–44, [doi:10.1136/jnnp-2013-305397](<https://doi.org/10.1136/jnnp-2013-305397>)
+[^15]: Doets AY, et al. Brain 2018;141:2866–77, [doi:10.1093/brain/awy232](<https://doi.org/10.1093/brain/awy232>)
+[^16]: Leonhard SE, et al. Neurology 2022;99:e1299–313, [doi:10.1212/WNL.0000000000200885](<https://doi.org/10.1212/WNL.0000000000200885>)
+[^17]: World Health Organization. Guillain-Barré syndrome, Peru. Disease Outbreak News, 25 July 2023, https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON477
+[^18]: Viswanathan R, et al. Am J Trop Med Hyg 2026;115:603–11, [doi:10.4269/ajtmh.25-0679](<https://doi.org/10.4269/ajtmh.25-0679>)
+[^19]: World Health Organization. Zika virus fact sheet, 6 November 2025, https://www.who.int/news-room/fact-sheets/detail/zika-virus
+[^20]: Cao-Lormeau VM, et al. Lancet 2016;387:1531–9, [doi:10.1016/S0140-6736(16)00562-6](<https://doi.org/10.1016/S0140-6736(16)00562-6>)
+[^21]: Parra B, et al. N Engl J Med 2016;375:1513–23, [doi:10.1056/NEJMoa1605564](<https://doi.org/10.1056/NEJMoa1605564>)
+[^22]: Papri N, et al. Nat Rev Neurol 2021;17:285–96, [doi:10.1038/s41582-021-00467-y](<https://doi.org/10.1038/s41582-021-00467-y>)
+[^23]: Shibeshi MS, et al. Pediatric Health Med Ther 2023;14:107–15, [doi:10.2147/PHMT.S401461](<https://doi.org/10.2147/PHMT.S401461>)
+[^24]: Islam B, et al. BMJ Open 2018;8:e022862, [doi:10.1136/bmjopen-2018-022862](<https://doi.org/10.1136/bmjopen-2018-022862>)
+[^25]: Chakraborty T, et al. Neurocrit Care 2020;32:113–20, [doi:10.1007/s12028-019-00781-w](<https://doi.org/10.1007/s12028-019-00781-w>)
+[^26]: Lawn ND, et al. Arch Neurol 2001;58:893–8, [doi:10.1001/archneur.58.6.893](<https://doi.org/10.1001/archneur.58.6.893>)
+[^27]: Walgaard C, et al. Ann Neurol 2010;67:781–7, [doi:10.1002/ana.21976](<https://doi.org/10.1002/ana.21976>); Leonhard SE, et al. Nat Rev Neurol 2019;15:671–83, [doi:10.1038/s41582-019-0250-9](<https://doi.org/10.1038/s41582-019-0250-9>)
+[^28]: Luijten LWG, et al. J Neurol Neurosurg Psychiatry 2023;94:300–8, [doi:10.1136/jnnp-2022-329937](<https://doi.org/10.1136/jnnp-2022-329937>)
+[^29]: Sommer C, et al. Neurol Res Pract 2026;8, [doi:10.1186/s42466-026-00550-z](<https://doi.org/10.1186/s42466-026-00550-z>); Leonhard SE, et al. Nat Rev Neurol 2019;15:671–83, [doi:10.1038/s41582-019-0250-9](<https://doi.org/10.1038/s41582-019-0250-9>)
+[^30]: Walgaard C, et al. Neurocrit Care 2017;26:6–13, [doi:10.1007/s12028-016-0311-5](<https://doi.org/10.1007/s12028-016-0311-5>)
+[^31]: Privigen 100 mg/ml solution for infusion. SmPC. CSL Behring UK, revised 2 June 2025, sections 4.2 and 4.4, https://www.medicines.org.uk/emc/product/6428/smpc
+[^32]: Ruts L, et al. Neurology 2010;74:1680–6, [doi:10.1212/WNL.0b013e3181e07d14](<https://doi.org/10.1212/WNL.0b013e3181e07d14>)
+[^33]: ClinicalTrials.gov NCT04701164, https://clinicaltrials.gov/study/NCT04701164
+[^34]: Kroon HA, et al. American Academy of Neurology annual meeting 2026, abstract S21.002, https://aan.com/MSA/Public/Events/AbstractDetails/61617
+[^35]: Annexon. Press release, 10 December 2026, https://finviz.com/news/432605/annexon-announces-positive-regulatory-developments-with-european-chmp-and-us-fda-for-tanruprubart-in-guillain-barre-syndrome
+[^36]: Kuwabara S, et al. J Peripher Nerv Syst 2024;29:339–49, [doi:10.1111/jns.12646](<https://doi.org/10.1111/jns.12646>)
+[^37]: Van den Bergh PYK, et al. J Peripher Nerv Syst 2021;26:242–68, [doi:10.1111/jns.12455](<https://doi.org/10.1111/jns.12455>)
+[^38]: Afifi AK. J Family Community Med 1994;1:30–4, https://pmc.ncbi.nlm.nih.gov/articles/PMC3437179/
+[^39]: McKhann GM, et al. Ann Neurol 1993;33:333–42, [doi:10.1002/ana.410330402](<https://doi.org/10.1002/ana.410330402>)
+[^40]: Ho TW, et al. Brain 1995;118:597–605, [doi:10.1093/brain/118.3.597](<https://doi.org/10.1093/brain/118.3.597>)
+[^41]: Salmon DA, et al. Lancet 2013;381:1461–8, [doi:10.1016/S0140-6736(12)62189-8](<https://doi.org/10.1016/S0140-6736(12)62189-8>)
+[^42]: Stowe J, et al. Nat Commun 2025;16:11496, [doi:10.1038/s41467-025-66280-z](<https://doi.org/10.1038/s41467-025-66280-z>)
+[^43]: Wu J, et al. JAMA Netw Open 2026;9:e2647924, [doi:10.1001/jamanetworkopen.2026.47924](<https://doi.org/10.1001/jamanetworkopen.2026.47924>)
+[^44]: US Food and Drug Administration. Safety communication, 7 January 2025, https://www.fda.gov/safety/medical-product-safety-information/fda-requires-guillain-barre-syndrome-gbs-warning-prescribing-information-rsv-vaccines-abrysvo-and
+[^45]: Simpson KMJ, et al. Vaccine 2027;97:129366, [doi:10.1016/j.vaccine.2026.129366](<https://doi.org/10.1016/j.vaccine.2026.129366>)
+[^46]: van Doorn PA, et al. J Peripher Nerv Syst 2023;28:535–63, [doi:10.1111/jns.12594](<https://doi.org/10.1111/jns.12594>); Simpson KMJ, et al. Vaccine 2027;97:129366, [doi:10.1016/j.vaccine.2026.129366](<https://doi.org/10.1016/j.vaccine.2026.129366>)
+[^47]: Hafer-Macko CE, et al. Ann Neurol 1996;39:625–35, [doi:10.1002/ana.410390512](<https://doi.org/10.1002/ana.410390512>)
+[^48]: Leonhard SE, et al. Nat Rev Neurol 2019;15:671–83, [doi:10.1038/s41582-019-0250-9](<https://doi.org/10.1038/s41582-019-0250-9>); van Doorn PA, et al. J Peripher Nerv Syst 2023;28:535–63, [doi:10.1111/jns.12594](<https://doi.org/10.1111/jns.12594>); Wakerley BR, Yuki N. J Neurol Neurosurg Psychiatry 2014;85:339–44, [doi:10.1136/jnnp-2013-305397](<https://doi.org/10.1136/jnnp-2013-305397>)
+[^49]: Feasby TE, et al. Brain 1986;109:1115–26, [doi:10.1093/brain/109.6.1115](<https://doi.org/10.1093/brain/109.6.1115>)
+[^50]: Ho TW, et al. Brain 1995;118:597–605, [doi:10.1093/brain/118.3.597](<https://doi.org/10.1093/brain/118.3.597>); Leonhard SE, et al. Neurology 2022;99:e1299–313, [doi:10.1212/WNL.0000000000200885](<https://doi.org/10.1212/WNL.0000000000200885>)
+[^51]: Rostami A, Gregorian SK. Cell Immunol 1991;132:433–41, [doi:10.1016/0008-8749(91)90040-i](<https://doi.org/10.1016/0008-8749(91)90040-i>)
+[^52]: Lawn ND, et al. Arch Neurol 2001;58:893–8, [doi:10.1001/archneur.58.6.893](<https://doi.org/10.1001/archneur.58.6.893>); Leonhard SE, et al. Nat Rev Neurol 2019;15:671–83, [doi:10.1038/s41582-019-0250-9](<https://doi.org/10.1038/s41582-019-0250-9>)
+[^53]: Rumalla K, et al. J Clin Neuromuscul Dis 2017;18:207–17, [doi:10.1097/CND.0000000000000157](<https://doi.org/10.1097/CND.0000000000000157>)
+[^54]: Chevret S, et al. Cochrane Database Syst Rev 2017;2:CD001798, [doi:10.1002/14651858.CD001798.pub3](<https://doi.org/10.1002/14651858.CD001798.pub3>)
+[^55]: van Doorn PA, et al. J Peripher Nerv Syst 2023;28:535–63, [doi:10.1111/jns.12594](<https://doi.org/10.1111/jns.12594>); Hughes RAC, et al. Cochrane Database Syst Rev 2014;(9):CD002063, [doi:10.1002/14651858.CD002063.pub6](<https://doi.org/10.1002/14651858.CD002063.pub6>)
+[^56]: Latronico N, Bolton CF. Lancet Neurol 2011;10:931–41, [doi:10.1016/S1474-4422(11)70178-8](<https://doi.org/10.1016/S1474-4422(11)70178-8>)
+[^57]: Ropper AH, et al. Adams and Victor's Principles of Neurology. 12th ed. McGraw Hill; 2023, ch. 43
+[^58]: Rao AK, et al. MMWR Recomm Rep 2021;70(2):1–30, [doi:10.15585/mmwr.rr7002a1](<https://doi.org/10.15585/mmwr.rr7002a1>)
+[^59]: van Doorn PA, et al. J Peripher Nerv Syst 2023;28:535–63, [doi:10.1111/jns.12594](<https://doi.org/10.1111/jns.12594>); Sejvar JJ, et al. Neuroepidemiology 2011;36:123–33, [doi:10.1159/000324710](<https://doi.org/10.1159/000324710>)

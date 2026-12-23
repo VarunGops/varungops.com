@@ -76,3 +76,13 @@ test.describe('without JavaScript', () => {
     await page.locator('a[data-footnote-ref]').first().click(); expect(page.url()).toContain('#user-content-fn-'); await expect(page.locator('#user-content-fn-1')).toBeVisible();
   });
 });
+test('a table of up to three columns fits a phone, so no column is hidden off screen', async ({ page }) => {
+  test.skip(!isPhone(page), 'wide screens have the room');
+  const slugs = readFileSync('src/content/finder.json', 'utf8').match(/(?<="note": ")[^"]+/g).filter((s, i, a) => a.indexOf(s) === i && live(s));
+  for (const s of slugs) {
+    await page.goto(`/notes/${s}/`);
+    const hidden = await page.evaluate(() => { document.querySelectorAll('main details').forEach(d => { d.open = true; });
+      return [...document.querySelectorAll('.note table')].filter(t => t.rows[0].cells.length < 4 && t.scrollWidth > t.clientWidth + 1).map(t => `${t.rows[0].innerText} ${t.scrollWidth}>${t.clientWidth}`); });
+    expect(hidden, s).toEqual([]);
+  }
+});

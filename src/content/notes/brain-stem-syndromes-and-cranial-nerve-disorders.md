@@ -387,6 +387,10 @@ HSV-1 (DNA found in the geniculate ganglion and in facial nerve fluid); untreate
 - No text, figures or tables are reproduced from any source. The tables here are his own summaries of published criteria.
 - For learning only. This is not medical advice, and it is not a substitute for current national and local guidance, the product's SmPC, or senior advice. Check any dose against the SmPC or your local formulary before use.
 
+## See also
+- **Related & same-system:**
+  - [Guillain-Barré Syndrome](/notes/guillain-barre-syndrome/) — an important cause of bilateral facial palsy.
+
 [^1]: Davidson's Principles and Practice of Medicine. 21st ed. Churchill Livingstone Elsevier; 2010, ch. 26
 [^2]: Ropper AH, et al. Adams and Victor's Principles of Neurology. 12th ed. McGraw Hill; 2023, ch. 33
 [^3]: Ruchalski K, Hathout GM. Radiol Res Pract 2012;2012:258524, [doi:10.1155/2012/258524](<https://doi.org/10.1155/2012/258524>); Silverman IE, et al. Arch Neurol 1995;52:635–8, [doi:10.1001/archneur.1995.00540300117021](<https://doi.org/10.1001/archneur.1995.00540300117021>)

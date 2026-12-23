@@ -352,7 +352,11 @@ html[data-art-page="hands"]::before,html[data-art-page="eyes"]::before{opacity:.
 .note strong{color:var(--fg)}
 .note{overflow-wrap:anywhere}.note table{overflow-wrap:normal}
 /* a wide table scrolls sideways on a phone; without this its last columns are cut off */
-@media (max-width:720px){.note table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}.note th,.note td{min-width:8.5em}.note th:first-child,.note td:first-child{min-width:5em}}
+@media (max-width:720px){.note table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}.note th,.note td{min-width:8.5em}.note th:first-child,.note td:first-child{min-width:5em}
+  /* up to three columns fit, so nothing is hidden: the main column was off screen */
+  .note table:not(:has(th:nth-child(4))) :is(th,td){min-width:4.6em;padding-inline:5px;overflow-wrap:anywhere;hyphens:auto;-webkit-hyphens:auto}
+  .note table:not(:has(th:nth-child(4))) :is(th,td):first-child{min-width:5em;overflow-wrap:normal}
+  .note .callout table:not(:has(th:nth-child(4))) :is(th,td):first-child{min-width:6.2em;overflow-wrap:anywhere}}
 .note ol{padding-left:1.3em;color:var(--dim)}
 .note ol li{padding-left:0}.note ol li::before{display:none}
 .callout{margin:1.4em 0;padding:14px 18px;border-radius:10px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03)}

@@ -324,7 +324,7 @@ In **communicating** HCP the block lies beyond the 4th-ventricle outlets, so pre
 
 ## See also
 - **Causes & risk factors:** [Subarachnoid Hemorrhage and Cerebral Aneurysms](/notes/subarachnoid-hemorrhage-and-cerebral-aneurysms/) — post-hemorrhagic communicating hydrocephalus.
-- **Related & same-system:** [Epilepsy Surgery](/notes/epilepsy-surgery/) · Functional Neurosurgery — companion neuroendoscopic/functional notes.
+- **Related & same-system:** [Epilepsy Surgery](/notes/epilepsy-surgery/) · [Functional Neurosurgery](/notes/functional-neurosurgery/) — companion neuroendoscopic/functional notes.
 
 [^1]: Greenberg MS. Handbook of Neurosurgery. 10th ed. Thieme; 2023, hydrocephalus chapter
 [^2]: Isaacs AM, et al. PLoS One 2018;13:e0204926, [doi:10.1371/journal.pone.0204926](<https://doi.org/10.1371/journal.pone.0204926>)

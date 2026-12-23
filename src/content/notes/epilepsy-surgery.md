@@ -290,6 +290,7 @@ When the seizure focus lies in **eloquent cortex** that cannot be resected safel
 - For learning only. This is not medical advice, and it is not a substitute for current national and local guidance, the product's SmPC, or senior advice. Check any dose against the SmPC or your local formulary before use.
 
 ## See also
+- **Management & procedures:** [Functional Neurosurgery](/notes/functional-neurosurgery/): DBS, VNS and stereotactic technique shared with neuromodulation here. Radiation Neurosurgery: Radiotherapy and Stereotactic Radiosurgery: radiosurgery for epileptogenic lesions.
 - **Related & same-system:** Epilepsy and Seizures: seizure classification, semiology and medical (antiseizure medication) management. Seizure Disorders in Children: pediatric epilepsy syndromes (such as Lennox–Gastaut). [Hydrocephalus and CSF Shunts](/notes/hydrocephalus-and-csf-shunts/): companion neuroendoscopic/functional-neurosurgery note.
 
 [^1]: Kwan P, Brodie MJ. N Engl J Med 2000;342:314–9, [doi:10.1056/NEJM200002033420503](<https://doi.org/10.1056/NEJM200002033420503>); Chen Z, et al. JAMA Neurol 2018;75:279–86, [doi:10.1001/jamaneurol.2017.3949](<https://doi.org/10.1001/jamaneurol.2017.3949>)
