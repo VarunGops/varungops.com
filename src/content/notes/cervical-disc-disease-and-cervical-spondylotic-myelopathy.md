@@ -46,7 +46,7 @@ In the **lumbar** spine a typical posterolateral herniated disc spares the root 
 Clinical specifics:
 - **C4 radiculopathy is not common**, and it may produce non-radiating axial neck pain.[^4]
 - **Lower cervical radiculopathy** (most often **C7**, and also C6) occasionally presents with chest pain that mimics cardiac pain (**cervical angina or pseudo-angina**), so coronary disease must be excluded first.[^5]
-- Involvement of the **T1** nerve root (for example from a T1–2 disc) may produce a **partial Horner's syndrome**. This helps to separate it from C8 radiculopathy, which does not normally cause one.[^6]
+- Involvement of the **T1** nerve root (for example from a T1–2 disc) may produce a **partial [Horner's syndrome](/notes/horners-syndrome/)**. This helps to separate it from C8 radiculopathy, which does not normally cause one.[^6]
 
 ## Cervical radiculopathy — root syndromes
 The **C7 root is the one most often affected (C6–7 disc), followed by C6 (C5–6 disc)**, while C5 and C8 radiculopathies are less common. In a population study, a confirmed disc protrusion was responsible for about a fifth of cases (21.9%), and about two-thirds (68.4%) were related to spondylosis, disc or both.[^7]

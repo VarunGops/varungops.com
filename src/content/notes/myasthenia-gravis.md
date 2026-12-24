@@ -233,7 +233,8 @@ A cholinergic crisis (anticholinesterase over-dosage) gives rising weakness **pl
 
 
 
-Name the two classes of targeted biologic that act on complement and on IgG recycling in generalized MG.::Complement C5 inhibitors (eculizumab, ravulizumab, zilucoplan, gefurulimab, cemdisiran) and FcRn blockers (efgartigimod, rozanolixizumab, nipocalimab).[^20]
+
+
 
 ## Test yourself
 
@@ -260,7 +261,7 @@ Anti-acetylcholine receptor (AChR) antibody.[^1] [^2]
 
 <details class="callout callout-question"><summary>What is the first-line symptomatic drug for myasthenia gravis and how is it dosed?</summary>
 
-Pyridostigmine, started low (e.g. 30–60 mg) and titrated, every 3–6 hours while awake; most need about 180 mg/day, and doses above about 360–450 mg/day rarely help.[^1] [^21]
+Pyridostigmine, started low (e.g. 30–60 mg) and titrated, every 3–6 hours while awake; most need about 180 mg/day, and doses above about 360–450 mg/day rarely help.[^1] [^20]
 
 </details>
 
@@ -302,7 +303,7 @@ Myasthenia gravis shows a decremental response at slow rates; LEMS has a low bas
 
 <details class="callout callout-question"><summary>What defines MGFA class V?</summary>
 
-Intubation, with or without mechanical ventilation, except during routine post-operative management (a feeding tube without intubation is class IVb).[^22]
+Intubation, with or without mechanical ventilation, except during routine post-operative management (a feeding tube without intubation is class IVb).[^21]
 
 </details>
 
@@ -310,6 +311,13 @@ Intubation, with or without mechanical ventilation, except during routine post-o
 <details class="callout callout-question"><summary>Which patients benefit from thymectomy according to the MGTX trial and the 2020 consensus guidance?</summary>
 
 Non-thymomatous, AChR-positive generalized MG, ideally early in the disease in patients aged about 18–50 (MGTX enrolled 18–65); not recommended in MuSK-positive MG; any thymoma must be removed.[^19] [^5]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Name the two classes of targeted biologic that act on complement and on IgG recycling in generalized MG.</summary>
+
+Complement C5 inhibitors (eculizumab, ravulizumab, zilucoplan, gefurulimab, cemdisiran) and FcRn blockers (efgartigimod, rozanolixizumab, nipocalimab).[^22]
 
 </details>
 
@@ -350,6 +358,6 @@ Non-thymomatous, AChR-positive generalized MG, ideally early in the disease in p
 [^17]: Thomas CE et al. Neurology 1997;48:1253-60
 [^18]: NHS Specialist Pharmacy Service
 [^19]: Wolfe GI et al. N Engl J Med 2016
-[^20]: FDA approval announcements, 2017–2026
-[^21]: NHS Scotland Right Decisions
-[^22]: Jaretzki A et al. Neurology 2000
+[^20]: NHS Scotland Right Decisions
+[^21]: Jaretzki A et al. Neurology 2000
+[^22]: FDA approval announcements, 2017–2026

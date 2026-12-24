@@ -224,6 +224,13 @@ Ask every patient with back pain or sciatica about **bladder sensation and flow,
 </details>
 
 
+<details class="callout callout-question"><summary>Define a positive Lasègue (SLR) test and its accuracy.</summary>
+
+**Leg pain or paresthesia in the distribution of the patient's pain** (not back pain alone) on raising the straight leg, classically between about 30° and 60–70°; it mainly stretches **L5 and S1**; **sensitive (≈0.92) but not specific (≈0.28)**.[^5] [^18]
+
+</details>
+
+
 <details class="callout callout-question"><summary>Why might the SLR be negative yet the femoral stretch test positive?</summary>
 
 The herniation involves an **upper-lumbar root (L2/L3/L4)** — e.g. an upper-lumbar or far-lateral disc — which the SLR (tensing L5/S1) does not stretch.[^5]
@@ -251,10 +258,6 @@ Options: **microdiscectomy or standard open discectomy** (similar efficacy; micr
 
 </details>
 
-
-### Facts to remember
-
-- Define a positive Lasègue (SLR) test and its accuracy. :: **Leg pain or paresthesia in the distribution of the patient's pain** (not back pain alone) on raising the straight leg, classically between about 30° and 60–70°; it mainly stretches **L5 and S1**; **sensitive (≈0.92) but not specific (≈0.28)**.[^5] [^18]
 
 ## See also
 - **Related & same-system:**

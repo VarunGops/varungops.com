@@ -77,6 +77,10 @@ class Flashcards(unittest.TestCase):
         self.assertIn('<summary>What is CPP?</summary>\n\n**MAP − ICP**.^[S]', out)
         self.assertIn('<summary>Which?</summary>\n\n**This** (why).', out)
 
+    def test_a_card_that_asks_without_a_question_mark_folds_too(self):
+        out = callouts(flashcards('Name the red flags.::Fever; **sudden** onset.^[S]'))
+        self.assertIn('<summary>Name the red flags.</summary>\n\nFever; **sudden** onset.^[S]', out)
+
     def test_a_heading_that_is_only_a_tag_becomes_test_yourself(self):
         self.assertEqual(flashcards('## #flashcards/neurosurgery'), '## Test yourself')
 

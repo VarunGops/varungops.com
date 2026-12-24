@@ -220,6 +220,20 @@ A **dopamine agonist (cabergoline preferred)** — the prolactinoma is the **one
 </details>
 
 
+<details class="callout callout-question"><summary>Define pituitary apoplexy and its emergency management.</summary>
+
+Sudden expansion of a sellar tumor from hemorrhage/infarction causing headache ± visual loss, ocular palsy or reduced consciousness; give **hydrocortisone** (e.g. 100–200 mg IV then 2–4 mg/h), urgent MRI, joint neurosurgical/endocrine care; **surgery for severely reduced acuity, severe persistent/deteriorating field defects or falling consciousness**, otherwise conservative with close monitoring.[^22] [^23]
+
+</details>
+
+
+<details class="callout callout-question"><summary>List the key complications of transsphenoidal pituitary surgery.</summary>
+
+**CSF rhinorrhea/fistula (CSF leak), diabetes insipidus, delayed hyponatremia (SIADH)**, hypopituitarism (Addisonian crisis, hypothyroidism), secondary empty sella, meningitis, and (rare) ICA injury.[^2] [^1] [^30]
+
+</details>
+
+
 <details class="callout callout-question"><summary>Which sellar tumor is bimodal (peds + adult), calcifies, and arises from Rathke&#x27;s pouch remnants?</summary>
 
 **Adamantinomatous craniopharyngioma** — 30–50% diagnosed in childhood (peaks 5–15 and 45–60 years), calcified in ~90% of children / ~40% of adults, with solid + cystic (cholesterol-crystal) components.[^19] [^34]
@@ -233,12 +247,6 @@ A **dopamine agonist (cabergoline preferred)** — the prolactinoma is the **one
 
 </details>
 
-
-### Facts to remember
-
-Define **pituitary apoplexy** and its emergency management.::Sudden expansion of a sellar tumor from hemorrhage/infarction causing headache ± visual loss, ocular palsy or reduced consciousness; give **hydrocortisone** (e.g. 100–200 mg IV then 2–4 mg/h), urgent MRI, joint neurosurgical/endocrine care; **surgery for severely reduced acuity, severe persistent/deteriorating field defects or falling consciousness**, otherwise conservative with close monitoring.[^22] [^23]
-
-List the key complications of transsphenoidal pituitary surgery.::**CSF rhinorrhea/fistula (CSF leak), diabetes insipidus, delayed hyponatremia (SIADH)**, hypopituitarism (Addisonian crisis, hypothyroidism), secondary empty sella, meningitis, and (rare) ICA injury.[^2] [^1] [^30]
 
 ## See also
 - **Differential:** [Meningioma](/notes/meningioma/) — tuberculum-sellae meningioma as a sellar mimic.

@@ -6,6 +6,41 @@
     "note": "subarachnoid-hemorrhage-and-cerebral-aneurysms",
     "label": "Subarachnoid hemorrhage",
     "section": "Presentation"
+   },
+   {
+    "note": "headache-and-migraine",
+    "label": "Headache warning signs",
+    "section": "Screen for secondary headache first"
+   }
+  ]
+ },
+ {
+  "symptom": "Throbbing headache with nausea or dislike of light",
+  "to": [
+   {
+    "note": "headache-and-migraine",
+    "label": "Migraine",
+    "section": "Migraine"
+   }
+  ]
+ },
+ {
+  "symptom": "Severe pain around one eye that is red or watering",
+  "to": [
+   {
+    "note": "headache-and-migraine",
+    "label": "Cluster headache",
+    "section": "Cluster headache (migrainous neuralgia)"
+   }
+  ]
+ },
+ {
+  "symptom": "Headache that is worse on standing up",
+  "to": [
+   {
+    "note": "headache-and-migraine",
+    "label": "Low-pressure headache",
+    "section": "Low-CSF-pressure (orthostatic) headache and spontaneous intracranial hypotension"
    }
   ]
  },
@@ -106,6 +141,16 @@
     "note": "brain-stem-syndromes-and-cranial-nerve-disorders",
     "label": "Third-nerve palsy",
     "section": "Ocular motor nerve palsies (3rd, 4th, 6th)"
+   }
+  ]
+ },
+ {
+  "symptom": "Droopy eyelid with a small pupil",
+  "to": [
+   {
+    "note": "horners-syndrome",
+    "label": "Horner's syndrome",
+    "section": "Clinical Features"
    }
   ]
  },

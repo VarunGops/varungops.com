@@ -83,6 +83,8 @@ const NOTES = {
   'epilepsy-surg': ['epilepsy surgery', 'temporal lobectomy', 'drug-resistant epilepsy'],
   'functional-neuro': ['deep brain stimulation', 'focused ultrasound thalamotomy', 'microvascular decompression', 'intrathecal baclofen'],
   'guillain': ['guillain-barre', 'miller fisher syndrome'],
+  'headache': ['migraine', 'cluster headache', 'intracranial hypotension', 'trigeminal neuralgia', 'headache disorders'],
+  'horners': ['horner syndrome', 'cervical artery dissection', 'carotid artery dissection', 'carotid dissection'],
   'traumatic': ['traumatic brain injury','concussion', 'subdural hematoma'],
 };
 export const termsFor = slug => { const k = Object.keys(NOTES).find(k => slug.startsWith(k)); return k ? NOTES[k] : null; };

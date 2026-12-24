@@ -81,7 +81,7 @@ def flashcards(text):
         if re.match(r'^#flashcards/\S+\s*$', line): continue
         line = re.sub(r'\s+#flashcards/\S+', '', line)
         line = re.sub(r'==(.+?)==', r'**\1**', line)
-        m = re.match(r'^(?:- )?(?:Q::\s*)?([^>\s].*?\?)\s*::\s*(\S.*)$', line)
+        m = re.match(r'^(?:- )?(?:Q::\s*)?([^>\s].*?[?.])\s*::\s*(\S.*)$', line)
         if m: out += ['', f'> [!question]- {m.group(1)}', f'> {m.group(2)}', '']
         else: out.append(line)
     return '\n'.join(out)

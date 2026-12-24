@@ -202,30 +202,51 @@ Radioactive implants deliver a high local dose directly to a tumor while sparing
 
 ## Test yourself
 
+<details class="callout callout-question"><summary>Define stereotactic radiosurgery (SRS) and its classic indication.</summary>
+
+SRS uses stereotactic localization to deliver a **high, conformal radiation dose** — classically in **one session**, and by the AANS/CNS/ASTRO definition in up to five — through multiple non-coplanar beams with a very steep dose gradient. Classic indication: an **AVM ≤ 3 cm with a compact nidus** unsuitable for surgery; metastases are now among the commonest indications.[^1][^52]
+
+</details>
+
+
+<details class="callout callout-question"><summary>List the four &quot;R&#x27;s&quot; of radiobiology that justify fractionation.</summary>
+
+**Repair** of sublethal damage, **Reoxygenation** of hypoxic cells, **Repopulation**, and **Redistribution/reassortment** through the cell cycle (mitotic cells are most sensitive).[^1][^2]
+
+</details>
+
+
+<details class="callout callout-question"><summary>Compare the radiation source of the Gamma Knife, LINAC and CyberKnife.</summary>
+
+**Gamma Knife** — gamma rays from ⁶⁰Co sources (201 in older models, 192 in Perfexion/Icon), submillimeter accuracy; **LINAC** — x-rays produced by electrons striking a target (flexible, economical); **CyberKnife** — a compact LINAC on a robotic arm (non-isocentric, real-time image guidance, treats moving/extracranial targets).[^1][^2]
+
+</details>
+
+
 <details class="callout callout-question"><summary>What single-fraction marginal dose is used for vestibular schwannoma radiosurgery, and why has it come down?</summary>
 
-**12–14 Gy** at the tumor margin; lower doses than in early practice preserve hearing and facial/trigeminal function while keeping 5-year tumor control at 90–99%.[^52]
+**12–14 Gy** at the tumor margin; lower doses than in early practice preserve hearing and facial/trigeminal function while keeping 5-year tumor control at 90–99%.[^53]
 
 </details>
 
 
 <details class="callout callout-question"><summary>After SRS for a Spetzler–Martin I–II AVM, what is the obliteration rate and the key danger before obliteration?</summary>
 
-**≈ 80% obliterated at a median of about 3 years** (higher with higher marginal doses: ~65–70% at 15 Gy to ~85–90% at 20–25 Gy). Until obliteration there is **no protection against hemorrhage** (the latency period).[^53]
+**≈ 80% obliterated at a median of about 3 years** (higher with higher marginal doses: ~65–70% at 15 Gy to ~85–90% at 20–25 Gy). Until obliteration there is **no protection against hemorrhage** (the latency period).[^54]
 
 </details>
 
 
 <details class="callout callout-question"><summary>Which two normal CNS cell types are most vulnerable to radiation, and how can radiation necrosis be distinguished from recurrent tumor?</summary>
 
-**Vascular endothelium and oligodendroglia.** Necrosis shows **low choline on MR spectroscopy, higher ADC on DWI, and low uptake on PET** (amino-acid PET is more accurate than FDG); recurrent tumor shows the reverse. Conventional CT/MRI alone cannot reliably distinguish them.[^1][^54]
+**Vascular endothelium and oligodendroglia.** Necrosis shows **low choline on MR spectroscopy, higher ADC on DWI, and low uptake on PET** (amino-acid PET is more accurate than FDG); recurrent tumor shows the reverse. Conventional CT/MRI alone cannot reliably distinguish them.[^1][^55]
 
 </details>
 
 
 <details class="callout callout-question"><summary>What single-fraction dose limits apply to the optic apparatus and brainstem in SRS planning?</summary>
 
-**Optic nerves/chiasm: maximum ≤ 10 Gy** (≈ 1% risk of optic neuropathy; risk rises steeply above 12 Gy). **Brainstem: maximum 12.5 Gy** (< 5% risk).[^55][^56]
+**Optic nerves/chiasm: maximum ≤ 10 Gy** (≈ 1% risk of optic neuropathy; risk rises steeply above 12 Gy). **Brainstem: maximum 12.5 Gy** (< 5% risk).[^56][^57]
 
 </details>
 
@@ -239,25 +260,17 @@ Near the cord/medulla a significant dose still falls within millimeters of the m
 
 <details class="callout callout-question"><summary>A 70-year-old with a 2 cm vestibular schwannoma and useful hearing is a poor surgical candidate. What radiation options exist and what dose applies?</summary>
 
-Options are **single-session SRS** with a **marginal dose of 12–14 Gy** (5-year tumor control 90–99%; hearing preservation 41–79%) or **fractionated SRT**. Retrospective comparisons show similar tumor control and hearing preservation with the two approaches. Radiosurgery is particularly reasonable for poor operative candidates, older patients, bilateral lesions and residual or recurrent tumor.[^52][^1] See Vestibular Schwannoma and Cerebellopontine Angle Tumors.
+Options are **single-session SRS** with a **marginal dose of 12–14 Gy** (5-year tumor control 90–99%; hearing preservation 41–79%) or **fractionated SRT**. Retrospective comparisons show similar tumor control and hearing preservation with the two approaches. Radiosurgery is particularly reasonable for poor operative candidates, older patients, bilateral lesions and residual or recurrent tumor.[^53][^1] See Vestibular Schwannoma and Cerebellopontine Angle Tumors.
 
 </details>
 
 
 <details class="callout callout-question"><summary>Why does adding whole-brain radiotherapy to local treatment of brain metastases matter, and why is it now usually omitted?</summary>
 
-WBRT markedly reduces brain recurrence (Patchell: 70% → 18% after resection; Aoyama: 76.4% → 46.8% at 12 months after SRS) but does **not** improve survival and causes more cognitive decline (N0574). Current guidance therefore favors **SRS alone with close MRI surveillance** for limited metastases, cavity SRS after resection, and hippocampal-avoidance WBRT with memantine when WBRT is needed. Prognosis is estimated with the **Graded Prognostic Assessment** (age, KPS, number of brain metastases, extracranial disease).[^57][^58][^59][^60]
+WBRT markedly reduces brain recurrence (Patchell: 70% → 18% after resection; Aoyama: 76.4% → 46.8% at 12 months after SRS) but does **not** improve survival and causes more cognitive decline (N0574). Current guidance therefore favors **SRS alone with close MRI surveillance** for limited metastases, cavity SRS after resection, and hippocampal-avoidance WBRT with memantine when WBRT is needed. Prognosis is estimated with the **Graded Prognostic Assessment** (age, KPS, number of brain metastases, extracranial disease).[^58][^59][^60][^61]
 
 </details>
 
-
-### Facts to remember
-
-Define stereotactic radiosurgery (SRS) and its classic indication.::SRS uses stereotactic localization to deliver a **high, conformal radiation dose** — classically in **one session**, and by the AANS/CNS/ASTRO definition in up to five — through multiple non-coplanar beams with a very steep dose gradient. Classic indication: an **AVM ≤ 3 cm with a compact nidus** unsuitable for surgery; metastases are now among the commonest indications.[^1][^61]
-
-List the four "R's" of radiobiology that justify fractionation.::**Repair** of sublethal damage, **Reoxygenation** of hypoxic cells, **Repopulation**, and **Redistribution/reassortment** through the cell cycle (mitotic cells are most sensitive).[^1][^2]
-
-Compare the radiation source of the Gamma Knife, LINAC and CyberKnife.::**Gamma Knife** — gamma rays from ⁶⁰Co sources (201 in older models, 192 in Perfexion/Icon), submillimeter accuracy; **LINAC** — x-rays produced by electrons striking a target (flexible, economical); **CyberKnife** — a compact LINAC on a robotic arm (non-isocentric, real-time image guidance, treats moving/extracranial targets).[^1][^2]
 
 ## See also
 - **Related & same-system:** [Arteriovenous Malformations and Other Vascular Malformations](/notes/arteriovenous-malformations-and-other-vascular-malformations/) — AVM, the classic SRS indication; [Meningioma](/notes/meningioma/) — SRS/XRT for residual or aggressive lesions; [Pituitary Adenomas and Sellar Region Tumors](/notes/pituitary-adenomas-and-sellar-region-tumors/) — fractionated SRT for adenomas.
@@ -313,13 +326,13 @@ Compare the radiation source of the Gamma Knife, LINAC and CyberKnife.::**Gamma 
 [^49]: Estcourt LJ et al. BSH guidelines for the use of platelet transfusions. Br J Haematol 2017;176:365–94. [doi:10.1111/bjh.14423](<https://doi.org/10.1111/bjh.14423>)
 [^50]: Hall WA. Cancer 1998;82:1749–55. PMID 9576298
 [^51]: Laperriere NJ et al. Int J Radiat Oncol Biol Phys 1998;41:1005–11. [doi:10.1016/s0360-3016(98)00159-x](<https://doi.org/10.1016/s0360-3016(98)00159-x>)
-[^52]: Tsao MN et al. ISRS VS guideline 2017
-[^53]: Graffeo CS et al. ISRS guideline 2020
-[^54]: Albert NL et al. Neuro Oncol 2016
-[^55]: Milano MT et al. Int J Radiat Oncol Biol Phys 2021
-[^56]: QUANTEC: Mayo C et al. 2010
-[^57]: Patchell RA et al. JAMA 1998
-[^58]: Aoyama H et al. JAMA 2006
-[^59]: Brown PD et al. JAMA 2016
-[^60]: Gondi V et al. ASTRO guideline 2022
-[^61]: Barnett GH et al. J Neurosurg 2007
+[^52]: Barnett GH et al. J Neurosurg 2007
+[^53]: Tsao MN et al. ISRS VS guideline 2017
+[^54]: Graffeo CS et al. ISRS guideline 2020
+[^55]: Albert NL et al. Neuro Oncol 2016
+[^56]: Milano MT et al. Int J Radiat Oncol Biol Phys 2021
+[^57]: QUANTEC: Mayo C et al. 2010
+[^58]: Patchell RA et al. JAMA 1998
+[^59]: Aoyama H et al. JAMA 2006
+[^60]: Brown PD et al. JAMA 2016
+[^61]: Gondi V et al. ASTRO guideline 2022

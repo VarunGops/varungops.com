@@ -91,7 +91,7 @@ Idiopathic facial nerve palsy (**Bell's palsy**) is common, occurs at all ages a
 Hemifacial spasm usually starts in middle age, with intermittent twitching around one eye that spreads over the same side of the face over months or years; stress and talking make it worse.[^27] As in trigeminal neuralgia, the cause is usually an **artery looping against the nerve close to the brain stem**, most often the anterior inferior cerebellar artery (AICA) or the posterior inferior cerebellar artery (PICA). MRI is used to exclude a structural lesion such as a tumor.[^27] **Oral drugs are of limited benefit; botulinum toxin injections are the main treatment** (repeated about every 3–4 months), and microvascular decompression offers a long-term surgical option.[^28]
 
 ## Trigeminal neuropathy
-An isolated trigeminal sensory neuropathy is rare; it causes facial sensory loss on one or both sides and is associated in some patients with **scleroderma, Sjögren's syndrome or other connective tissue disease**.[^29] (Most people with trigeminal neuralgia do **not** have sensory loss on bedside testing; if it is present, image to look for a cause — see Headache and Migraine.)[^30] Reactivation of varicella-zoster virus (VZV) causes herpes zoster (within the trigeminal nerve, most often in the ophthalmic division, V1), which in a minority, particularly older people, is followed by post-herpetic neuralgia.[^31]
+An isolated trigeminal sensory neuropathy is rare; it causes facial sensory loss on one or both sides and is associated in some patients with **scleroderma, Sjögren's syndrome or other connective tissue disease**.[^29] (Most people with trigeminal neuralgia do **not** have sensory loss on bedside testing; if it is present, image to look for a cause — see [Headache and Migraine](/notes/headache-and-migraine/).)[^30] Reactivation of varicella-zoster virus (VZV) causes herpes zoster (within the trigeminal nerve, most often in the ophthalmic division, V1), which in a minority, particularly older people, is followed by post-herpetic neuralgia.[^31]
 
 ## Clinical Pearls
 
@@ -123,7 +123,7 @@ Vesicles in the ear or mouth indicate that a facial palsy is due to **herpes zos
 <aside class="callout callout-note">
 <p class="callout-title">Where the rest of trigeminal neuralgia lives</p>
 
-The points to carry from here are the **superior cerebellar artery** as the usual culprit, oxcarbazepine as an equal first choice, and microvascular decompression as the first-choice operation when a vessel compresses the nerve. The note's main trigeminal-neuralgia detail lives in Headache and Migraine.[^41]
+The points to carry from here are the **superior cerebellar artery** as the usual culprit, oxcarbazepine as an equal first choice, and microvascular decompression as the first-choice operation when a vessel compresses the nerve. The note's main trigeminal-neuralgia detail lives in [Headache and Migraine](/notes/headache-and-migraine/).[^41]
 
 </aside>
 
@@ -205,7 +205,7 @@ Painless, irregular **clonic contractions of one side of the face**, usually beg
 - **Aberrant regeneration** causes synkinesis (eyelid closure with mouth movement) and **"crocodile tears"** (tearing when eating), the latter from salivary fibers misdirected to the lacrimal gland.[^42]
 
 ### Cross-links
-The **ipsilateral Horner syndrome** of Wallenberg and its localizing pharmacology are in Horner's Syndrome.
+The **ipsilateral Horner syndrome** of Wallenberg and its localizing pharmacology are in [Horner's Syndrome](/notes/horners-syndrome/).
 
 
 
@@ -388,7 +388,10 @@ HSV-1 (DNA found in the geniculate ganglion and in facial nerve fluid); untreate
 - For learning only. This is not medical advice, and it is not a substitute for current national and local guidance, the product's SmPC, or senior advice. Check any dose against the SmPC or your local formulary before use.
 
 ## See also
+- **Complications & sequelae:**
+  - [Horner's Syndrome](/notes/horners-syndrome/) — the ipsilateral Horner of Wallenberg syndrome.
 - **Related & same-system:**
+  - [Headache and Migraine](/notes/headache-and-migraine/) — trigeminal neuralgia detail lives here.
   - [Guillain-Barré Syndrome](/notes/guillain-barre-syndrome/) — an important cause of bilateral facial palsy.
 
 [^1]: Davidson's Principles and Practice of Medicine. 21st ed. Churchill Livingstone Elsevier; 2010, ch. 26

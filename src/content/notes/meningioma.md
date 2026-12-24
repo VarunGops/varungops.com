@@ -179,6 +179,13 @@ In a modern series of WHO grade 1 meningiomas, 5-year recurrence/progression-fre
 </details>
 
 
+<details class="callout callout-question"><summary>State the Simpson grades I–V for meningioma removal.</summary>
+
+I = complete removal with excision of the dural attachment and abnormal bone; II = complete removal with **coagulation** of the dural attachment; III = complete removal **without** resection/coagulation of the dural attachment; IV = **subtotal** removal; V = **decompression ± biopsy**.[^17]
+
+</details>
+
+
 <details class="callout callout-question"><summary>What determines meningioma recurrence?</summary>
 
 **Extent of resection** (Simpson grade) and **WHO grade**. After total resection, recurrence-free rates were 93%/80%/68% at 5/10/15 years vs progression-free 63%/45%/9% after subtotal resection (Mirimanoff); modern series suggest Simpson I–III differ little for grade 1 tumors.[^14][^22]
@@ -200,20 +207,12 @@ In a modern series of WHO grade 1 meningiomas, 5-year recurrence/progression-fre
 </details>
 
 
-### Facts to remember
+<details class="callout callout-question"><summary>Name two classic CT features of meningioma.</summary>
 
-State the **Simpson grades I–V** for meningioma removal.::I = complete removal with excision of the dural attachment and abnormal bone; II = complete removal with **coagulation** of the dural attachment; III = complete removal **without** resection/coagulation of the dural attachment; IV = **subtotal** removal; V = **decompression ± biopsy**.[^17]
+**Hyperostosis** of the adjacent skull and a **broad-based, dural-attached, densely and homogeneously enhancing mass**, often hyperdense or calcified (psammomatous) on non-contrast CT.[^5] [^1]
 
+</details>
 
-
-
-
-
-
-
-
-
-Name two classic CT features of meningioma.::**Hyperostosis** of the adjacent skull and a **broad-based, dural-attached, densely and homogeneously enhancing mass**, often hyperdense or calcified (psammomatous) on non-contrast CT.[^5] [^1]
 
 ## See also
 - **Differential:** [Pituitary Adenomas and Sellar Region Tumors](/notes/pituitary-adenomas-and-sellar-region-tumors/) — tuberculum-sellae meningioma vs pituitary macroadenoma.
