@@ -85,6 +85,8 @@ const NOTES = {
   'guillain': ['guillain-barre', 'miller fisher syndrome'],
   'headache': ['migraine', 'cluster headache', 'intracranial hypotension', 'trigeminal neuralgia', 'headache disorders'],
   'horners': ['horner syndrome', 'cervical artery dissection', 'carotid artery dissection', 'carotid dissection'],
+  'huntington': ['huntington disease', 'huntington\'s disease', 'huntingtin', 'chorea'],
+  'idiopathic-intra': ['idiopathic intracranial hypertension', 'pseudotumor cerebri', 'papilledema', 'venous sinus stenting'],
   'traumatic': ['traumatic brain injury','concussion', 'subdural hematoma'],
 };
 export const termsFor = slug => { const k = Object.keys(NOTES).find(k => slug.startsWith(k)); return k ? NOTES[k] : null; };

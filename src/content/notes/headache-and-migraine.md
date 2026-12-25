@@ -372,7 +372,7 @@ For **spontaneous intracranial hypotension**, UK consensus allows up to 2 weeks 
 <aside class="callout callout-info">
 <p class="callout-title">Contrast with raised-pressure headache</p>
 
-Low-CSF-pressure headache is **postural (worse upright, relieved lying down)**. The textbook picture of headache from **raised intracranial pressure (ICP)** is the reverse (worse in the morning, and worse on bending, coughing or straining).[^146] In practice it is less tidy: in a trial of idiopathic intracranial hypertension, 84% had headache, and it most often looked like migraine (52%) or tension-type headache (22%).[^158] Both can cause a **false-localizing 6th-nerve palsy**. See Idiopathic Intracranial Hypertension and Raised Intracranial Pressure and Coma.
+Low-CSF-pressure headache is **postural (worse upright, relieved lying down)**. The textbook picture of headache from **raised intracranial pressure (ICP)** is the reverse (worse in the morning, and worse on bending, coughing or straining).[^146] In practice it is less tidy: in a trial of idiopathic intracranial hypertension, 84% had headache, and it most often looked like migraine (52%) or tension-type headache (22%).[^158] Both can cause a **false-localizing 6th-nerve palsy**. See [Idiopathic Intracranial Hypertension](/notes/idiopathic-intracranial-hypertension/) and Raised Intracranial Pressure and Coma.
 
 </aside>
 
@@ -544,6 +544,8 @@ A non-targeted epidural blood patch of at least 20 mL (up to 40 mL) of autologou
 - For learning only. This is not medical advice, and it is not a substitute for current national and local guidance, the product's SmPC, or senior advice. Check any dose against the SmPC or your local formulary before use.
 
 ## See also
+- **Differential:**
+  - [Idiopathic Intracranial Hypertension](/notes/idiopathic-intracranial-hypertension/): raised-pressure headache without a mass.
 - **Underlying anatomy / physiology / pathology:**
   - [Brain-stem Syndromes and Cranial Nerve Disorders](/notes/brain-stem-syndromes-and-cranial-nerve-disorders/): trigeminal neuralgia and cranial-nerve context.
 - **Related & same-system:**

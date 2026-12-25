@@ -45,6 +45,31 @@
   ]
  },
  {
+  "symptom": "Headache with double vision or brief dimming of sight",
+  "to": [
+   {
+    "note": "idiopathic-intracranial-hypertension",
+    "label": "Idiopathic intracranial hypertension",
+    "section": "Clinical Features"
+   }
+  ]
+ },
+ {
+  "symptom": "Whooshing in the ear in time with the pulse",
+  "to": [
+   {
+    "note": "idiopathic-intracranial-hypertension",
+    "label": "Idiopathic intracranial hypertension",
+    "section": "Epidemiology and opening pressure"
+   },
+   {
+    "note": "arteriovenous-malformations-and-other-vascular-malformations",
+    "label": "Dural arteriovenous fistula",
+    "section": "Dural Arteriovenous Fistula (dAVF)"
+   }
+  ]
+ },
+ {
   "symptom": "Headache with drowsiness, with or without fever",
   "to": [
    {
@@ -281,6 +306,21 @@
     "note": "encephalitis",
     "label": "Autoimmune encephalitis",
     "section": "Autoimmune (antibody-mediated) encephalitis"
+   },
+   {
+    "note": "huntingtons-disease",
+    "label": "Huntington's disease",
+    "section": "Clinical features"
+   }
+  ]
+ },
+ {
+  "symptom": "Jerky, fidgety movements that can't be controlled",
+  "to": [
+   {
+    "note": "huntingtons-disease",
+    "label": "Huntington's disease",
+    "section": "Clinical features"
    }
   ]
  },

@@ -157,7 +157,7 @@ NPH (**Hakim–Adams syndrome**, first described 1965)[^15] presents with a **tr
 </aside>
 
 
-(NPH is distinct from **idiopathic intracranial hypertension**, which has raised pressure without ventriculomegaly. See Idiopathic Intracranial Hypertension.)
+(NPH is distinct from **idiopathic intracranial hypertension**, which has raised pressure without ventriculomegaly. See [Idiopathic Intracranial Hypertension](/notes/idiopathic-intracranial-hypertension/).)
 
 ---
 
@@ -323,6 +323,7 @@ In **communicating** HCP the block lies beyond the 4th-ventricle outlets, so pre
 - For learning only. This is not medical advice, and it is not a substitute for current national and local guidance, the product's SmPC, or senior advice. Check any dose against the SmPC or your local formulary before use.
 
 ## See also
+- **Differential:** [Idiopathic Intracranial Hypertension](/notes/idiopathic-intracranial-hypertension/) — raised ICP but normal ventricle size, distinguishing it from NPH.
 - **Causes & risk factors:** [Subarachnoid Hemorrhage and Cerebral Aneurysms](/notes/subarachnoid-hemorrhage-and-cerebral-aneurysms/) — post-hemorrhagic communicating hydrocephalus.
 - **Related & same-system:** [Epilepsy Surgery](/notes/epilepsy-surgery/) · [Functional Neurosurgery](/notes/functional-neurosurgery/) — companion neuroendoscopic/functional notes.
 
