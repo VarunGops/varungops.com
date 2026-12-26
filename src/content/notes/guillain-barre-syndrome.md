@@ -297,6 +297,9 @@ Consider elective ventilation at an FVC of 20 mL/kg or less (it is almost inevit
 - For learning only. This is not medical advice, and it is not a substitute for current national and local guidance, the product's SmPC, or senior advice. Check any dose against the SmPC or your local formulary before use.
 
 ## See also
+- **Differential:**
+  - [Myasthenia Gravis](/notes/myasthenia-gravis/): myasthenia has no sensory loss and preserved reflexes; GBS has areflexia.
+  - [Peripheral Neuropathy](/notes/peripheral-neuropathy/): chronic counterpart CIDP responds to steroids (GBS does not).
 - **Complications & sequelae:**
   - [Brain-stem Syndromes and Cranial Nerve Disorders](/notes/brain-stem-syndromes-and-cranial-nerve-disorders/): GBS is one cause of bilateral facial palsy.
 

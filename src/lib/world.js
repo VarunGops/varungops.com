@@ -87,6 +87,14 @@ const NOTES = {
   'horners': ['horner syndrome', 'cervical artery dissection', 'carotid artery dissection', 'carotid dissection'],
   'huntington': ['huntington disease', 'huntington\'s disease', 'huntingtin', 'chorea'],
   'idiopathic-intra': ['idiopathic intracranial hypertension', 'pseudotumor cerebri', 'papilledema', 'venous sinus stenting'],
+  'lumbar': ['lumbar disc', 'lumbar disk', 'sciatica', 'cauda equina', 'lumbar radiculopathy'],
+  'meningioma': ['meningioma*'],
+  'myasthenia': ['myasthenia gravis', 'lambert-eaton'],
+  'neuromyelitis': ['neuromyelitis optica', 'autoimmune encephalitis', 'nmda receptor encephalitis', 'myelin oligodendrocyte glycoprotein'],
+  'parkinson-plus': ['multiple system atrophy', 'progressive supranuclear palsy', 'corticobasal', 'dementia with lewy bodies'],
+  'peripheral': ['peripheral neuropathy', 'polyneuropathy', 'carpal tunnel', 'charcot-marie-tooth', 'neuropathic pain'],
+  'pituitary': ['pituitary adenoma', 'pituitary adenomas', 'pituitary tumors', 'pituitary neuroendocrine', 'transsphenoidal', 'craniopharyngioma', 'acromegaly', 'cushing disease'],
+  'radiation-neuro': ['radiosurgery', 'stereotactic radiation', 'stereotactic radiotherapy', 'radiation necrosis', 'whole brain radiotherapy', 'whole brain radiation', 'cranial irradiation'],
   'traumatic': ['traumatic brain injury','concussion', 'subdural hematoma'],
 };
 export const termsFor = slug => { const k = Object.keys(NOTES).find(k => slug.startsWith(k)); return k ? NOTES[k] : null; };

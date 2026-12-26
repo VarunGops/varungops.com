@@ -61,3 +61,12 @@ test('shaders that fail to link leave the still images up', async ({ page }) => 
   await page.goto('/'); await stage(page, 'still');
   await expect(page.locator('#home img.still')).toBeVisible();
 });
+
+test('turning the phone or resizing before there is a brain to lay out breaks nothing', async ({ page }) => {
+  await page.addInitScript(() => { const g = HTMLCanvasElement.prototype.getContext; HTMLCanvasElement.prototype.getContext = function (k, ...a) { return /webgl/.test(k) ? null : g.call(this, k, ...a); }; });
+  const errors = []; page.on('pageerror', e => errors.push(String(e)));
+  await page.goto('/'); await expect(page.locator('html')).toHaveAttribute('data-stage', 'still');
+  await page.evaluate(() => { window.__settled = new Promise(r => addEventListener('resize', () => setTimeout(r, 600))); });   // the page waits 180 ms after a resize
+  const v = page.viewportSize(); await page.setViewportSize({ width: v.width + 60, height: v.height - 120 });
+  await page.evaluate(() => window.__settled); expect(errors).toEqual([]);
+});

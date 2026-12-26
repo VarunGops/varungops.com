@@ -76,9 +76,10 @@ test('a closed panel cannot be reached by the keyboard or a screen reader', asyn
 });
 test('with reduced motion it opens whole, with nothing left moving', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' }); await live(page); const [x, y] = await spot(page, 'research');
-  await page.evaluate(([x, y]) => document.querySelector('.home').dispatchEvent(new MouseEvent('click', { clientX: x, clientY: y, bubbles: true })), [x, y]); await page.waitForTimeout(300);
+  await page.evaluate(([x, y]) => document.querySelector('.home').dispatchEvent(new MouseEvent('click', { clientX: x, clientY: y, bubbles: true })), [x, y]);
   await expect(page.locator('.panel[data-page="research"]')).toBeVisible();
-  expect(await page.evaluate(() => document.getAnimations().filter(a => a.playState === 'running' && a.effect.target.closest('.explore')).length)).toBe(0);
+  // a 0.2 s fade is allowed to finish, however slowly frames are drawn; anything that floats or loops would never reach none
+  await expect.poll(() => page.evaluate(() => document.getAnimations().filter(a => a.playState === 'running' && a.effect.target.closest('.explore')).length)).toBe(0);
 });
 test('the figures match the pages they stand for', async ({ page }) => {
   await live(page); const n = await page.locator('.panel[data-page="writing"] [data-count]').first().getAttribute('data-count');

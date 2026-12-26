@@ -285,6 +285,10 @@ Yes. An mJOA of 12–14 is **moderate DCM**, for which the AO Spine guideline **
 - No text, figures or tables are reproduced from any source. The tables here are his own summaries of published criteria.
 - For learning only. This is not medical advice, and it is not a substitute for current national and local guidance, the product's SmPC, or senior advice. Check any dose against the SmPC or your local formulary before use.
 
+## See also
+- **Related & same-system:**
+  - [Lumbar Disc Herniation and Sciatica](/notes/lumbar-disc-herniation-and-sciatica/) — the lumbar counterpart (opposite root rule; cauda equina).
+
 [^1]: Nouri A, et al. Spine 2015;40:E675–93, [doi:10.1097/BRS.0000000000000913](<https://doi.org/10.1097/BRS.0000000000000913>); Fehlings MG, et al. AO Spine/CSRS guideline. Global Spine J 2017;7(3 Suppl):70S–83S, [doi:10.1177/2192568217701914](<https://doi.org/10.1177/2192568217701914>)
 [^2]: Greenberg MS. Handbook of Neurosurgery. 10th ed. Thieme; 2023, cervical disc herniation section; Radhakrishnan K, et al. Brain 1994;117:325–35, [doi:10.1093/brain/117.2.325](<https://doi.org/10.1093/brain/117.2.325>)
 [^3]: Greenberg MS. Handbook of Neurosurgery. 10th ed. Thieme; 2023, cervical disc herniation section; Cohen-Inbar O, ed. Textbook of Focused Neurosurgery. 1st ed. Jaypee Brothers; 2016, ch. 19

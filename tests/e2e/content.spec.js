@@ -71,6 +71,7 @@ test('the home page credits all three anatomy sources', async ({ page }) => {
 });
 
 test('one credits page: every open page ends with a single Credits link to its own entry, and nothing else', async ({ page }) => {
+  await page.addInitScript(() => { HTMLCanvasElement.prototype.getContext = () => null; });   // only the footers matter: a software renderer would draw the brain for most of the test's minute
   await page.goto('/');
   const pages = ['/', ...await page.getByRole('navigation', { name: 'Sections' }).getByRole('link').evaluateAll(as => as.map(a => a.getAttribute('href')))];
   for (const path of pages) {

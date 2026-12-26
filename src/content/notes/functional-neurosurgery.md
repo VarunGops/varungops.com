@@ -326,6 +326,7 @@ A **levodopa response supports the diagnosis and tends to go with a good motor o
 
 ## See also
 - **Causes & risk factors:** [Brain-stem Syndromes and Cranial Nerve Disorders](/notes/brain-stem-syndromes-and-cranial-nerve-disorders/): trigeminal neuralgia and hemifacial spasm clinical features and drug therapy.
+- **Management & procedures:** [Radiation Neurosurgery: Radiotherapy and Stereotactic Radiosurgery](/notes/radiation-neurosurgery/): radiosurgical lesioning for trigeminal neuralgia and functional targets.
 - **Management & procedures:** [Epilepsy Surgery](/notes/epilepsy-surgery/): neuromodulation (VNS, anterior-thalamic DBS, RNS) for epilepsy.
 
 [^1]: Greenberg MS. Handbook of Neurosurgery. 10th ed. Thieme; 2023

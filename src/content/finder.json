@@ -11,6 +11,11 @@
     "note": "headache-and-migraine",
     "label": "Headache warning signs",
     "section": "Screen for secondary headache first"
+   },
+   {
+    "note": "pituitary-adenomas-and-sellar-region-tumors",
+    "label": "Pituitary apoplexy",
+    "section": "Pituitary apoplexy (emergency)"
    }
   ]
  },
@@ -180,6 +185,36 @@
   ]
  },
  {
+  "symptom": "Droopy eyelids or double vision that come and go",
+  "to": [
+   {
+    "note": "myasthenia-gravis",
+    "label": "Myasthenia gravis",
+    "section": "Clinical Features"
+   }
+  ]
+ },
+ {
+  "symptom": "Loss of side vision in both eyes",
+  "to": [
+   {
+    "note": "pituitary-adenomas-and-sellar-region-tumors",
+    "label": "Pituitary tumors",
+    "section": "Mass effect"
+   }
+  ]
+ },
+ {
+  "symptom": "Loss of vision over days, or hiccups that won't stop",
+  "to": [
+   {
+    "note": "neuromyelitis-optica-and-autoimmune-encephalitis",
+    "label": "Neuromyelitis optica",
+    "section": "Clinical Features"
+   }
+  ]
+ },
+ {
   "symptom": "Bulging, pulsating eye",
   "to": [
    {
@@ -245,6 +280,16 @@
   ]
  },
  {
+  "symptom": "Slow, stiff movement with early falls",
+  "to": [
+   {
+    "note": "parkinson-plus-syndromes",
+    "label": "Parkinson-plus syndromes",
+    "section": "The four red flags that separate Parkinson-plus from Parkinson disease"
+   }
+  ]
+ },
+ {
   "symptom": "Face affected on one side, limbs on the other",
   "to": [
    {
@@ -281,6 +326,11 @@
     "note": "dementia",
     "label": "Lewy body dementia",
     "section": "Lewy body dementia"
+   },
+   {
+    "note": "parkinson-plus-syndromes",
+    "label": "Dementia with Lewy bodies",
+    "section": "Dementia with Lewy bodies (DLB)"
    }
   ]
  },
@@ -315,6 +365,26 @@
   ]
  },
  {
+  "symptom": "Loss of smell with a slow change in personality",
+  "to": [
+   {
+    "note": "meningioma",
+    "label": "Meningioma",
+    "section": "Common locations and the syndromes they produce"
+   }
+  ]
+ },
+ {
+  "symptom": "New symptoms months after brain radiotherapy",
+  "to": [
+   {
+    "note": "radiation-neurosurgery",
+    "label": "Radiation necrosis",
+    "section": "Radiation injury and necrosis"
+   }
+  ]
+ },
+ {
   "symptom": "Jerky, fidgety movements that can't be controlled",
   "to": [
    {
@@ -341,6 +411,61 @@
     "note": "cervical-disc-disease-and-cervical-spondylotic-myelopathy",
     "label": "Cervical radiculopathy",
     "section": "Cervical radiculopathy — root syndromes"
+   }
+  ]
+ },
+ {
+  "symptom": "Hand tingling that wakes you at night",
+  "to": [
+   {
+    "note": "peripheral-neuropathy",
+    "label": "Carpal tunnel syndrome",
+    "section": "Entrapment neuropathy"
+   }
+  ]
+ },
+ {
+  "symptom": "Numb, tingling or burning feet",
+  "to": [
+   {
+    "note": "peripheral-neuropathy",
+    "label": "Peripheral neuropathy",
+    "section": "Working out the type of neuropathy"
+   }
+  ]
+ },
+ {
+  "symptom": "A foot that drops or catches when walking",
+  "to": [
+   {
+    "note": "peripheral-neuropathy",
+    "label": "Trapped nerve in the leg",
+    "section": "Entrapment neuropathy"
+   },
+   {
+    "note": "lumbar-disc-herniation-and-sciatica",
+    "label": "Lumbar disc herniation",
+    "section": "Lumbar nerve-root syndromes (common levels)"
+   }
+  ]
+ },
+ {
+  "symptom": "Pain from the back down one leg",
+  "to": [
+   {
+    "note": "lumbar-disc-herniation-and-sciatica",
+    "label": "Sciatica",
+    "section": "Clinical features"
+   }
+  ]
+ },
+ {
+  "symptom": "Back pain with numbness between the legs or trouble passing urine",
+  "to": [
+   {
+    "note": "lumbar-disc-herniation-and-sciatica",
+    "label": "Cauda equina syndrome",
+    "section": "Cauda Equina Syndrome (CES) — surgical emergency"
    }
   ]
  },

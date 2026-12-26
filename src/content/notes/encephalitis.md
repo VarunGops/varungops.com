@@ -249,6 +249,7 @@ About a quarter (27% in a prospective study), within about 2 months, most with N
 ## See also
 - **Differential:**
   - [Brain Abscess and CNS Suppuration](/notes/brain-abscess-and-cns-suppuration/): focal CNS infection; image before LP.
+  - [Neuromyelitis Optica and Autoimmune Encephalitis](/notes/neuromyelitis-optica-and-autoimmune-encephalitis/): PCR-negative encephalitis with psychiatric/movement features.
 - **Complications & sequelae:**
   - [Dementia](/notes/dementia/): persistent amnesia and cognitive impairment after encephalitis.
 

@@ -91,7 +91,7 @@ async function lighten() {
 }
 
 let lw = 0, lh = 0, rt;
-function relayout() { if (lost.size || mainEl.offsetWidth < 2 || home.offsetHeight < 2) return; lw = mainEl.offsetWidth; lh = home.offsetHeight; layout(); if (reduce) still(); }   // nothing to lay out on a page with no size
+function relayout() { if (!brain || lost.size || mainEl.offsetWidth < 2 || home.offsetHeight < 2) return; lw = mainEl.offsetWidth; lh = home.offsetHeight; layout(); if (reduce) still(); }   // nothing to lay out without a brain (none yet, or no WebGL 2) or on a page with no size
 // a phone's address bar showing or hiding changes the height a little: that does not rebuild the stage
 addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (!geom || mainEl.offsetWidth !== lw || Math.abs(home.offsetHeight - lh) > 90) relayout(); }, 180); });
 
